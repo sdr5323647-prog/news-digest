@@ -1,0 +1,349 @@
+{
+ "schema": 2,
+ "date": "2026-11-28",
+ "type": "daily",
+ "headline": "המו\"מ הקואליציוני נמשך בחילופי האשמות, איטליה מייחסת לאיראן את הכטב\"ם בכווית, ומתחים סביב המצור על איראן.",
+ "events": [
+  {
+   "change": "חילופי האשמות בין איזנקוט לליכוד; בנט פרסם את סדר העדיפויות שלו בין הממשלה המבוקשת לחלופה.",
+   "next": "המשך המגעים בין איזנקוט, בנט והחרדים.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-10-29",
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט מאשים את הליכוד בסחבת במו\"מ הקואליציוני; בנט: מעדיף ממשלת אחדות ציונית",
+   "summary": "לפי ynet, וואלה וישראל היום, גדי איזנקוט טען כי הליכוד \"מורח זמן\" במשא ומתן; הליכוד השיב כי איזנקוט כבר \"סגר ממשלת שמאל\". לפי ישראל היום וynet, נפתלי בנט אמר כי הוא מעדיף ממשלת אחדות ציונית בראשות איזנקוט, ואם לא יתאפשר, ינקטו חלופה פחות טובה בעיניו.",
+   "why": "המו\"מ קובע איזו ממשלה תקום ואילו מדיניות תנוהל, ובכלל זה בנושא גיוס חרדים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "בנט",
+    "גיוס חרדים",
+    "בחירות 2026"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1r3p11dymg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963413",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21947291",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjvjgfwk7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3
+  },
+  {
+   "change": "איטליה קבעה שהכטב\"ם איראני, וכווית הגישה איגרת מחאה.",
+   "next": "תגובות דיפלומטיות נוספות של כווית ואיטליה.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-26",
+   "id": "iran-kuwait-drone-attack-nov26",
+   "title": "איטליה: הכטב\"ם בהתקפה בכווית, שבה נהרגו שני איטלקים, יוצר באיראן; כווית הגישה איגרת מחאה",
+   "summary": "לפי אל-ג'זירה, איטליה מסרה כי הכטב\"ם ששימש בהתקפה הקטלנית בכווית יוצר באיראן. לפי ynet, כווית מסרה איגרת מחאה לשגריר בעקבות התקיפה. איראן הכחישה בעבר אחריות להתקפה.",
+   "why": "ייחוס ההתקפה לאיראן מרחיב את זירת הלחימה במפרץ ומשפיע על מדינות שבהן אזרחים זרים נפגעים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "כווית",
+    "המפרץ"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkc2pfpk7l",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2
+  },
+  {
+   "change": "הוסכם על עקרונות הצטרפות של חברות חדשות; בהודעה נכללה גם גינוי החות'ים.",
+   "next": "אילו מדינות יבקשו להצטרף.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-27",
+   "id": "erdogan-saudi-pakistan-defense-pact",
+   "title": "טורקיה, פקיסטן וסעודיה הסכימו על עקרונות להצטרפות חברות חדשות ל\"ברית מכה\"",
+   "summary": "לפי וואלה, שלוש המדינות הסכימו על עקרונות לצירוף חברות חדשות להסכם. לפי ynet, החברות בהסכם הסתפקו שוב בגינוי תקיפות החות'ים נגד סעודיה והצהירו כי הן תומכות בה.",
+   "why": "הרחבת ההסכם עשויה לשנות את מערך הבריתות באזור, וטורקיה היא שחקנית בעלת השפעה על ישראל.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "טורקיה",
+    "סעודיה",
+    "פקיסטן"
+   ],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963425",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjsv3vpjxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3
+  },
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-28",
+   "id": "rabies-dog-merar-nov28",
+   "title": "כלב ביתי נגוע בכלבת אותר במרר שבגליל; עשרה אנשים הופנו לטיפול מונע",
+   "summary": "לפי ynet, וואלה וישראל היום, כלב ביתי נגוע בכלבת אותר במרר שבגליל, ועשרה אנשים נחשפו אליו והופנו לטיפול מונע. לפי וואלה, זהו המקרה ה-122 של כלבת מתחילת השנה.",
+   "why": "מדובר בעלייה מתמשכת במקרי כלבת שמחייבת חיסון חיות מחמד ופנייה לטיפול לאחר חשיפה.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "כלבת",
+    "משרד הבריאות"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjmmxrwyxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963404",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/21947869",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3
+  },
+  {
+   "change": "",
+   "next": "הבהרות רשמיות על היקף האירוע.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-28",
+   "id": "health-ministry-cyber-indications",
+   "title": "אינדיקציות למתקפת סייבר במשרד הבריאות; בקופות החולים נותק החיבור מחו\"ל",
+   "summary": "לפי ynet, במשרד הבריאות התקבלו אינדיקציות למתקפת סייבר, ובקופות החולים נותק החיבור מחו\"ל. הדיווח לא מפרט את היקף הפגיעה או את זהות התוקף.",
+   "why": "פגיעה במערכות בריאות עלולה לשבש שירותים ולחשוף מידע רפואי.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "tech",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "סייבר",
+    "משרד הבריאות"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkh2tgvyxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1
+  }
+ ],
+ "unverified": [
+  {
+   "change": "טענות נגדיות של שני הצדדים, ללא אימות עצמאי של הפרטים.",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-08",
+   "id": "us-iran-blockade-vessel-strike",
+   "title": "צבא ארה\"ב: השבתנו אונייה שניסתה לפרוץ את המצור על איראן; איראן וארה\"ב מחליפות טענות סביב הורמוז",
+   "summary": "על פי הודעת צבא ארה\"ב כפי שדווחה בוואלה, מעריב, ישראל היום וynet, הכוחות האמריקניים השביתו אוניית סוחר שניסתה לפרוץ את המצור. לפי וואלה, איראן טענה ששתי מכליות נפגעו ממוקשים ליד מצר הורמוז, ולפי ישראל היום ומעריב ארה\"ב דחתה את טענות איראן כ\"שקרים מומצאים\". לפי ynet ומעריב, בכיר בחיל הים של משמרות המהפכה איים לשבור את המצור.",
+   "why": "עימות על הנתיב הימי הזה משפיע על מחירי האנרגיה ועל הסלמה אפשרית בין ארה\"ב לאיראן.",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "איראן",
+    "מצר הורמוז",
+    "ארה\"ב"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjotzev1qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1392968",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21948369",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963429",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4
+  },
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-28",
+   "id": "gaza-msf-clinic-strike-dispute",
+   "title": "צה\"ל: חוסלו שני מחבלי חמאס שעבדו כמאבטחים במרפאה בעזה; אל-ג'זירה: נהרגו שני עובדי רופאים ללא גבולות",
+   "summary": "על פי הודעת צה\"ל כפי שדווחה בוואלה, ynet, מעריב וישראל היום, חוסלו בעזה שני מחבלי חמאס שעבדו כמאבטחים במרפאה של ארגון רופאים ללא גבולות. לפי אל-ג'זירה, שני עובדי הארגון נהרגו בתקיפה ישראלית על המרפאה. הצדדים סותרים בזהות ההרוגים ולא התקבל אישור עצמאי.",
+   "why": "תקיפה סמוך למתקן רפואי של ארגון בינלאומי נושאת השלכות משפטיות ודיפלומטיות.",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "רופאים ללא גבולות"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1xlbnd1xl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21948095",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3
+  },
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-28",
+   "id": "houthi-cruise-missile-riyadh-claim",
+   "title": "לטענת סעודיה: יורט טיל שיוט ששיגרו החות'ים לעבר ריאד",
+   "summary": "על פי הודעת סעודיה כפי שדווחה בוואלה וב-ynet, יורט טיל שיוט ששיגרו החות'ים לעבר ריאד. לא התקבל אישור עצמאי.",
+   "why": "התקפות חות'ים על סעודיה ממשיכות להרחיב את העימות האזורי.",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "החות'ים",
+    "סעודיה"
+   ],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963437",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkdp2cv1mx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2
+  }
+ ],
+ "filtered_out": 150,
+ "note": ""
+}

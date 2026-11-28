@@ -1,0 +1,477 @@
+{
+ "schema": 2,
+ "date": "2026-11-28",
+ "type": "weekly",
+ "headline": "השבוע: המגעים להקמת הממשלה נמשכו בחילופי האשמות, ההסלמה מול איראן הגיעה גם למפרץ, ושופטי משפט נתניהו המליצו לתביעה לוותר על רוב הסעיפים החמורים.",
+ "events": [
+  {
+   "change": "חילופי האשמות בין איזנקוט לליכוד; בנט פרסם את סדר העדיפויות שלו בין הממשלה המבוקשת לחלופה.",
+   "next": "המשך המגעים בין איזנקוט, בנט והחרדים.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-10-29",
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט מאשים את הליכוד בסחבת במו\"מ הקואליציוני; בנט: מעדיף ממשלת אחדות ציונית",
+   "summary": "לפי ynet, וואלה וישראל היום, גדי איזנקוט טען כי הליכוד \"מורח זמן\" במשא ומתן; הליכוד השיב כי איזנקוט כבר \"סגר ממשלת שמאל\". לפי ישראל היום וynet, נפתלי בנט אמר כי הוא מעדיף ממשלת אחדות ציונית בראשות איזנקוט, ואם לא יתאפשר, ינקטו חלופה פחות טובה בעיניו.",
+   "why": "המו\"מ קובע איזו ממשלה תקום ואילו מדיניות תנוהל, ובכלל זה בנושא גיוס חרדים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "בנט",
+    "גיוס חרדים",
+    "בחירות 2026"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1r3p11dymg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963413",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21947291",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjvjgfwk7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3
+  },
+  {
+   "id": "netanyahu-trial-judges-recommend-dropping",
+   "title": "שופטי משפט נתניהו המליצו לתביעה לוותר על רוב סעיפי האישום החמורים; נתניהו: \"המשפט צריך להסתיים מיד\"",
+   "summary": "לפי BBC, אל-ג'זירה ו-NYT, השופטים בתיק הפלילי נגד נתניהו המליצו לתביעה לבחון הפסקת ההליך או ויתור על רוב האישומים החמורים. נתניהו אמר, לפי ynet וישראל היום, כי \"לקח 10 שנות סבל שהאמת תיחשף\" וכי המשפט צריך להסתיים מיד. לפי ynet ומעריב, הוא הוסיף שהוא מושיט יד לפיוס.",
+   "why": "ההליך הפלילי נגד ראש הממשלה מעצב את הזירה הפוליטית ואת הדיון על הרכב הממשלה הבאה.",
+   "change": "ההליך הפלילי נגד ראש הממשלה מעצב את הזירה הפוליטית ואת הדיון על הרכב הממשלה הבאה.",
+   "next": "האם התביעה תאמץ את ההמלצה ומה תהיה תגובת היועמ\"שית.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "נתניהו",
+    "משפט נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/25/netanyahu-says-corruption-trial-must-end-as-court-suggests-dropping-case",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkugj5ekqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21931888",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-11-26",
+   "lastUpdated": "2026-11-26"
+  },
+  {
+   "change": "איטליה קבעה שהכטב\"ם איראני, וכווית הגישה איגרת מחאה.",
+   "next": "תגובות דיפלומטיות נוספות של כווית ואיטליה.",
+   "noise": [],
+   "lastUpdated": "2026-11-28",
+   "firstSeen": "2026-11-26",
+   "id": "iran-kuwait-drone-attack-nov26",
+   "title": "איטליה: הכטב\"ם בהתקפה בכווית, שבה נהרגו שני איטלקים, יוצר באיראן; כווית הגישה איגרת מחאה",
+   "summary": "לפי אל-ג'זירה, איטליה מסרה כי הכטב\"ם ששימש בהתקפה הקטלנית בכווית יוצר באיראן. לפי ynet, כווית מסרה איגרת מחאה לשגריר בעקבות התקיפה. איראן הכחישה בעבר אחריות להתקפה.",
+   "why": "ייחוס ההתקפה לאיראן מרחיב את זירת הלחימה במפרץ ומשפיע על מדינות שבהן אזרחים זרים נפגעים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "כווית",
+    "המפרץ"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkc2pfpk7l",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2
+  },
+  {
+   "change": "חידוש הלחימה מול איראן ישפיע ישירות על ישראל ועל האזור.",
+   "next": "המשך המגעים והמתווכים מול איראן.",
+   "noise": [],
+   "lastUpdated": "2026-11-23",
+   "id": "trump-iran-resume-strikes-timeline",
+   "title": "טראמפ: ארה\"ב עשויה לחדש את התקיפות באיראן אם המשא ומתן ייכשל, אולי אחרי ערב השנה החדשה",
+   "summary": "לפי מעריב, ישראל היום ו-ynet, טראמפ אמר בראיון ל\"פוקס ניוז\" מתי ארה\"ב עשויה לחדש את המערכה באיראן אם המגעים ייכשלו, ותיאר אפשרות לתקיפה \"אולי אחרי ערב השנה החדשה\". לפי ישראל היום, מדינות המפרץ חוששות מחידוש הלחימה ומפעילות לחץ להסדר, וקטאר ממשיכה לתווך.",
+   "why": "חידוש הלחימה מול איראן ישפיע ישירות על ישראל ועל האזור.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "טראמפ"
+   ],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1391169",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21909271",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1gntilyxg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-11-23",
+   "sourceCount": 3
+  },
+  {
+   "id": "iran-bahrain-strikes-nov22",
+   "title": "בחריין: התקפה איראנית גרמה לשריפה במתקן תעשייתי; משמרות המהפכה טוענים כי תקפו מערכות פטריוט אמריקניות",
+   "summary": "לפי מעריב, ynet ו-Al Jazeera, בחריין מסרה כי התקפה איראנית גרמה לשריפה במתקן תעשייתי אזרחי, וכי מערכות ההגנה האווירית יירטו התקפות. וואלה מדווח על נזק מרסיסי יירוט. משמרות המהפכה טענו, לפי ישראל היום ומעריב, כי תקפו סוללות פטריוט ומכ\"מים אמריקניים בבחריין; בחריין הכחישה וטענה שמדובר במתקן אזרחי.",
+   "why": "ההסלמה מול מדינות המפרץ והכוחות האמריקניים נמשכת ועלולה להתרחב לאזור כולו.",
+   "change": "התקפות איראניות נוספות על בחריין, כולל טענה איראנית לפגיעה במערכות פטריוט אמריקניות.",
+   "next": "תגובה אמריקנית אפשרית.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "בחריין",
+    "המפרץ הפרסי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1390817",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bysitu1yqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383962426",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-22",
+   "lastUpdated": "2026-11-22"
+  },
+  {
+   "id": "gaza-northern-hamas-security-chief-strike",
+   "title": "חוסל בכיר נוסף בחמאס: ראש מנגנון ביטחון הפנים בצפון הרצועה, יממה אחרי חיסול מפקדו",
+   "summary": "לפי וואלה, ynet וישראל היום, ישראל חיסלה ראש מנגנון ביטחון הפנים של חמאס בצפון הרצועה, יממה אחרי חיסול מפקדו. BBC מדווח על הרג בכיר ביטחוני בחמאס ובני משפחתו בעיר עזה ועל שמונה פלסטינים שנהרגו בתקיפות.",
+   "why": "המשך חיסולי בכירי חמאס בזמן הפסקת האש עלול להשפיע על יציבותה.",
+   "change": "נוסף על חיסול ראש מנגנון ביטחון הפנים של חמאס אתמול, חוסל היום בכיר נוסף בצפון הרצועה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "הפסקת האש"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963114",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1kz7GHyQg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21941346",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-26",
+   "lastUpdated": "2026-11-26"
+  },
+  {
+   "change": "כ\"ץ הגיב לראשונה והודיע על תוכנית להעברת האכיפה האזרחית למשטרה; פוליטיקאים גינו את האלימות.",
+   "next": "יישום התוכנית ותגובת המשטרה.",
+   "noise": [],
+   "lastUpdated": "2026-11-23",
+   "id": "west-bank-nationalist-arson-nov22",
+   "title": "שר הביטחון כ\"ץ: צה\"ל לא צריך לעסוק באכיפה אזרחית ביו\"ש; התוכנית – העברת האחריות למשטרה",
+   "summary": "לפי ישראל היום, ynet ומעריב, שר הביטחון ישראל כ\"ץ הגיב לראשונה, כיממה וחצי לאחר גל ההצתות בכפרים פלסטיניים, והגדיר את האלימות \"דבר חמור בכל ההיבטים\". לדבריו, צה\"ל גיבש תוכנית להעברת האחריות על האכיפה האזרחית-פלילית ביו\"ש למשטרת ישראל, שתתוגבר. בנט, שלפי ynet האשים כי בוטלו מעצרים מנהליים \"עבור קולות בפריימריז\", ופוליטיקאים נוספים גינו את \"הטרור היהודי\", לפי הגרדיאן ו-NYT.",
+   "why": "הכרעה על הגוף שאחראי לאכיפה נגד אלימות מתנחלים משפיעה על הביטחון ביו\"ש ועל מעמדה הבינלאומי של ישראל.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics",
+    "society"
+   ],
+   "kind": "decision",
+   "entities": [
+    "פשיעה לאומנית",
+    "יהודה ושומרון",
+    "בנט",
+    "כ\"ץ"
+   ],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21912569",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1391396",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1btzq11jqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/22/netanyahu-rival-condemns-settler-arson-attacks-palestinian-villages-west-bank",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-11-22",
+   "sourceCount": 4
+  },
+  {
+   "id": "high-court-idf-west-bank-settler-violence",
+   "title": "בג\"ץ מבקר את צה\"ל: \"האלימות היהודית ביו\"ש מתרחשת לנגד עיניו\"",
+   "summary": "בדיון בבג\"ץ נמתחה ביקורת חריפה על צה\"ל בנושא אלימות יהודית ביהודה ושומרון. לפי ynet, נאמר כי האלימות מתרחשת לנגד עיני הצבא. ישראל היום מצטטת את נשיא בית המשפט העליון, שאמר כי הפורעים גורמים לאנטישמיות.",
+   "why": "הביקורת מגיעה בעיצומו של דיון ציבורי על אכיפה ביו\"ש.",
+   "change": "הביקורת מגיעה בעיצומו של דיון ציבורי על אכיפה ביו\"ש.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "security",
+    "society"
+   ],
+   "kind": "legal",
+   "entities": [
+    "יהודה ושומרון",
+    "פשיעה לאומנית",
+    "צה\"ל",
+    "בג\"ץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkgowam1xl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21918984",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-24",
+   "lastUpdated": "2026-11-24"
+  },
+  {
+   "id": "likud-election-results-appeal",
+   "title": "הליכוד הגיש ערעור רשמי על תוצאות הבחירות לכנסת",
+   "summary": "לפי ynet, מעריב, ישראל היום וואלה, הליכוד הגיש ערעור רשמי על תוצאות הבחירות. לפי מעריב, ב\"ישר!\" הגיבו כי הליכוד מתעקש להתכחש לרצון העם.",
+   "why": "הערעור עשוי להשפיע על אישור התוצאות ועל לוח הזמנים להקמת הממשלה.",
+   "change": "הערעור עשוי להשפיע על אישור התוצאות ועל לוח הזמנים להקמת הממשלה.",
+   "next": "החלטת הערכאה השיפוטית בערעור.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "הליכוד",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r12qukny7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1392260",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/21931967",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963130",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-26",
+   "lastUpdated": "2026-11-26"
+  },
+  {
+   "id": "boi-governor-tax-increases",
+   "title": "נגיד בנק ישראל: שיפור כלכלי יחייב העלאות מסים",
+   "summary": "נגיד בנק ישראל אמר בראיון ל-ynet כי אם רוצים שיפור, הדבר יחייב העלאות מסים. לפי ישראל היום אמר: \"אף אחד לא אוהב מסים, גם אני, אבל זה כורח המציאות\".",
+   "why": "עמדת הנגיד משפיעה על הדיון בתקציב ובמדיניות הכלכלית של הממשלה הבאה.",
+   "change": "עמדת הנגיד משפיעה על הדיון בתקציב ובמדיניות הכלכלית של הממשלה הבאה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "economy"
+   ],
+   "kind": "statement",
+   "entities": [
+    "בנק ישראל",
+    "תקציב",
+    "כלכלה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjgeelfyql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/21916302",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-24",
+   "lastUpdated": "2026-11-24"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 0,
+ "note": ""
+}
