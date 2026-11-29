@@ -2,16 +2,6 @@
  "date": "2026-11-29",
  "articles": [
   {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-   "url": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-   "summary": "The fate of Lina Attalah and her news outlet, Mada Masr, in two court cases is seen as a test of whether the country’s independent press can survive.",
-   "time": "2026-11-28T00:21:34+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "Guardian",
    "outlet": "Guardian",
    "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
@@ -1792,6 +1782,16 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "יותר משלושה עשורים להסכם השלום עם ירדן: מה השתבש בדרך?",
+   "url": "https://www.israelhayom.co.il/opinions/article/21952773",
+   "summary": "התקווה הישראלית לשלום חם והציפייה הירדנית שהסוגיה הפלסטינית תרד מסדר היום התנפצו, אך האינטרסים הביטחוניים המשותפים נותרו בעינם • ישראל עושה שתי טעויות ביחסיה עם הממלכה, שאת השלכותיהן תידרש הממשלה הבאה לתקן",
+   "time": "2026-11-28T23:33:18+00:00",
+   "tier": 2,
+   "type": "opinion"
+  },
+  {
    "source": "Al Jazeera",
    "outlet": "Al Jazeera",
    "title": "Neo-Nazi organisation marches through Sweden’s capital",
@@ -1812,12 +1812,52 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אחרי הוויתור של נתניהו: לאיזנקוט נגמרו התירוצים",
+   "url": "https://www.israelhayom.co.il/news/politics/article/21952797",
+   "summary": "הסכמת נתניהו להיות שני ברוטציה מעניקה לגיטימציה לחברי גוש השינוי שתומכים באחדות להשמיע את קולם בגלוי • ממשלה פריטטית תוכל לשמור על הישגי המלחמה, לשמר את הקשר המיוחד עם טראמפ ולצמצם את הקרע בין הגושים",
+   "time": "2026-11-28T23:42:52+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "במחאה על מעצר עריקים: עשרות חרדים חוסמים את כביש 4 ליד בני ברק",
    "url": "https://www.ynet.co.il/news/article/HJ8f3p00kXg",
    "summary": "",
    "time": "2026-11-28T23:47:58+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Miraculous rescue of boy from borehole in Indonesia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+   "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+   "time": "2026-11-28T23:53:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "time": "2026-11-28T23:57:47+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+   "summary": "Iran&#039;s army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
+   "time": "2026-11-29T00:00:47+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -1832,6 +1872,36 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+   "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+   "time": "2026-11-29T00:25:48+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Can the US regain influence in the Sahel?",
+   "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
+   "time": "2026-11-29T00:49:29+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אחרי סופ\"ש חמים: היום שבו הגשם יגיע - ובגדול",
+   "url": "https://www.israelhayom.co.il/weather/article/21952814",
+   "summary": "מערכת חורפית משמעותית תפקוד את ישראל השבוע, עם יותר מ-100 מ\"מ גשם בחלק מהאזורים, רוחות עזות וחשש להצפות ולשיטפונות • שלג משמעותי ראשון לעונה צפוי בחרמון • לקראת סוף השבוע תיתכן התחזקות נוספת של הגשמים",
+   "time": "2026-11-29T00:58:30+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "כדורגל: פלמיירס זכתה בגביע הליברטדורס בפעם הרביעית בתולדותיה",
@@ -1840,13 +1910,873 @@
    "time": "2026-11-29T01:02:48+02:00",
    "tier": 2,
    "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Men in Vienna rally against violence towards women",
+   "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+   "summary": "Organisers say 2,500 people joined the rally, Austria&#039;s second male-led protest against gender-based violence this year.",
+   "time": "2026-11-29T01:08:17+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "נמלט מהמשטרה - ונלכד בזכות פיל שהגיח מהג'ונגל",
+   "url": "https://www.israelhayom.co.il/news/world-news/article/21952832",
+   "summary": "גבר בן 49 מסרי לנקה, החשוד בהריגת אישה בת 45 בביתה, התנגש בפיל בר במהלך מנוסתו על קטנוע ונעצר בבית החולים • המשטרה בודקת אם סכסוך כספי עמד ברקע ההריגה • הפיל לא נראה פצוע ושב לג'ונגל",
+   "time": "2026-11-29T01:15:10+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הכלב נפל מהמרפסת - ואז הגיע הגיבור הלא צפוי",
+   "url": "https://www.israelhayom.co.il/news/world-news/article/21952846",
+   "summary": "עוברי אורח שהיו בדרכם לתהלוכה הבחינו בכלב מבוהל שנתקע על עמוד תאורה סמוך לבניין מגורים • אחד מהם החליט לטפס ולחלץ אותו לקול קריאות העידוד של הקהל • התיעוד הופץ ברשת וזכה לשבחים רבים",
+   "time": "2026-11-29T01:27:51+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Electric scooter interrupts Polish football match",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+   "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+   "time": "2026-11-29T01:32:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Police officer set on fire during Albania protests",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+   "time": "2026-11-29T01:47:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+   "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+   "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+   "time": "2026-11-29T01:53:50+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "דיווח: נהג מונית בברוקלין נסע עם תינוק והשאיר את אמו מאחור",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952859",
+   "summary": "לפי פרסומים מקומיים בקהילה החרדית בברוקלין, האם הכניסה את תינוקה למונית שהזמינה באמצעות אפליקציה, אך הנהג ביטל את הנסיעה ונסע לפני שהספיקה לעלות • מתנדבי ״שומרים״ פתחו בחיפושים • התינוק אותר והושב לאמו בשלום",
+   "time": "2026-11-29T01:54:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "\"הכניסו את תחקירי טבח 7 באוקטובר לבוידעם\"",
+   "url": "https://www.israelhayom.co.il/news/defense/article/21952539",
+   "summary": "יותר משלוש שנים אחרי השבת השחורה, בצה\"ל טרם הושלמו התחקירים העוסקים במטה הכללי, בקונספציה המודיעינית השגויה ובפרשת \"חומת יריחו\" • גורם צבאי: \"התחקירים הם תפוח אדמה לוהט ואף אחר לא רוצה להתעסק איתו\" • צה\"ל: חלק מהתחקירים הושלמו והלקחים נלמדו והוטמעו",
+   "time": "2026-11-29T02:28:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דיווח: הנסיך הארי והמלך צ'רלס נפגשו בחשאי בסקוטלנד - ללא מייגן מרקל",
+   "url": "https://www.ynet.co.il/news/article/skt11pltj7e",
+   "summary": "",
+   "time": "2026-11-29T02:57:59+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ג'וליאני: \"לעומת האנטישמיות, האיסלאמופוביה בניו יורק כמעט לא קיימת\"",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952874",
+   "summary": "ראש העיר לשעבר התייחס לאנטישמיות בניו יורק ונזכר בעיר שבה גדל • \"היה בלתי נתפס בעיניי שאנשים יותקפו באלימות משום שהם יהודים\" • דבריו נאמרו גם על רקע האלימות מחוץ למסעדה הכשרה בברוקלין והחלטת ממדאני לפרק את יחידת המשטרה לטיפול בהפגנות",
+   "time": "2026-11-29T03:00:23+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+   "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+   "time": "2026-11-29T03:03:48+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Netanyahu proposes rotational govt as he fights for survival",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+   "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+   "time": "2026-11-29T03:07:13+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Domestic abuse survivors find strength through boxing",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+   "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+   "time": "2026-11-29T03:29:43+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "\"יקום המראה\" הנסתר: הכימיה הסודית של החומר האפל",
+   "url": "https://www.israelhayom.co.il/tech/space/article/21949608",
+   "summary": "החומר האפל מהווה כ-85% מהחומר ביקום, אך נותר בלתי נראה • מחקר תיאורטי חדש של חמישה פיזיקאים מציע כי חלקיקים אפלים עשויים להתחבר לאטומים, מולקולות ויסודות מקבילים עד לרמת הפחמן - ודורשים טבלה מחזורית משלהם, עם חוקי כימיה שונים לגמרי משלנו",
+   "time": "2026-11-29T03:36:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "נתניהו ואיזנקוט ייפגשו הבוקר: זו דרישת הליכוד בתמורה לוויתור על הבכורה ברוטציה",
+   "url": "https://www.israelhayom.co.il/news/politics/article/21952558",
+   "summary": "ראש הממשלה ויו\"ר גוש השינוי ייפגשו במאמץ לבלום את ממשלת המיעוט המתגבשת ולהגיע להסכמות על מתווה רוטציה, רגע לפני שפוקע המנדט • למרות הצהרות על \"נפש חפצה\", המגעים מלווים בחשדנות עמוקה ובמוקשים כבדים • ברקע הדברים, גוש השינוי משוסע סביב תפקידו של בנט כשושבין המהלך, אותו מהלך שלפיד מגדיר \"תרגיל עוקץ\"",
+   "time": "2026-11-29T03:55:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "סעודיה: יירטנו טיל בליסטי ששיגרו החות'ים לעבר ריאד",
+   "url": "https://www.ynet.co.il/news/article/rjd7lzy1xx",
+   "summary": "",
+   "time": "2026-11-29T03:57:26+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ההאקר חושף: כך גונבים לכם סיסמאות דרך ה-Wi-Fi במלון",
+   "url": "https://www.israelhayom.co.il/travel/tourism-news/article/21940710",
+   "summary": "רשתות Wi-Fi חינמיות בבתי מלון עלולות להפוך למלכודת עבור מטיילים • מומחה סייבר הדגים כיצד באמצעות מכשיר קטן שנקרא \"ביסקוויט\", ניתן להקים רשת אלחוטית מזויפת, לגרום למשתמשים להתחבר אליה ולגנוב מהם פרטי התחברות, בהם כתובות מייל וסיסמאות • כך תימנעו מגניבת פרטים",
+   "time": "2026-11-29T04:00:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+   "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+   "time": "2026-11-29T04:14:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "העתיד שלכם כבר קרה: הפיזיקה מוכיחה - הזמן הוא אשליה",
+   "url": "https://www.israelhayom.co.il/tech/space/article/21949606",
+   "summary": "סצנת מדפי הספרים המפורסמת בסרט \"בין כוכבים\" היא אולי מדע בדיוני, אך הרעיון הפיזיקלי שמאחוריה נטוע בלב תורת היחסות של אלברט איינשטיין • כך הוכיחו לווייני הניווט בכיס שלנו וניסוי מחשבתי על הליכה ברחוב שאין \"עכשיו\" אחיד ביקום - ושכל רגע בחייכם מונח לנצח על ציר המרחב-זמן",
+   "time": "2026-11-29T04:26:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+   "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+   "time": "2026-11-29T04:40:10+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Spain votes as far right eyes first government role in half a century",
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+   "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+   "time": "2026-11-29T04:50:30+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אבל בעולם המוזיקה: מייק לאב, סולן להקת הביץ' בויז, הלך לעולמו בגיל 85",
+   "url": "https://www.israelhayom.co.il/culture/article/21952970",
+   "summary": "הזמר והיוצר האמריקני, ממייסדי אחת הלהקות המשפיעות בתולדות הרוק, מת בביתו במאליבו כשהוא מוקף בבני משפחתו • לאב היה שותף ליצירת להיטים כמו \"I Get Around\" ו־\"Help Me, Rhonda\", שהפכו לסמלי תרבות • בחודשים האחרונים התמודד עם בעיות בריאותיות וביטל הופעות • מותו מגיע כשנה וחצי לאחר פטירתו של בריאן וילסון",
+   "time": "2026-11-29T04:52:45+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "נועה קירל מציגה את המעריץ מספר 1 שלה",
+   "url": "https://www.israelhayom.co.il/forreal/localy/article/21952943",
+   "summary": "אחרי שנה של היעדרות, הזמרת חזרה לבמת הפסטיגל ושיתפה תמונות מבכורת המופע, עם חולצה משעשעת של רן דנקר, רגעים עם שחר טבוך ואליאנה תדהר וגם מזכרת משפחתית מדניאל פרץ ואמא אילנה",
+   "time": "2026-11-29T04:52:54+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "בן 24 במצב בינוני ופצוע נוסף במצב קל בתאונה בין אופנוע לרכב ברמת גן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393223",
+   "summary": "",
+   "time": "2026-11-29T04:56:39+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "טייוואן לסין: \"כבדו את המשטר הדמוקרטי שלנו ואת בחירת העם\"",
+   "url": "https://www.ynet.co.il/news/article/bjdp4fk1xe",
+   "summary": "",
+   "time": "2026-11-29T04:57:24+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "גבר כבן 30 נפצע באורח בינוני באירוע אלימות בתל אביב",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393224",
+   "summary": "",
+   "time": "2026-11-29T04:57:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "שי רקנאטי בראיון בלעדי: \"לוקח סיכון עצום שלא אהיה במכבי תל אביב\"",
+   "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21952186",
+   "summary": "בעלי הצהובים שובר שתיקה של 12 שנים - ועונה על הכל בראיון נדיר לפודקאסט \"על הבאזר\" • ריצ'ארד דיץ'? \"הצענו לו 'במבי' - הוא סירב\" • אריק שטילמן? \"בחיים לא דיברתי איתו, זה לא הסגנון שלי\" • עודד קטש? \"אני הגב שלו, מעריך אותו\" • המחאה? \"אבא שלי פגוע, חצו את הגבול\" • והעתיד? \"גם אם לא אהיה הבעלים, זו דרך ח",
+   "time": "2026-11-29T05:01:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "סופגנייה בפרוסות: המאפה המפתיע לחנוכה שלא צריך לטגן",
+   "url": "https://www.israelhayom.co.il/food/recipes/article/21941157",
+   "summary": "מה קורה כשמשלבים את הטעמים של סופגניית הריבה המסורתית עם השכבות הרכות של עוגת שמרים? • שני מאפים שמזוהים עם המטבח היהודי נפגשים במתכון אחד: מאפה חגיגי עם ריבת פירות יער ביתית, זיגוג סוכר וכל היתרונות של אפייה במקום טיגון",
+   "time": "2026-11-29T05:03:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "ממשלת איזנקוט עוד לא הושבעה - וכבר מסתמן התאריך שעלול לסמן את תחילת הסוף",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393226",
+   "summary": "",
+   "time": "2026-11-29T05:04:03+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אוקראינה בדרך למלכודת קטלנית: הנשק של פוטין עלול להפוך את המערב לחסר אונים",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393230",
+   "summary": "",
+   "time": "2026-11-29T05:11:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "האמבוש של נתניהו לאיזנקוט לפני ההכרזה: תביאו את מסמך ההסכמות שגיבשתם איתו",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393232",
+   "summary": "",
+   "time": "2026-11-29T05:16:34+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הגרוע בתולדות ה-NBA: מאמנו לשעבר של דני אבדיה פוטר מוושינגטון",
+   "url": "https://www.israelhayom.co.il/sport/world-basketball/article/21953005",
+   "summary": "הוויזארדס נפרדו מבריאן קיף זמן קצר אחרי התבוסה 116:91 - המשחק השני ברציפות בו פיגרו ב-30 הפרש ומעלה במחצית • מאמנו של אבדיה בחודשיו האחרונים בבירה נפרד עם אחוז ההצלחה הנמוך בהיסטוריה למאמן עם 200 משחקים ומעלה - 22.4%",
+   "time": "2026-11-29T05:27:21+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אחרי טוקלומטי: גם רן בנימין כבש ועלה שלב בפלייאוף ה-MLS",
+   "url": "https://www.israelhayom.co.il/sport/article/21953059",
+   "summary": "הקשר הבקיע ב-2:2 של דאלאס מול פורטלנד, קבוצתו ניצחה בדו קרב פנדלים • אוקלהומה סיטי ת'אנדר נחלה הפסד רביעי ברציפות, הפעם מול מילווקי החלשה • 3 נקודות לדני וולף בניצחון ברוקלין על שארלוט",
+   "time": "2026-11-29T05:41:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+   "time": "2026-11-29T05:44:12+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "הפגישה בין יו\"ר ישר! גדי איזנקוט לרה\"מ בנימין נתניהו תיפתח בעדכון ביטחוני ב-10:00 בבסיס הקריה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393236",
+   "summary": "",
+   "time": "2026-11-29T05:44:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "העיר החדשה שמקימים למגזר החרדי - במסווה של שכונה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393240",
+   "summary": "",
+   "time": "2026-11-29T05:49:11+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הזבנג היומי, התוכנית של גברת זעפני",
+   "url": "https://www.israelhayom.co.il/maariv-lanoar/zbang/article/21953095",
+   "summary": "",
+   "time": "2026-11-29T05:51:12+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "התחזית: גשמים מקומיים בצפון ובמרכז, ירידה בטמפרטורות",
+   "url": "https://www.ynet.co.il/news/article/h1qclqkyxx",
+   "summary": "",
+   "time": "2026-11-29T05:51:27+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "המגעים לממשלת אחדות: נתניהו הגיש הצעה חדשה לאחדות ואז אנשי איזנקוט התפוצצו מצחוק",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393243",
+   "summary": "",
+   "time": "2026-11-29T05:53:59+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "שני פצועים בתאונה בין משאית לאוטובוס סמוך לבית שמש",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393244",
+   "summary": "",
+   "time": "2026-11-29T05:55:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "שריפה פרצה בארבעה מבני מגורים בלוד; אין נפגעים",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393245",
+   "summary": "",
+   "time": "2026-11-29T05:59:26+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "צפירה אחת בחניון הובילה לעימות אלים ולכריתת אצבע",
+   "url": "https://www.israelhayom.co.il/news/crime/article/21953100",
+   "summary": "ויכוח בין שני נהגים הידרדר לעימות פיזי, שבמהלכו נפצע אחד מהם באורח קשה • החשוד, תושב אבן יהודה בן 42, טען בבית המשפט כי הותקף ופעל מתוך הגנה עצמית • לפי החשד, החשוד השתמש במברג ובסכין וגרם לכריתה מלאה של אחת מאצבעות המתלונן",
+   "time": "2026-11-29T06:01:18+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "היא כבר למדה לרצוח. עכשיו מישהו מתחיל לחקות אותה",
+   "url": "https://www.israelhayom.co.il/culture/tv/article/21953109",
+   "summary": "אלה פרנל, כוכבת \"פולאאוט\" ו\"הצהובות\", חוזרת לעונה השנייה של קומדיית הפשע השחורה \"מתוקה רצח\" • סרט תיעודי חדש עוקב אחר כוכבת הפורנו והשערורייה שהפכה אותה לתופעת רשת • המותחן ההיסטורי \"5 בספטמבר\" מגיע לנטפליקס • עונה חדשה של \"כללי המשחק\" בהוט ועוד תכנים שעולים היום (ראשון) בטלוויזיה בישראל",
+   "time": "2026-11-29T06:01:22+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "פגישת נתניהו-איזנקוט עברה לקריה ותחל בעדכון ביטחוני",
+   "url": "https://www.israelhayom.co.il/news/politics/article/21953114",
+   "summary": "השניים היו אמורים להיפגש במלון דן אכדיה • אמש נתניהו הצהיר כי הוא מוכן שאיזנקוט יהיה ראשון ברוטציה",
+   "time": "2026-11-29T06:03:56+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "שני נהגים נפצעו בתאונה בין משאית לאוטובוס סמוך לבית שמש",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393248",
+   "summary": "",
+   "time": "2026-11-29T06:04:07+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הרצוג ליועמ\"שית ולסנגורו של נתניהו: להקשיב לשופטים, דלתי להידברות עדיין פתוחה",
+   "url": "https://www.israelhayom.co.il/news/law/article/21953191",
+   "summary": "הנשיא יצא בקריאה לצדדים להגיע לפגישה ולהגיע להסכמות ולסיום המשפט • זאת על רקע דברי השופטים שקראו לתביעה לוותר על תיק 4000 ולשקול מחדש את תיק 2000 • סנגורו של נתניהו, עו\"ד עמית חדד נענה בחיוב - היועמ\"שית טרם הגיבה, למרות שהבהירה בעבר שידה מושטת",
+   "time": "2026-11-29T06:06:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "עודד מנשה על התשוקה בזוגיות: \"זה מאבד את הכיף\"",
+   "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/21953111",
+   "summary": "בפודקאסט של עדן הראל נשאלו השניים כיצד אפשר לשמור על הניצוץ לאורך השנים • מנשה לא היסס להשיב, ובהמשך הסביר מה לדעתו גורם לשחיקה • \"לא נולדתי בבני ברק\"",
+   "time": "2026-11-29T06:07:30+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "בצל המגעים הקואליציוניים: ארבע ועדות יתכנסו היום לקידום מהלכי גוש השינוי",
+   "url": "https://www.israelhayom.co.il/news/politics/article/21953034",
+   "summary": "עוד לפני השלמת הרכבת הממשלה בראשות גדי איזנקוט, נמשכים הדיונים בכנסת על ביטול שורת חוקים שקידמה הממשלה היוצאת • על הפרק: השינויים בהרכב הוועדה לבחירת שופטים, סמכויות היועמ\"שית ורפורמת התקשורת • במקביל תתכנס ועדת החוץ והביטחון בראשות אביגדור ליברמן",
+   "time": "2026-11-29T06:09:46+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "מכבי תל אביב עוקבת אחרי אליאל פרץ, והיא לא היחידה בליגת העל",
+   "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21953220",
+   "summary": "קשר הפועל באר שבע מסיים חוזה בתום העונה ונמצא על הכוונת של מספר קבוצות בישראל, בהן הצהובים • סוכנו הבהיר שייתן עדיפות במגעים לקבוצתו הנוכחית - זו צפויה להיות דרישת השכר שלו • וגם: מצבם של ניקולאסקו, בליץ', גרופר ואסאנטה הפצועים",
+   "time": "2026-11-29T06:15:12+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "בית הנשיא על תיקי נתניהו: \"קורא שוב להידברות - היועמ\"שית נענתה, רה\"מ לא\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393253",
+   "summary": "",
+   "time": "2026-11-29T06:16:35+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "הברחות באמצעות בלונים בדרום: עשרות כלי נשק וסמים נתפסו",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393255",
+   "summary": "",
+   "time": "2026-11-29T06:20:18+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "חשד לאיומים בבית הרב לנדו: תושב ירושלים עוכב לחקירה",
+   "url": "https://www.israelhayom.co.il/news/crime/article/21953253",
+   "summary": "תושב ירושלים בשנות ה-50 לחייו עוכב בחשד לאיומים ולהסגת גבול, לאחר שעל פי החשד נכנס לביתו של מנהיג הציבור הליטאי בבני ברק • המשטרה פתחה בחקירה בעקבות האירוע ומבקשת להאריך את מעצרו",
+   "time": "2026-11-29T06:20:28+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "מייק לאב, ממייסדי להקת הביץ' בויז, הלך לעולמו בגיל 85",
+   "url": "https://www.ynet.co.il/news/article/r1vmoxtymx",
+   "summary": "",
+   "time": "2026-11-29T06:22:03+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הנשיא לשעבר יעמוד לדין באשמת פשעים נגד האנושות: \"הבטיח להרוג אלפים - וקיים\"",
+   "url": "https://www.israelhayom.co.il/news/world-news/other/article/21891082",
+   "summary": "רודריגו דוטרטה, נשיא הפיליפינים לשעבר, יעמוד לדין בהאג באשמת פשעים נגד האנושות • \"המלחמה בסמים\" שהוביל גבתה את חייהם של אלפים • התביעה צפויה לזמן כ-100 עדים, וההליך המשפטי עשוי להימשך זמן רב",
+   "time": "2026-11-29T06:26:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ג'ודי ניר מוזס על המחזר בניו יורק: \"חיפפתי אותו\"",
+   "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/21953294",
+   "summary": "אחרי ארבע שנים בעיר הגדולה, אשת התקשורת מספרת על הסטטוס הזוגי שלה ועל המפגש האחרון עם מחזר פוטנציאלי",
+   "time": "2026-11-29T06:27:58+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "פרקליטי נתניהו: נוכח דברי השופטים, אין ספק שיש לסיים את המשפט בהקדם ועל כן נגיע לפגישה בבית הנשיא",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393258",
+   "summary": "",
+   "time": "2026-11-29T06:30:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "במקום זריקה: הכדור החדש להרזיה יימכר בהנחה של 50% למבוטחי כללית",
+   "url": "https://www.israelhayom.co.il/health/article/21953284",
+   "summary": "גרסת הכדור של ויגובי תוצע בימים הקרובים במסגרת הביטוח המשלים של קופת החולים • הזכאים לתרופה ישלמו 320-630 שקלים בלבד • הטיפול ניטל פעם ביום ומיועד גם למי שחוששים מהזרקות • במחקר קליני נרשמה ירידה ממוצעת של 16.6% במשקל בקרב המשתתפים שהתמידו בטיפול",
+   "time": "2026-11-29T06:37:50+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Journalism is quietly stifled across Latin America",
+   "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+   "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+   "time": "2026-11-29T06:41:06+00:00",
+   "tier": 2,
+   "type": "opinion"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "בן 56 פצוע בינוני בהתהפכות רכב בתל אביב",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393265",
+   "summary": "",
+   "time": "2026-11-29T06:46:56+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "מאפרת מוכרת נעצרה בחשד למעורבות בירי ובהשלכת רימון הלם ביפו",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393266",
+   "summary": "",
+   "time": "2026-11-29T06:47:27+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "תקרית חריגה ביפו: אישה בשנות ה־30 נעצרה בחשד למעורבות בירי ובהשלכת רימון",
+   "url": "https://www.israelhayom.co.il/news/crime/article/21953508",
+   "summary": "החשודה, תושבת העיר בת ים, נעצרה בעקבות תקרית ברחוב אליזבט ברגר שבמהלכה נגרם נזק קל לרכוש • לא היו נפגעים • על פי החשד הראשוני, החשודה שלחה אדם להשליך את רימון ההלם • המשטרה תבקש הבוקר להאריך את מעצרה בבית המשפט",
+   "time": "2026-11-29T06:56:52+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "8 ימים אחרי הלידה: ההכרזה של כתב חדשות 12",
+   "url": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21953480",
+   "summary": "אחרי שהפך לאב לשתי בנות, כתב החדשות שיתף תמונות חדשות של התינוקת וחשף את שמה • לצד ההתרגשות, הוא כבר הבהיר על מה לא יהיה מוכן להתפשר",
+   "time": "2026-11-29T06:58:01+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "לא רק השעיה: העונש לשחקני הפועל באר שבע שבילו אחרי בשיקטאש",
+   "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21953518",
+   "summary": "שבעת השחקנים צפויים לספוג מהמועדון את הקנס המקסימלי המותר, מעבר לכך שלא ישחקו נגד מכבי נתניה • הכנה לא אידאלית לרן קוז'וך למשחק אחרי החזרה המאוחרת מבאטומי",
+   "time": "2026-11-29T07:03:47+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אחרי שהצהיר שחמאס הוא ארגון טרור - מנסור עבאס בראיון בשפה הערבית: \"לא עשיתי שום ויתורים בחינם\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393275",
+   "summary": "",
+   "time": "2026-11-29T07:05:37+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "געגועים לניינטיז? מה חדש השבוע בטלוויזיה",
+   "url": "https://www.israelhayom.co.il/culture/tv/article/21953524",
+   "summary": "\"מכושפות\", \"משמר המפרץ\" חוזרות למסך, וגם \"אורות ליל שישי\" מהעשור הבא • עונות אחרונות של \"מאסר\" ו\"שעת השטן\", עונה שנייה לקומדיית הפשע של וינס ווהן, עיבוד חדש ומבטיח ל\"גאווה ודעה קדומה\" • יוצר \"שומר ראש\" חוזר עם מותחן פוליטי בכיכובו של ריצ'רד מאדן • 16 סדרות ועונות שעולות השבוע",
+   "time": "2026-11-29T07:06:52+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Is there still hope for democracy in the Middle East?",
+   "url": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+   "summary": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
+   "time": "2026-11-29T07:11:21+00:00",
+   "tier": 2,
+   "type": "opinion"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "חשד: עשרות פורעים יהודים שרפו מגרש רכבים באזור חברון",
+   "url": "https://www.ynet.co.il/news/article/rjbom4tj7g",
+   "summary": "",
+   "time": "2026-11-29T07:12:32+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
+   "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+   "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
+   "time": "2026-11-29T07:13:27+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+   "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+   "time": "2026-11-29T07:13:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "תקועה בטרמינל, ישנה על ספסל: התיעוד של שליחת האו\"ם האנטי-ישראלית",
+   "url": "https://www.israelhayom.co.il/travel/aviation/article/21953648",
+   "summary": "פרנצ'סקה אלבנזה, שכניסתה לקוסטה ריקה סורבה בעקבות קשרים לטרור, נותרה במשך כמעט יומיים בנמל התעופה • היא נאלצה לישון על כיסאות בטרמינל, עד שבית המשפט הורה לאפשר לה לצאת למלון • את טקס הענקת תואר הכבוד באוניברסיטה היא נאלצה לקיים מרחוק באמצעות שיחת וידאו",
+   "time": "2026-11-29T07:22:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אילה חסון הקפיצה את הרייטינג - וינון מגל פתח פער",
+   "url": "https://www.israelhayom.co.il/culture/tv/article/21953701",
+   "summary": "מהדורת מוצאי השבת של ערוץ 14 זינקה ל-7.1% ול-204 אלף צופים עם אילה חסון, תוספת של 65 אלף צופים לעומת השבוע שעבר • אחרי השוויון עם רוני קובן בריאיון של אחמד טיבי, \"הפטריוטים\" התחזקה ל-7% ופתחה פער של 2.5 נקודות רייטינג • \"הזמר במסכה\" ממשיכה להוביל, \"אברי ושרקי\" מזנקת, ובשישי שי שטרן הצליח לעקוף את קש",
+   "time": "2026-11-29T07:22:58+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "לקראת פגישת נתניהו ואיזנקוט, השר שיקלי תוקף: \"מדובר בפוסט ציוני\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393280",
+   "summary": "",
+   "time": "2026-11-29T07:23:11+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "חשד לאירוע על רקע לאומני: רכב הידרדר לוואדי בירושלים, הנהגת נפצעה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393282",
+   "summary": "",
+   "time": "2026-11-29T07:26:16+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "טל טיטו על הפרידה מתמיר: \"שמעתי כל מיני שמועות\"",
+   "url": "https://www.israelhayom.co.il/forreal/localy/article/21949664",
+   "summary": "כוכבת \"האח הגדול\" דיברה על מה שבאמת קרה מאחורי הקלעים, חושפת למה הזוגיות נגמרה למרות האהבה ומספקת ציטוטים שיעשו לכם סדר: \"זה לא קרה מחוסר אהבה\"",
+   "time": "2026-11-29T07:26:23+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "ארבעה נפצעו בשני אירועי דקירה בתל אביב; שבעה חשודים נעצרו",
+   "url": "https://www.maariv.co.il/breaking-news/article-1393283",
+   "summary": "",
+   "time": "2026-11-29T07:28:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אחרי שנה: נועה קירל ודניאל פרץ מתרגשים",
+   "url": "https://www.israelhayom.co.il/sport/offside/article/21953482",
+   "summary": "שוער נבחרת ישראל ניצל את פסק הזמן הקצר בין משחקי סאות'המפטון כדי להגיע לארץ ולתמוך באשתו עם פתיחת הופעות הפסטיגל • הזמרת התרגשה מהמחווה ושיתפה ברגע שהחזיר אותה לחתונתם לפני שנה, כשגם בעלה לא נותר אדיש",
+   "time": "2026-11-29T07:29:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "איראן: כטב\"ם אמריקני תקף במרחב הימי שלנו, שניים נפצעו",
+   "url": "https://www.ynet.co.il/news/article/hjea8vyyxg",
+   "summary": "",
+   "time": "2026-11-29T07:32:47+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "הפגישה בין איזנקוט לנתניהו עברה לקריה: \"תיפתח בעדכון ביטחוני\"",
+   "url": "https://www.ynet.co.il/news/article/hy8eyekj7l",
+   "summary": "",
+   "time": "2026-11-29T07:41:07+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "צה\"ל: בלון שאליו מחוברות חבילות סמים נחת בבסיס בדרום",
+   "url": "https://www.ynet.co.il/news/article/sy1o6nkyxx",
+   "summary": "",
+   "time": "2026-11-29T08:00:17+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "הרצוג ליועמ\"שית ולנתניהו: בואו להידברות תחת בית הנשיא",
+   "url": "https://www.ynet.co.il/news/article/b1ywxsykxe",
+   "summary": "",
+   "time": "2026-11-29T08:05:33+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "חשד: תושב ירושלים נכנס לביתו של הרב לנדו ואיים עליו",
+   "url": "https://www.ynet.co.il/news/article/byxmfbfyxl",
+   "summary": "",
+   "time": "2026-11-29T08:17:13+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "המשטרה ביקשה סיוע באיתור רדאלה אבו סיאם מטירה שנעדר כבר 5 ימים",
+   "url": "https://www.ynet.co.il/news/article/syvmzrtk7x",
+   "summary": "",
+   "time": "2026-11-29T08:26:16+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "סנגורי נתניהו מסכימים לשיחות תחת בית הנשיא: \"יש לסיים את המשפט בהקדם\"",
+   "url": "https://www.ynet.co.il/news/article/sk6hsstyxg",
+   "summary": "",
+   "time": "2026-11-29T08:28:50+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "מאפרת מוכרת חשודה במעורבות בהשלכת רימון הלם ביפו בגלל סכסוך גירושין",
+   "url": "https://www.ynet.co.il/news/article/s1yxyhkkml",
+   "summary": "",
+   "time": "2026-11-29T08:47:57+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "תיעוד: פורע יהודי תקף כתבת ספרדייה ביריחו",
+   "url": "https://www.ynet.co.il/news/article/sj2ex8tj7e",
+   "summary": "",
+   "time": "2026-11-29T09:14:55+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "צבא פקיסטן ישלח כוחות נוספים לסעודיה לסייע מול החות'ים",
+   "url": "https://www.ynet.co.il/news/article/hkxygufjxx",
+   "summary": "",
+   "time": "2026-11-29T09:29:21+02:00",
+   "tier": 2,
+   "type": "reporting"
   }
  ],
- "updated": "2026-11-28T23:43:03.713229+00:00",
+ "updated": "2026-11-29T07:36:18.567558+00:00",
  "clusters": [
   {
    "id": "30328260a9",
-   "title": "איזנקוט מגיב להצעת נתניהו: \"עד כה נתקלנו בסירוב - מזמין אותו עוד הלילה לניהול מו\"מ אמיתי\"",
+   "title": "הפגישה בין יו\"ר ישר! גדי איזנקוט לרה\"מ בנימין נתניהו תיפתח בעדכון ביטחוני ב-10:00 בבסיס הקריה",
    "sourceCount": 3,
    "outlets": [
     "ynet",
@@ -1855,10 +2785,10 @@
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 19,
+   "reportingCount": 29,
    "opinionOnly": false,
    "firstSeen": "2026-11-28T16:12:20+00:00",
-   "lastSeen": "2026-11-29T00:09:33+02:00",
+   "lastSeen": "2026-11-29T07:41:07+02:00",
    "articles": [
     {
      "source": "ישראל היום",
@@ -1883,6 +2813,14 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-28T17:54:15+00:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "חברת הכנסת טל אוחנה ממפלגת ישר! של גדי איזנקוט השתתפה הערב בהפגנה למען ממשלת אחדות",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393150",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T18:16:42+00:00"
     },
     {
      "source": "ישראל היום",
@@ -1931,14 +2869,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-28T19:31:01+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "ח\"כ פרוש מיהדות התורה: \"מחזק את נתניהו על נכונותו לוויתורים\"",
-     "url": "https://www.ynet.co.il/news/article/r1zqzqu1qg",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T19:40:41+02:00"
     }
    ]
   },
@@ -2009,8 +2939,8 @@
    ]
   },
   {
-   "id": "8c50ede459",
-   "title": "\"סוכן ציוני ובזוי\": זעם בעזה על הצהרת עבאס שחמאס ארגון טרור",
+   "id": "8de1d31aff",
+   "title": "צה\"ל על הירי לעבר פלסטיני: התפתח \"אירוע אלים\", שלושה אזרחים ושני חיילים היו מעורבים",
    "sourceCount": 3,
    "outlets": [
     "ynet",
@@ -2019,10 +2949,68 @@
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 4,
+   "reportingCount": 5,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-28T18:19:02+00:00",
+   "lastSeen": "2026-11-29T08:47:57+02:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "צה\"ל על הירי לעבר פלסטיני: התפתח \"אירוע אלים\", שלושה אזרחים ושני חיילים היו מעורבים",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393151",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T18:19:02+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "עוכבו 3 ישראלים, בהם 2 חיילים, בחשד למעורבות בירי לעבר פלסטיני בדרום הר חברון",
+     "url": "https://www.ynet.co.il/news/article/ryeuky00kqx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T19:27:23+02:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "מאפרת מוכרת נעצרה בחשד למעורבות בירי ובהשלכת רימון הלם ביפו",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393266",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:47:27+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "תקרית חריגה ביפו: אישה בשנות ה־30 נעצרה בחשד למעורבות בירי ובהשלכת רימון",
+     "url": "https://www.israelhayom.co.il/news/crime/article/21953508",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:56:52+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "מאפרת מוכרת חשודה במעורבות בהשלכת רימון הלם ביפו בגלל סכסוך גירושין",
+     "url": "https://www.ynet.co.il/news/article/s1yxyhkkml",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:47:57+02:00"
+    }
+   ]
+  },
+  {
+   "id": "8c50ede459",
+   "title": "אחרי שהצהיר שחמאס הוא ארגון טרור - מנסור עבאס בראיון בשפה הערבית: \"לא עשיתי שום ויתורים בחינם\"",
+   "sourceCount": 3,
+   "outlets": [
+    "ynet",
+    "ישראל היום",
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 5,
    "opinionOnly": false,
    "firstSeen": "2026-11-28T18:34:46+00:00",
-   "lastSeen": "2026-11-28T21:00:58+02:00",
+   "lastSeen": "2026-11-29T07:05:37+00:00",
    "articles": [
     {
      "source": "מעריב",
@@ -2055,6 +3043,72 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-28T21:00:58+02:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "אחרי שהצהיר שחמאס הוא ארגון טרור - מנסור עבאס בראיון בשפה הערבית: \"לא עשיתי שום ויתורים בחינם\"",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393275",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:05:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51509ef6e0",
+   "title": "פרקליטי נתניהו: נוכח דברי השופטים, אין ספק שיש לסיים את המשפט בהקדם ועל כן נגיע לפגישה בבית הנשיא",
+   "sourceCount": 3,
+   "outlets": [
+    "ynet",
+    "ישראל היום",
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 5,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:06:31+00:00",
+   "lastSeen": "2026-11-29T08:28:50+02:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הרצוג ליועמ\"שית ולסנגורו של נתניהו: להקשיב לשופטים, דלתי להידברות עדיין פתוחה",
+     "url": "https://www.israelhayom.co.il/news/law/article/21953191",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:06:31+00:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "בית הנשיא על תיקי נתניהו: \"קורא שוב להידברות - היועמ\"שית נענתה, רה\"מ לא\"",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393253",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:16:35+00:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "פרקליטי נתניהו: נוכח דברי השופטים, אין ספק שיש לסיים את המשפט בהקדם ועל כן נגיע לפגישה בבית הנשיא",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393258",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:30:32+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "הרצוג ליועמ\"שית ולנתניהו: בואו להידברות תחת בית הנשיא",
+     "url": "https://www.ynet.co.il/news/article/b1ywxsykxe",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:05:33+02:00"
+    },
+    {
+     "source": "ynet",
+     "title": "סנגורי נתניהו מסכימים לשיחות תחת בית הנשיא: \"יש לסיים את המשפט בהקדם\"",
+     "url": "https://www.ynet.co.il/news/article/sk6hsstyxg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:28:50+02:00"
     }
    ]
   },
@@ -2258,39 +3312,6 @@
    ]
   },
   {
-   "id": "8de1d31aff",
-   "title": "צה\"ל על הירי לעבר פלסטיני: התפתח \"אירוע אלים\", שלושה אזרחים ושני חיילים היו מעורבים",
-   "sourceCount": 2,
-   "outlets": [
-    "ynet",
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T18:19:02+00:00",
-   "lastSeen": "2026-11-28T19:27:23+02:00",
-   "articles": [
-    {
-     "source": "מעריב",
-     "title": "צה\"ל על הירי לעבר פלסטיני: התפתח \"אירוע אלים\", שלושה אזרחים ושני חיילים היו מעורבים",
-     "url": "https://www.maariv.co.il/breaking-news/article-1393151",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T18:19:02+00:00"
-    },
-    {
-     "source": "ynet",
-     "title": "עוכבו 3 ישראלים, בהם 2 חיילים, בחשד למעורבות בירי לעבר פלסטיני בדרום הר חברון",
-     "url": "https://www.ynet.co.il/news/article/ryeuky00kqx",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T19:27:23+02:00"
-    }
-   ]
-  },
-  {
    "id": "e789aa2de0",
    "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
    "sourceCount": 2,
@@ -2489,6 +3510,72 @@
    ]
   },
   {
+   "id": "40c99a67c9",
+   "title": "אבל בעולם המוזיקה: מייק לאב, סולן להקת הביץ' בויז, הלך לעולמו בגיל 85",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:52:45+00:00",
+   "lastSeen": "2026-11-29T06:22:03+02:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אבל בעולם המוזיקה: מייק לאב, סולן להקת הביץ' בויז, הלך לעולמו בגיל 85",
+     "url": "https://www.israelhayom.co.il/culture/article/21952970",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:52:45+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "מייק לאב, ממייסדי להקת הביץ' בויז, הלך לעולמו בגיל 85",
+     "url": "https://www.ynet.co.il/news/article/r1vmoxtymx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:22:03+02:00"
+    }
+   ]
+  },
+  {
+   "id": "08119b7676",
+   "title": "חשד לאיומים בבית הרב לנדו: תושב ירושלים עוכב לחקירה",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:20:28+00:00",
+   "lastSeen": "2026-11-29T08:17:13+02:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "חשד לאיומים בבית הרב לנדו: תושב ירושלים עוכב לחקירה",
+     "url": "https://www.israelhayom.co.il/news/crime/article/21953253",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:20:28+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "חשד: תושב ירושלים נכנס לביתו של הרב לנדו ואיים עליו",
+     "url": "https://www.ynet.co.il/news/article/byxmfbfyxl",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:17:13+02:00"
+    }
+   ]
+  },
+  {
    "id": "86aaff0758",
    "title": "מזל טלה, תחזית הורוסקופ יומית 29.11.2026",
    "sourceCount": 1,
@@ -2585,6 +3672,86 @@
    ]
   },
   {
+   "id": "3651366c87",
+   "title": "שי רקנאטי בראיון בלעדי: \"לוקח סיכון עצום שלא אהיה במכבי תל אביב\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 4,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-28T17:14:26+00:00",
+   "lastSeen": "2026-11-29T06:15:12+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "בשורה חשובה להפועל תל אביב: סתיו טוריאל עשוי לחזור מול נתניה",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21951029",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T17:14:26+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "השאירה את הפועל מאחור: מכבי תל אביב ניצחה ועלתה למקום הראשון",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21951590",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T18:55:13+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "שי רקנאטי בראיון בלעדי: \"לוקח סיכון עצום שלא אהיה במכבי תל אביב\"",
+     "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21952186",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:01:08+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "מכבי תל אביב עוקבת אחרי אליאל פרץ, והיא לא היחידה בליגת העל",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21953220",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:15:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31a0c2c27d",
+   "title": "שחקני הפועל באר שבע בילו לאחר ההפסד לבשיקטאש - וייענשו בחומרה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-28T14:30:44+00:00",
+   "lastSeen": "2026-11-29T07:03:47+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "שחקני הפועל באר שבע בילו לאחר ההפסד לבשיקטאש - וייענשו בחומרה",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21949888",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T14:30:44+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "לא רק השעיה: העונש לשחקני הפועל באר שבע שבילו אחרי בשיקטאש",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21953518",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:03:47+00:00"
+    }
+   ]
+  },
+  {
    "id": "86da1abab6",
    "title": "אחרי הפרידה מעידו מלכה: יובל רפאל עוברת שלב",
    "sourceCount": 1,
@@ -2613,38 +3780,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-28T17:45:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3651366c87",
-   "title": "בשורה חשובה להפועל תל אביב: סתיו טוריאל עשוי לחזור מול נתניה",
-   "sourceCount": 1,
-   "outlets": [
-    "ישראל היום"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T17:14:26+00:00",
-   "lastSeen": "2026-11-28T18:55:13+00:00",
-   "articles": [
-    {
-     "source": "ישראל היום",
-     "title": "בשורה חשובה להפועל תל אביב: סתיו טוריאל עשוי לחזור מול נתניה",
-     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21951029",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T17:14:26+00:00"
-    },
-    {
-     "source": "ישראל היום",
-     "title": "השאירה את הפועל מאחור: מכבי תל אביב ניצחה ועלתה למקום הראשון",
-     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21951590",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T18:55:13+00:00"
     }
    ]
   },
@@ -2681,26 +3816,66 @@
    ]
   },
   {
-   "id": "5e9ab4e9fe",
-   "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
+   "id": "01382a1f56",
+   "title": "Spain votes as far right eyes first government role in half a century",
    "sourceCount": 1,
    "outlets": [
-    "NYT"
+    "Al Jazeera"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 1,
+   "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-11-28T00:21:34+00:00",
-   "lastSeen": "2026-11-28T00:21:34+00:00",
+   "firstSeen": "2026-11-28T20:47:34+00:00",
+   "lastSeen": "2026-11-29T04:50:30+00:00",
    "articles": [
     {
-     "source": "NYT",
-     "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-     "url": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
+     "source": "Al Jazeera",
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-11-28T00:21:34+00:00"
+     "time": "2026-11-28T20:47:34+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:50:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d9f319a4e8",
+   "title": "שני נהגים נפצעו בתאונה בין משאית לאוטובוס סמוך לבית שמש",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:55:53+00:00",
+   "lastSeen": "2026-11-29T06:04:07+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "שני פצועים בתאונה בין משאית לאוטובוס סמוך לבית שמש",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393244",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:55:53+00:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "שני נהגים נפצעו בתאונה בין משאית לאוטובוס סמוך לבית שמש",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393248",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:04:07+00:00"
     }
    ]
   },
@@ -2917,30 +4092,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-28T14:24:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "31a0c2c27d",
-   "title": "שחקני הפועל באר שבע בילו לאחר ההפסד לבשיקטאש - וייענשו בחומרה",
-   "sourceCount": 1,
-   "outlets": [
-    "ישראל היום"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T14:30:44+00:00",
-   "lastSeen": "2026-11-28T14:30:44+00:00",
-   "articles": [
-    {
-     "source": "ישראל היום",
-     "title": "שחקני הפועל באר שבע בילו לאחר ההפסד לבשיקטאש - וייענשו בחומרה",
-     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21949888",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T14:30:44+00:00"
     }
    ]
   },
@@ -4169,30 +5320,6 @@
    ]
   },
   {
-   "id": "ffa842070e",
-   "title": "חברת הכנסת טל אוחנה ממפלגת ישר! של גדי איזנקוט השתתפה הערב בהפגנה למען ממשלת אחדות",
-   "sourceCount": 1,
-   "outlets": [
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T18:16:42+00:00",
-   "lastSeen": "2026-11-28T18:16:42+00:00",
-   "articles": [
-    {
-     "source": "מעריב",
-     "title": "חברת הכנסת טל אוחנה ממפלגת ישר! של גדי איזנקוט השתתפה הערב בהפגנה למען ממשלת אחדות",
-     "url": "https://www.maariv.co.il/breaking-news/article-1393150",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T18:16:42+00:00"
-    }
-   ]
-  },
-  {
    "id": "6b0cc64c56",
    "title": "US civil rights group challenges ICE subpoenas as attack on speech",
    "sourceCount": 1,
@@ -4817,54 +5944,6 @@
    ]
   },
   {
-   "id": "5f03e5c2ed",
-   "title": "ישר: איזנקוט קיים הערב שיחות עדכון עם כל ראשי מפלגות השינוי",
-   "sourceCount": 1,
-   "outlets": [
-    "ynet"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T20:44:04+02:00",
-   "lastSeen": "2026-11-28T20:44:04+02:00",
-   "articles": [
-    {
-     "source": "ynet",
-     "title": "ישר: איזנקוט קיים הערב שיחות עדכון עם כל ראשי מפלגות השינוי",
-     "url": "https://www.ynet.co.il/news/article/sjgta5d1xx",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T20:44:04+02:00"
-    }
-   ]
-  },
-  {
-   "id": "01382a1f56",
-   "title": "Will Spain vote in the right wing for the first time in 50 years?",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-28T20:47:34+00:00",
-   "lastSeen": "2026-11-28T20:47:34+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Will Spain vote in the right wing for the first time in 50 years?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-28T20:47:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "b227cef935",
    "title": "מיכל טייב מ״ווארט״ שלחה מסר חד וברור ליהודה גרין",
    "sourceCount": 1,
@@ -5201,6 +6280,150 @@
    ]
   },
   {
+   "id": "6bc96efad4",
+   "title": "Miraculous rescue of boy from borehole in Indonesia",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-28T23:53:41+00:00",
+   "lastSeen": "2026-11-28T23:53:41+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Miraculous rescue of boy from borehole in Indonesia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T23:53:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9072a95d82",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-28T23:57:47+00:00",
+   "lastSeen": "2026-11-28T23:57:47+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+     "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-28T23:57:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06249cee5e",
+   "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T00:00:47+00:00",
+   "lastSeen": "2026-11-29T00:00:47+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T00:00:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b4fe2d038",
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T00:25:48+00:00",
+   "lastSeen": "2026-11-29T00:25:48+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T00:25:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e598cdefd9",
+   "title": "Can the US regain influence in the Sahel?",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T00:49:29+00:00",
+   "lastSeen": "2026-11-29T00:49:29+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Can the US regain influence in the Sahel?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T00:49:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a3b2ec049d",
+   "title": "אחרי סופ\"ש חמים: היום שבו הגשם יגיע - ובגדול",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T00:58:30+00:00",
+   "lastSeen": "2026-11-29T00:58:30+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אחרי סופ\"ש חמים: היום שבו הגשם יגיע - ובגדול",
+     "url": "https://www.israelhayom.co.il/weather/article/21952814",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T00:58:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "b88d3531d6",
    "title": "כדורגל: פלמיירס זכתה בגביע הליברטדורס בפעם הרביעית בתולדותיה",
    "sourceCount": 1,
@@ -5221,6 +6444,1398 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-11-29T01:02:48+02:00"
+    }
+   ]
+  },
+  {
+   "id": "c06fc52607",
+   "title": "Men in Vienna rally against violence towards women",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:08:17+00:00",
+   "lastSeen": "2026-11-29T01:08:17+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Men in Vienna rally against violence towards women",
+     "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:08:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4727d0006",
+   "title": "נמלט מהמשטרה - ונלכד בזכות פיל שהגיח מהג'ונגל",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:15:10+00:00",
+   "lastSeen": "2026-11-29T01:15:10+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "נמלט מהמשטרה - ונלכד בזכות פיל שהגיח מהג'ונגל",
+     "url": "https://www.israelhayom.co.il/news/world-news/article/21952832",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:15:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "157c2fde1d",
+   "title": "הכלב נפל מהמרפסת - ואז הגיע הגיבור הלא צפוי",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:27:51+00:00",
+   "lastSeen": "2026-11-29T01:27:51+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הכלב נפל מהמרפסת - ואז הגיע הגיבור הלא צפוי",
+     "url": "https://www.israelhayom.co.il/news/world-news/article/21952846",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:27:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "86e1fc67f8",
+   "title": "Electric scooter interrupts Polish football match",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:32:06+00:00",
+   "lastSeen": "2026-11-29T01:32:06+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Electric scooter interrupts Polish football match",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:32:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cfe289bba5",
+   "title": "Police officer set on fire during Albania protests",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:47:57+00:00",
+   "lastSeen": "2026-11-29T01:47:57+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Police officer set on fire during Albania protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:47:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "44e178e249",
+   "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:53:50+00:00",
+   "lastSeen": "2026-11-29T01:53:50+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:53:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f3910a99c",
+   "title": "דיווח: נהג מונית בברוקלין נסע עם תינוק והשאיר את אמו מאחור",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T01:54:41+00:00",
+   "lastSeen": "2026-11-29T01:54:41+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "דיווח: נהג מונית בברוקלין נסע עם תינוק והשאיר את אמו מאחור",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952859",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T01:54:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "324c1fdc33",
+   "title": "\"הכניסו את תחקירי טבח 7 באוקטובר לבוידעם\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T02:28:00+00:00",
+   "lastSeen": "2026-11-29T02:28:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "\"הכניסו את תחקירי טבח 7 באוקטובר לבוידעם\"",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21952539",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T02:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63e4dea25e",
+   "title": "דיווח: הנסיך הארי והמלך צ'רלס נפגשו בחשאי בסקוטלנד - ללא מייגן מרקל",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T02:57:59+02:00",
+   "lastSeen": "2026-11-29T02:57:59+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "דיווח: הנסיך הארי והמלך צ'רלס נפגשו בחשאי בסקוטלנד - ללא מייגן מרקל",
+     "url": "https://www.ynet.co.il/news/article/skt11pltj7e",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T02:57:59+02:00"
+    }
+   ]
+  },
+  {
+   "id": "98d7175a56",
+   "title": "ג'וליאני: \"לעומת האנטישמיות, האיסלאמופוביה בניו יורק כמעט לא קיימת\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:00:23+00:00",
+   "lastSeen": "2026-11-29T03:00:23+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ג'וליאני: \"לעומת האנטישמיות, האיסלאמופוביה בניו יורק כמעט לא קיימת\"",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952874",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:00:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "836b0c7bb6",
+   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:03:48+00:00",
+   "lastSeen": "2026-11-29T03:03:48+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:03:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76b850237a",
+   "title": "Netanyahu proposes rotational govt as he fights for survival",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:07:13+00:00",
+   "lastSeen": "2026-11-29T03:07:13+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Netanyahu proposes rotational govt as he fights for survival",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "925310d8ad",
+   "title": "Domestic abuse survivors find strength through boxing",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:29:43+00:00",
+   "lastSeen": "2026-11-29T03:29:43+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Domestic abuse survivors find strength through boxing",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:29:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2819fcf681",
+   "title": "\"יקום המראה\" הנסתר: הכימיה הסודית של החומר האפל",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:36:00+00:00",
+   "lastSeen": "2026-11-29T03:36:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "\"יקום המראה\" הנסתר: הכימיה הסודית של החומר האפל",
+     "url": "https://www.israelhayom.co.il/tech/space/article/21949608",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:36:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d5271c290",
+   "title": "סעודיה: יירטנו טיל בליסטי ששיגרו החות'ים לעבר ריאד",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T03:57:26+02:00",
+   "lastSeen": "2026-11-29T03:57:26+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "סעודיה: יירטנו טיל בליסטי ששיגרו החות'ים לעבר ריאד",
+     "url": "https://www.ynet.co.il/news/article/rjd7lzy1xx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T03:57:26+02:00"
+    }
+   ]
+  },
+  {
+   "id": "f7a1c59cd9",
+   "title": "ההאקר חושף: כך גונבים לכם סיסמאות דרך ה-Wi-Fi במלון",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:00:00+00:00",
+   "lastSeen": "2026-11-29T04:00:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ההאקר חושף: כך גונבים לכם סיסמאות דרך ה-Wi-Fi במלון",
+     "url": "https://www.israelhayom.co.il/travel/tourism-news/article/21940710",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3a8b954edd",
+   "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:14:06+00:00",
+   "lastSeen": "2026-11-29T04:14:06+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:14:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "65d5ece76e",
+   "title": "העתיד שלכם כבר קרה: הפיזיקה מוכיחה - הזמן הוא אשליה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:26:00+00:00",
+   "lastSeen": "2026-11-29T04:26:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "העתיד שלכם כבר קרה: הפיזיקה מוכיחה - הזמן הוא אשליה",
+     "url": "https://www.israelhayom.co.il/tech/space/article/21949606",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "daa1b0777d",
+   "title": "Eight European countries call on Palestinian Authority to hold elections",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:40:10+00:00",
+   "lastSeen": "2026-11-29T04:40:10+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Eight European countries call on Palestinian Authority to hold elections",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:40:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e852412b79",
+   "title": "נועה קירל מציגה את המעריץ מספר 1 שלה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:52:54+00:00",
+   "lastSeen": "2026-11-29T04:52:54+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "נועה קירל מציגה את המעריץ מספר 1 שלה",
+     "url": "https://www.israelhayom.co.il/forreal/localy/article/21952943",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:52:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4bfe34b850",
+   "title": "בן 24 במצב בינוני ופצוע נוסף במצב קל בתאונה בין אופנוע לרכב ברמת גן",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:56:39+00:00",
+   "lastSeen": "2026-11-29T04:56:39+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "בן 24 במצב בינוני ופצוע נוסף במצב קל בתאונה בין אופנוע לרכב ברמת גן",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393223",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:56:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "23099dc5cf",
+   "title": "טייוואן לסין: \"כבדו את המשטר הדמוקרטי שלנו ואת בחירת העם\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:57:24+02:00",
+   "lastSeen": "2026-11-29T04:57:24+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "טייוואן לסין: \"כבדו את המשטר הדמוקרטי שלנו ואת בחירת העם\"",
+     "url": "https://www.ynet.co.il/news/article/bjdp4fk1xe",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:57:24+02:00"
+    }
+   ]
+  },
+  {
+   "id": "f4ea728812",
+   "title": "גבר כבן 30 נפצע באורח בינוני באירוע אלימות בתל אביב",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T04:57:53+00:00",
+   "lastSeen": "2026-11-29T04:57:53+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "גבר כבן 30 נפצע באורח בינוני באירוע אלימות בתל אביב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393224",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T04:57:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96be305347",
+   "title": "סופגנייה בפרוסות: המאפה המפתיע לחנוכה שלא צריך לטגן",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:03:00+00:00",
+   "lastSeen": "2026-11-29T05:03:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "סופגנייה בפרוסות: המאפה המפתיע לחנוכה שלא צריך לטגן",
+     "url": "https://www.israelhayom.co.il/food/recipes/article/21941157",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d5c5f8a62",
+   "title": "ממשלת איזנקוט עוד לא הושבעה - וכבר מסתמן התאריך שעלול לסמן את תחילת הסוף",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:04:03+00:00",
+   "lastSeen": "2026-11-29T05:04:03+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "ממשלת איזנקוט עוד לא הושבעה - וכבר מסתמן התאריך שעלול לסמן את תחילת הסוף",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393226",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:04:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "35098af6ed",
+   "title": "אוקראינה בדרך למלכודת קטלנית: הנשק של פוטין עלול להפוך את המערב לחסר אונים",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:11:20+00:00",
+   "lastSeen": "2026-11-29T05:11:20+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "אוקראינה בדרך למלכודת קטלנית: הנשק של פוטין עלול להפוך את המערב לחסר אונים",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393230",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:11:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1c054f5466",
+   "title": "הגרוע בתולדות ה-NBA: מאמנו לשעבר של דני אבדיה פוטר מוושינגטון",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:27:21+00:00",
+   "lastSeen": "2026-11-29T05:27:21+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הגרוע בתולדות ה-NBA: מאמנו לשעבר של דני אבדיה פוטר מוושינגטון",
+     "url": "https://www.israelhayom.co.il/sport/world-basketball/article/21953005",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:27:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "884c795e1c",
+   "title": "אחרי טוקלומטי: גם רן בנימין כבש ועלה שלב בפלייאוף ה-MLS",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:41:41+00:00",
+   "lastSeen": "2026-11-29T05:41:41+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אחרי טוקלומטי: גם רן בנימין כבש ועלה שלב בפלייאוף ה-MLS",
+     "url": "https://www.israelhayom.co.il/sport/article/21953059",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:41:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f4822fd320",
+   "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:44:12+00:00",
+   "lastSeen": "2026-11-29T05:44:12+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+     "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:44:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1be053158e",
+   "title": "העיר החדשה שמקימים למגזר החרדי - במסווה של שכונה",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:49:11+00:00",
+   "lastSeen": "2026-11-29T05:49:11+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "העיר החדשה שמקימים למגזר החרדי - במסווה של שכונה",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393240",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:49:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ec339e93d",
+   "title": "הזבנג היומי, התוכנית של גברת זעפני",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:51:12+00:00",
+   "lastSeen": "2026-11-29T05:51:12+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הזבנג היומי, התוכנית של גברת זעפני",
+     "url": "https://www.israelhayom.co.il/maariv-lanoar/zbang/article/21953095",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:51:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c72d1c55f",
+   "title": "התחזית: גשמים מקומיים בצפון ובמרכז, ירידה בטמפרטורות",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:51:27+02:00",
+   "lastSeen": "2026-11-29T05:51:27+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "התחזית: גשמים מקומיים בצפון ובמרכז, ירידה בטמפרטורות",
+     "url": "https://www.ynet.co.il/news/article/h1qclqkyxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:51:27+02:00"
+    }
+   ]
+  },
+  {
+   "id": "53cab7b6d4",
+   "title": "שריפה פרצה בארבעה מבני מגורים בלוד; אין נפגעים",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T05:59:26+00:00",
+   "lastSeen": "2026-11-29T05:59:26+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "שריפה פרצה בארבעה מבני מגורים בלוד; אין נפגעים",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393245",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T05:59:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1f0de18958",
+   "title": "צפירה אחת בחניון הובילה לעימות אלים ולכריתת אצבע",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:01:18+00:00",
+   "lastSeen": "2026-11-29T06:01:18+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "צפירה אחת בחניון הובילה לעימות אלים ולכריתת אצבע",
+     "url": "https://www.israelhayom.co.il/news/crime/article/21953100",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:01:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c5425437fb",
+   "title": "היא כבר למדה לרצוח. עכשיו מישהו מתחיל לחקות אותה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:01:22+00:00",
+   "lastSeen": "2026-11-29T06:01:22+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "היא כבר למדה לרצוח. עכשיו מישהו מתחיל לחקות אותה",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/21953109",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:01:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7cc554e9c5",
+   "title": "עודד מנשה על התשוקה בזוגיות: \"זה מאבד את הכיף\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:07:30+00:00",
+   "lastSeen": "2026-11-29T06:07:30+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "עודד מנשה על התשוקה בזוגיות: \"זה מאבד את הכיף\"",
+     "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/21953111",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "45ee129d50",
+   "title": "בצל המגעים הקואליציוניים: ארבע ועדות יתכנסו היום לקידום מהלכי גוש השינוי",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:09:46+00:00",
+   "lastSeen": "2026-11-29T06:09:46+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "בצל המגעים הקואליציוניים: ארבע ועדות יתכנסו היום לקידום מהלכי גוש השינוי",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21953034",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:09:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3c2c99ea1f",
+   "title": "הברחות באמצעות בלונים בדרום: עשרות כלי נשק וסמים נתפסו",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:20:18+00:00",
+   "lastSeen": "2026-11-29T06:20:18+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "הברחות באמצעות בלונים בדרום: עשרות כלי נשק וסמים נתפסו",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393255",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:20:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "879b44a2fc",
+   "title": "הנשיא לשעבר יעמוד לדין באשמת פשעים נגד האנושות: \"הבטיח להרוג אלפים - וקיים\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:26:00+00:00",
+   "lastSeen": "2026-11-29T06:26:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הנשיא לשעבר יעמוד לדין באשמת פשעים נגד האנושות: \"הבטיח להרוג אלפים - וקיים\"",
+     "url": "https://www.israelhayom.co.il/news/world-news/other/article/21891082",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e87a2f1afa",
+   "title": "ג'ודי ניר מוזס על המחזר בניו יורק: \"חיפפתי אותו\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:27:58+00:00",
+   "lastSeen": "2026-11-29T06:27:58+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ג'ודי ניר מוזס על המחזר בניו יורק: \"חיפפתי אותו\"",
+     "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/21953294",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:27:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4fbebee9fb",
+   "title": "במקום זריקה: הכדור החדש להרזיה יימכר בהנחה של 50% למבוטחי כללית",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:37:50+00:00",
+   "lastSeen": "2026-11-29T06:37:50+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "במקום זריקה: הכדור החדש להרזיה יימכר בהנחה של 50% למבוטחי כללית",
+     "url": "https://www.israelhayom.co.il/health/article/21953284",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:37:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "101d58b1b8",
+   "title": "בן 56 פצוע בינוני בהתהפכות רכב בתל אביב",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:46:56+00:00",
+   "lastSeen": "2026-11-29T06:46:56+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "בן 56 פצוע בינוני בהתהפכות רכב בתל אביב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393265",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:46:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf9e5fadd7",
+   "title": "8 ימים אחרי הלידה: ההכרזה של כתב חדשות 12",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T06:58:01+00:00",
+   "lastSeen": "2026-11-29T06:58:01+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "8 ימים אחרי הלידה: ההכרזה של כתב חדשות 12",
+     "url": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21953480",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T06:58:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "47a5b0f04b",
+   "title": "געגועים לניינטיז? מה חדש השבוע בטלוויזיה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:06:52+00:00",
+   "lastSeen": "2026-11-29T07:06:52+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "געגועים לניינטיז? מה חדש השבוע בטלוויזיה",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/21953524",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:06:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "436af52188",
+   "title": "חשד: עשרות פורעים יהודים שרפו מגרש רכבים באזור חברון",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:12:32+02:00",
+   "lastSeen": "2026-11-29T07:12:32+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "חשד: עשרות פורעים יהודים שרפו מגרש רכבים באזור חברון",
+     "url": "https://www.ynet.co.il/news/article/rjbom4tj7g",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:12:32+02:00"
+    }
+   ]
+  },
+  {
+   "id": "53a053ca4c",
+   "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:13:27+00:00",
+   "lastSeen": "2026-11-29T07:13:27+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
+     "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:13:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "15b2b8366b",
+   "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:13:32+00:00",
+   "lastSeen": "2026-11-29T07:13:32+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+     "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:13:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "651e51758c",
+   "title": "תקועה בטרמינל, ישנה על ספסל: התיעוד של שליחת האו\"ם האנטי-ישראלית",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:22:08+00:00",
+   "lastSeen": "2026-11-29T07:22:08+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "תקועה בטרמינל, ישנה על ספסל: התיעוד של שליחת האו\"ם האנטי-ישראלית",
+     "url": "https://www.israelhayom.co.il/travel/aviation/article/21953648",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:22:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "749f5dfc91",
+   "title": "אילה חסון הקפיצה את הרייטינג - וינון מגל פתח פער",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:22:58+00:00",
+   "lastSeen": "2026-11-29T07:22:58+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אילה חסון הקפיצה את הרייטינג - וינון מגל פתח פער",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/21953701",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:22:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e446f024d0",
+   "title": "חשד לאירוע על רקע לאומני: רכב הידרדר לוואדי בירושלים, הנהגת נפצעה",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:26:16+00:00",
+   "lastSeen": "2026-11-29T07:26:16+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "חשד לאירוע על רקע לאומני: רכב הידרדר לוואדי בירושלים, הנהגת נפצעה",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393282",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:26:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "20c29be9c2",
+   "title": "טל טיטו על הפרידה מתמיר: \"שמעתי כל מיני שמועות\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:26:23+00:00",
+   "lastSeen": "2026-11-29T07:26:23+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "טל טיטו על הפרידה מתמיר: \"שמעתי כל מיני שמועות\"",
+     "url": "https://www.israelhayom.co.il/forreal/localy/article/21949664",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:26:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbab75de36",
+   "title": "ארבעה נפצעו בשני אירועי דקירה בתל אביב; שבעה חשודים נעצרו",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:28:08+00:00",
+   "lastSeen": "2026-11-29T07:28:08+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "ארבעה נפצעו בשני אירועי דקירה בתל אביב; שבעה חשודים נעצרו",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393283",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:28:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1301469571",
+   "title": "אחרי שנה: נועה קירל ודניאל פרץ מתרגשים",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:29:53+00:00",
+   "lastSeen": "2026-11-29T07:29:53+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אחרי שנה: נועה קירל ודניאל פרץ מתרגשים",
+     "url": "https://www.israelhayom.co.il/sport/offside/article/21953482",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:29:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fcfffb80c",
+   "title": "איראן: כטב\"ם אמריקני תקף במרחב הימי שלנו, שניים נפצעו",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T07:32:47+02:00",
+   "lastSeen": "2026-11-29T07:32:47+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "איראן: כטב\"ם אמריקני תקף במרחב הימי שלנו, שניים נפצעו",
+     "url": "https://www.ynet.co.il/news/article/hjea8vyyxg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T07:32:47+02:00"
+    }
+   ]
+  },
+  {
+   "id": "a53457210f",
+   "title": "צה\"ל: בלון שאליו מחוברות חבילות סמים נחת בבסיס בדרום",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T08:00:17+02:00",
+   "lastSeen": "2026-11-29T08:00:17+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "צה\"ל: בלון שאליו מחוברות חבילות סמים נחת בבסיס בדרום",
+     "url": "https://www.ynet.co.il/news/article/sy1o6nkyxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:00:17+02:00"
+    }
+   ]
+  },
+  {
+   "id": "3d4817cc16",
+   "title": "המשטרה ביקשה סיוע באיתור רדאלה אבו סיאם מטירה שנעדר כבר 5 ימים",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T08:26:16+02:00",
+   "lastSeen": "2026-11-29T08:26:16+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "המשטרה ביקשה סיוע באיתור רדאלה אבו סיאם מטירה שנעדר כבר 5 ימים",
+     "url": "https://www.ynet.co.il/news/article/syvmzrtk7x",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T08:26:16+02:00"
+    }
+   ]
+  },
+  {
+   "id": "60c5ea1424",
+   "title": "תיעוד: פורע יהודי תקף כתבת ספרדייה ביריחו",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T09:14:55+02:00",
+   "lastSeen": "2026-11-29T09:14:55+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "תיעוד: פורע יהודי תקף כתבת ספרדייה ביריחו",
+     "url": "https://www.ynet.co.il/news/article/sj2ex8tj7e",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T09:14:55+02:00"
+    }
+   ]
+  },
+  {
+   "id": "4baef7738f",
+   "title": "צבא פקיסטן ישלח כוחות נוספים לסעודיה לסייע מול החות'ים",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-11-29T09:29:21+02:00",
+   "lastSeen": "2026-11-29T09:29:21+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "צבא פקיסטן ישלח כוחות נוספים לסעודיה לסייע מול החות'ים",
+     "url": "https://www.ynet.co.il/news/article/hkxygufjxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-11-29T09:29:21+02:00"
     }
    ]
   },
@@ -5295,11 +7910,83 @@
      "time": "2026-11-28T18:53:08+00:00"
     }
    ]
+  },
+  {
+   "id": "7d0963889b",
+   "title": "יותר משלושה עשורים להסכם השלום עם ירדן: מה השתבש בדרך?",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 0,
+   "opinionOnly": true,
+   "firstSeen": "2026-11-28T23:33:18+00:00",
+   "lastSeen": "2026-11-28T23:33:18+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "יותר משלושה עשורים להסכם השלום עם ירדן: מה השתבש בדרך?",
+     "url": "https://www.israelhayom.co.il/opinions/article/21952773",
+     "tier": 2,
+     "type": "opinion",
+     "time": "2026-11-28T23:33:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d5d5d99630",
+   "title": "Journalism is quietly stifled across Latin America",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 0,
+   "opinionOnly": true,
+   "firstSeen": "2026-11-29T06:41:06+00:00",
+   "lastSeen": "2026-11-29T06:41:06+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Journalism is quietly stifled across Latin America",
+     "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+     "tier": 2,
+     "type": "opinion",
+     "time": "2026-11-29T06:41:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fff2fd75fb",
+   "title": "Is there still hope for democracy in the Middle East?",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 0,
+   "opinionOnly": true,
+   "firstSeen": "2026-11-29T07:11:21+00:00",
+   "lastSeen": "2026-11-29T07:11:21+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Is there still hope for democracy in the Middle East?",
+     "url": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+     "tier": 2,
+     "type": "opinion",
+     "time": "2026-11-29T07:11:21+00:00"
+    }
+   ]
   }
  ],
  "stats": {
-  "articles": 184,
-  "clusters": 128,
-  "multiSource": 15
+  "articles": 277,
+  "clusters": 196,
+  "multiSource": 18
  }
 }
