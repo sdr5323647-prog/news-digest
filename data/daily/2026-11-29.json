@@ -1,0 +1,402 @@
+{
+ "schema": 2,
+ "date": "2026-11-29",
+ "type": "daily",
+ "headline": "נתניהו הציע לאיזנקוט רוטציה והשניים ייפגשו הבוקר, עבאס הצהיר שחמאס ארגון טרור, והרצוג מזמין לשיחות על משפט נתניהו.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "נתניהו הציע לאיזנקוט רוטציה בממשלת אחדות; השניים ייפגשו הבוקר, ביהדות התורה נחלקו",
+   "summary": "לפי ישראל היום ומעריב, נתניהו הציע לגדי איזנקוט ממשלת אחדות עם רוטציה, ולפי ישראל היום וגם בלי בן גביר. איזנקוט השיב, לפי מעריב, כי עד כה נתקלו בסירוב והזמין את נתניהו לנהל משא ומתן אמיתי. לפי הליכוד, כפי שדווח במעריב, השניים ייפגשו היום ב-10:00. לפי ישראל היום וynet, ביהדות התורה נוצר פיצול סביב ההצעה, ובכיר במפלגה ביקר את נתניהו על כך שהוא מוותר לאיזנקוט ברוטציה.",
+   "why": "המשא ומתן הזה יקבע איזו ממשלה תקום ואילו מדיניות תנוהל, ובכלל זה בנושא גיוס חרדים.",
+   "change": "נתניהו הציע רוטציה לאיזנקוט, והשניים קבעו פגישה להיום ב-10:00.",
+   "next": "תוצאות הפגישה בין נתניהו לאיזנקוט.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "נתניהו",
+    "איזנקוט",
+    "גיוס חרדים",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21950774",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393141",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393164",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21951411",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1zwpfdkql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "abbas-hamas-terror-declaration-expected",
+   "title": "מנסור עבאס הצהיר לראשונה: חמאס הוא ארגון טרור",
+   "summary": "לפי ynet, ישראל היום ומעריב, יו\"ר רע\"ם מנסור עבאס הצהיר כי חמאס הוא ארגון טרור. לפי ישראל היום, ההצהרה עוררה זעם בעזה. בראיון בערבית, לפי מעריב, אמר עבאס כי לא עשה ויתורים בחינם.",
+   "why": "ההצהרה עשויה להשפיע על האפשרות של רע\"ם להיות חלק מהרכב קואליציוני.",
+   "change": "לאחר דיווחים אתמול על הצהרה צפויה, עבאס אכן הצהיר.",
+   "next": "תגובת הצדדים בקואליציה ובעזה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "מנסור עבאס",
+    "חמאס",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjxbwsuk7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21950428",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393157",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-27",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "netanyahu-trial-judges-recommend-dropping",
+   "title": "הרצוג הזמין את היועמ\"שית ופרקליטי נתניהו לשיחות בבית הנשיא",
+   "summary": "לפי ישראל היום, ynet ומעריב, הנשיא הרצוג קרא ליועצת המשפטית לממשלה ולסנגורי נתניהו להידברות בבית הנשיא, לאחר דברי השופטים. בית הנשיא מסר, לפי מעריב, כי היועמ\"שית נענתה ואילו ראש הממשלה לא. פרקליטי נתניהו הודיעו, לפי מעריב ו-ynet, כי יגיעו לפגישה ושיש לסיים את המשפט בהקדם.",
+   "why": "הפגישה עשויה להוביל להסדר שיסיים או ישנה את ההליך הפלילי נגד ראש הממשלה.",
+   "change": "הרצוג הזמין לשיחות בבית הנשיא, וסנגורי נתניהו הסכימו להגיע.",
+   "next": "מועד ותוצאות הפגישה בבית הנשיא.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "נתניהו",
+    "משפט נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/21953191",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393253",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393258",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1ywxsykxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk6hsstyxg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-26",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "idf-electric-workers-attack-binyamin",
+   "title": "9 חשודים נעצרו בתקיפת עובדי חברת חשמל ביו\"ש; אחד מהם חייל סדיר",
+   "summary": "לפי ישראל היום, מעריב ו-ynet, עובדי חברת החשמל הותקפו באזור בנימין, ו-9 חשודים נעצרו, ביניהם חייל בסדיר. שר הביטחון כ\"ץ גינה את התקיפה, לפי ynet ומעריב, כ\"מעשה אלימות חמור כלפי חפים מפשע\".",
+   "why": "אלימות כלפי אזרחים ביהודה ושומרון וחשד למעורבות חייל נוגעים לאכיפה ולמשמעת בצה\"ל.",
+   "change": "",
+   "next": "המשך החקירה והחלטה על הגשת כתבי אישום.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "אלימות מתנחלים",
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21950555",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393145",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkhti5uyqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "hebron-hills-shooting-palestinian-detained",
+   "title": "שלושה ישראלים, בהם שני חיילים, עוכבו בחשד למעורבות בירי לעבר פלסטיני בדרום הר חברון",
+   "summary": "לפי ynet, שלושה ישראלים, בהם שני חיילים, עוכבו בחשד למעורבות בירי לעבר פלסטיני בדרום הר חברון. לפי מעריב, צה\"ל מסר כי התפתח \"אירוע אלים\" ושלושה אזרחים ושני חיילים היו מעורבים בו.",
+   "why": "חשד לירי של ישראלים, בהם חיילים, לעבר פלסטיני מעלה שאלות על אכיפה בשטח.",
+   "change": "",
+   "next": "תוצאות החקירה.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "law"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "אלימות מתנחלים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryeuky00kqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393151",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "samaria-weapon-snatch-attempt-officer-wounded",
+   "title": "קצין נפצע בינוני בניסיון חטיפת נשק בשומרון; הפלסטינים: החשוד נהרג",
+   "summary": "לפי דובר צה\"ל, כפי שדווח במעריב, במהלך פעילות בשומרון ניסה מחבל לחטוף נשק מחייל וקצין נפצע בינוני. לפי ynet, הפלסטינים מסרו שהחשוד נהרג. לפי ישראל היום, החשוד הוא גבר בשנות ה-60 לחייו.",
+   "why": "אירועי אלימות בשטח ממשיכים להוות סיכון לכוחות ולאזרחים.",
+   "change": "",
+   "next": "בדיקת האירוע.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393188",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21952387",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkx1u300jme",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "haredi-protest-route4-deserter-arrests",
+   "title": "עשרות חרדים חסמו את כביש 4 ליד בני ברק במחאה על מעצר עריקים",
+   "summary": "לפי ynet ומעריב, עשרות חרדים חסמו את כביש 4 סמוך לבני ברק במחאה על מעצר עריקים.",
+   "why": "המחאות סביב אכיפת הגיוס נמשכות במקביל למו\"מ הקואליציוני.",
+   "change": "",
+   "next": "המשך מחאות.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "גיוס חרדים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/HJ8f3p00kXg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393211",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "spain-election-nov29",
+   "title": "בספרד מתקיימות בחירות; הימין הקיצוני עשוי להיכנס לממשלה לראשונה מזה כמעט 50 שנה",
+   "summary": "לפי אל-ג'זירה, ספרד מצביעה היום, והימין הקיצוני עשוי לקבל לראשונה תפקיד בממשלה מזה כמעט חצי יובל. התוצאות טרם פורסמו.",
+   "why": "תוצאה כזו תשנה את מפת הכוחות באיחוד האירופי.",
+   "change": "",
+   "next": "פרסום תוצאות הבחירות.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ספרד",
+    "בחירות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "iran-starlink-us-forces-report",
+   "title": "דיווח: איראן השתמשה בסטארלינק כדי לסייע בתקיפת כוחות אמריקאיים",
+   "summary": "ישראל היום ומעריב מפרסמים דיווח לפיו איראן ניצלה את רשת סטארלינק לסיוע בתקיפת כוחות ארה\"ב. הכותרות שנבדקו אינן מפרטות את מקור הדיווח, ואין אישור רשמי.",
+   "why": "אם יאושר, הדבר מעיד על יכולות איראניות בשימוש בתשתית אזרחית נגד כוחות אמריקאיים.",
+   "change": "",
+   "next": "אישור או הכחשה רשמיים.",
+   "status": "UNCONFIRMED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393217",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-29"
+  }
+ ],
+ "filtered_out": 185,
+ "note": ""
+}
