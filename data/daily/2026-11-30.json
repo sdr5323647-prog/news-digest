@@ -1,0 +1,407 @@
+{
+ "schema": 2,
+ "date": "2026-11-30",
+ "type": "daily",
+ "headline": "שיחות נתניהו–איזנקוט הסתיימו בלי הסכם, הקבינט אישר כוח בינלאומי בעזה, טראמפ מבקש מישראל להמתין עם תקיפה באיראן, והימין ניצח בספרד.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "שיחות נתניהו–איזנקוט הסתיימו ללא הסכם; איזנקוט מקטין את הסיכוי לממשלת אחדות, יאיר גולן קורא לו להודיע לנשיא שעלה בידו להקים ממשלה",
+   "summary": "לפי NYT, שיחות נתניהו ואיזנקוט הסתיימו בלי סימן להסכם על ממשלת אחדות. לפי אל-ג'זירה, איזנקוט הקטין את הסיכוי להקמת ממשלה כזו, וה-Guardian כתב שהוא נראה כדוחה את ההצעה. לפי ynet ומעריב, יאיר גולן קרא לאיזנקוט להודיע לנשיא כי \"עלה בידו\" להקים ממשלה. הדיווחים על סיכוייו נחלקים: ynet מצטט גורמים בכירים שלפיהם הוא מתכנן להשביע ממשלה כבר ביום שני, וישראל היום מצטט גורם בכיר לפיו \"אין לו ממשלה להשביע השבוע\".",
+   "why": "קביעת הרכב הממשלה הבאה תכריע את המדיניות בנושאי ביטחון, גיוס חרדים ואיראן.",
+   "change": "הפגישה בין נתניהו לאיזנקוט התקיימה ולא הניבה הסכם; איזנקוט מקטין את הסיכוי לממשלת אחדות עם נתניהו.",
+   "next": "האם איזנקוט יודיע לנשיא שעלה בידו להקים ממשלה, ואם תהיה השבעה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "נתניהו",
+    "איזנקוט",
+    "גיוס חרדים",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byorqjiyqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393824",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjck3jq1me",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21961467",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 6,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "gaza-international-force-cabinet-approval",
+   "title": "הקבינט אישר כניסת כוח בינלאומי לרצועת עזה",
+   "summary": "לפי ישראל היום, ynet ומעריב, הקבינט החליט לאפשר את כניסת הכוח הרב-לאומי לעזה. ynet מציין שההחלטה התקבלה אחרי לחץ אמריקאי כבד, ומעריב מדווח על פיילוט ראשון שייצא לדרך. נשיא המדינה הרצוג בירך על ההחלטה ושיבח את קושנר.",
+   "why": "פריסת כוח בינלאומי היא שלב מרכזי בהסדר שאחרי המלחמה ובשאלת השלטון בעזה אחרי חמאס.",
+   "change": "",
+   "next": "מועד ואופן כניסת הפיילוט הראשון של הכוח.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "כוח בינלאומי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/21960135",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryWvZWc1Xl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393595",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1rqiaq1ql",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "trump-israel-iran-attack-government-first",
+   "title": "טראמפ: ישראל לא צריכה לתקוף באיראן לפני שתקום ממשלה חדשה",
+   "summary": "לפי ישראל היום, ynet ומעריב, טראמפ אמר שישראל אינה צריכה לתקוף באיראן לפני שתקום בה ממשלה חדשה. מעריב הציג זאת כבלימה של נתניהו.",
+   "why": "עמדה אמריקאית פומבית בשאלת תקיפה ישראלית באיראן, בתקופה של מתיחות ישירה בין ארה\"ב לאיראן ושל מו\"מ קואליציוני בישראל.",
+   "change": "",
+   "next": "האם ישראל תשקול תקיפה באיראן בעת שהממשלה טרם הוקמה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "טראמפ",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/21963445",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393770",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1po11a5yml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "spain-election-nov29",
+   "title": "הבחירות בספרד: הימין ניצח וסאנצ'ס הודה בהפסד",
+   "summary": "לפי ynet, מעריב, ישראל היום ואל-ג'זירה, הימין ניצח בבחירות בספרד וראש הממשלה פדרו סאנצ'ס הודה בהפסד. לפי ynet, מפלגת הימין הקיצוני זינקה ב-17 מושבים לעומת הבחירות הקודמות. שר החוץ סער בירך על התוצאות ואמר שהן עשויות לשקם את היחסים עם ישראל.",
+   "why": "ספרד תחת סאנצ'ס הייתה בין המבקרות הבולטות של ישראל באירופה, ושינוי שלטון עשוי להשפיע על יחסי ישראל–האיחוד האירופי.",
+   "change": "הבחירות הסתיימו: הימין ניצח וסאנצ'ס הודה בהפסד (ביום המערכה פורסם רק שהימין עשוי להיכנס לממשלה).",
+   "next": "הרכבת הממשלה החדשה בספרד.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "israel_world",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "ספרד",
+    "סאנצ'ס"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkk00qz91mg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393617",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1x3x75jxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "shukron-murderer-death-penalty",
+   "title": "התביעה הצבאית תדרוש עונש מוות למחבל שרצח את נתנאל שוקרון; שב\"ס נערך ליישום החוק",
+   "summary": "לפי ישראל היום, התביעה הצבאית תדרוש עונש מוות למחבל שרצח את נתנאל שוקרון. לפי ynet ומעריב, שב\"ס נערך ליישום חוק עונש המוות למחבלים, ובכלל זה להעברת המחבל לתא \"טרום נידונים למוות\".",
+   "why": "זו אחת הפעמים הראשונות שבהן נערכים בפועל ליישום חוק עונש המוות למחבלים.",
+   "change": "",
+   "next": "פסק הדין והכרעת בית הדין הצבאי בדרישת התביעה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "security"
+   ],
+   "kind": "legal",
+   "entities": [
+    "עונש מוות",
+    "טרור"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21958321",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393573",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hju7ox51ql",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "pakistan-troops-saudi-houthis",
+   "title": "פקיסטן שולחת כוחות לסעודיה להגנה מפני החות'ים",
+   "summary": "לפי NYT ואל-ג'זירה, פקיסטן שלחה כוחות לסעודיה כדי לסייע בהגנתה על רקע המלחמה מול החות'ים.",
+   "why": "מעורבות צבאית פקיסטנית בסעודיה מרחיבה את מעגל הצדדים בעימות האזורי.",
+   "change": "",
+   "next": "היקף הכוחות ותפקידם.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סעודיה",
+    "פקיסטן",
+    "החות'ים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "iran-starlink-us-forces-report",
+   "title": "סתירה בדיווחים על שימוש איראני בסטארלינק נגד כוחות ארה\"ב: SpaceX מכחישה, איראן לא שוללת",
+   "summary": "לפי ynet, חברת SpaceX הכחישה את הדיווח על שימוש איראני בסטארלינק נגד ארה\"ב. ynet מדווח גם שאיראן לא שללה את השימוש, וטענה ש\"שלל חוקי שנתפס\" היה מעורב. הכותרות שנבדקו אינן מפרטות עובדות נוספות.",
+   "why": "אם יאושר, מדובר בשימוש בתשתית אזרחית נגד כוחות אמריקאיים.",
+   "change": "הוספה הכחשה של SpaceX ותגובה איראנית שאינה שוללת.",
+   "next": "אישור או הכחשה רשמיים נוספים.",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "security",
+    "tech",
+    "world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "סטארלינק"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkdd9akyml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjnpsnqk7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393217",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "netanyahu-iran-strike-push-claim",
+   "title": "לפי גורמים פוליטיים: נתניהו מבקש לקדם תקיפה באיראן ואיזנקוט מתנגד",
+   "summary": "לפי ynet, נתניהו ביקש מאיזנקוט הסכמה לתקיפה באיראן, ואיזנקוט השיב לפי הדיווח כי \"המודיעין לא מצדיק פעולה דחופה\". ישראל היום מצטט גורמים פוליטיים בכירים באותה רוח. אין אישור רשמי, והדברים מיוחסים לגורמים אנונימיים.",
+   "why": "אם יתברר כנכון, זה משפיע על מדיניות הביטחון ועל המשא ומתן הקואליציוני.",
+   "change": "",
+   "next": "תגובה רשמית של לשכת רה\"ם או של איזנקוט.",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "נתניהו",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byinxg9jqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rk6t60qkxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/21964559",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  }
+ ],
+ "filtered_out": 269,
+ "note": ""
+}
