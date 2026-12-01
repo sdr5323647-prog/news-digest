@@ -1,0 +1,506 @@
+{
+ "schema": 2,
+ "date": "2026-12-01",
+ "type": "daily",
+ "headline": "בנט ואיזנקוט נפגשים אחרי קריסת מגעי האחדות, הכנסת אישרה בקריאה ראשונה ביטול חוקי מערכת המשפט, ונתניהו מצהיר על עבודה עם מועצת השלום בעזה.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "בנט ואיזנקוט נפגשים אחרי קריסת מגעי האחדות; יהדות התורה: לא תהיה הימנעות בהצבעה על הממשלה",
+   "summary": "לפי ynet, בנט ואיזנקוט נפגשים אחרי קריסת המשא ומתן לממשלת אחדות, ולפי וואלה בנט צפוי למסור הצהרה בשעה 18:00. לדברי בכיר ביהדות התורה שצוטט ב-ynet, הסיעה תצביע בעד או נגד הממשלה ולא תימנע. וואלה מדווח כי ליברמן נכנס ללשכת איזנקוט בכנסת.",
+   "why": "הרכב הממשלה הבאה והעמדה של הסיעות החרדיות קובעים אם תקום ממשלה ואיזו.",
+   "change": "בנט ואיזנקוט נפגשים, בנט צפוי להצהיר ב-18:00, ויהדות התורה הבהירה שלא תימנע בהצבעה על הממשלה.",
+   "next": "הצהרת בנט הערב והמשך המגעים להקמת הממשלה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "נתניהו",
+    "איזנקוט",
+    "גיוס חרדים",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s19whviyxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1gkghokme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963856",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963866",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21968881",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "judges-committee-ag-laws-repeal-first-reading",
+   "title": "הכנסת אישרה בקריאה ראשונה את ביטול השינוי בהרכב הוועדה לבחירת שופטים ואת ביטול החלשת מעמד היועמ\"ש",
+   "summary": "הכנסת אישרה בקריאה ראשונה הצעת חוק לביטול השינוי בהרכב הוועדה לבחירת שופטים, אחרי פיליבסטר ממושך, לפי ynet. כמו כן אושרה בקריאה ראשונה הצעה לביטול החוק שהחליש את מעמד היועץ המשפטי לממשלה, לפי וואלה ו-ynet.",
+   "why": "החוקים קובעים את מבנה מערכת המשפט ואת יחסי הכוחות בין הרשויות.",
+   "change": "",
+   "next": "הכנה לקריאה שנייה ושלישית בוועדה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "מערכת המשפט",
+    "היועמ\"שית",
+    "הוועדה לבחירת שופטים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by95bdikxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963897",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21968716",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1grmciymg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963906",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "gaza-international-force-cabinet-approval",
+   "title": "נתניהו: ישראל מחויבת לעבוד עם מועצת השלום בעזה; טראמפ מכנס את המועצה",
+   "summary": "נתניהו כתב בציוץ באנגלית כי ישראל מחויבת לעבוד עם מועצת השלום בעזה, לפי ynet. לפי הניו יורק טיימס טראמפ מכנס את מועצת השלום, ולפי דיווח במעריב הבית הלבן מסר שטראמפ עודכן בהתקדמות תוכנית השלום. ישראל היום מדווח על 500 חיילים זרים בעזה.",
+   "why": "הכוח הבינלאומי ומועצת השלום יקבעו את המשך הסדר בעזה.",
+   "change": "נתניהו הצהיר על מחויבות לעבוד עם מועצת השלום, וטראמפ מכנס אותה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "כוח בינלאומי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1qetnsyqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394010",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "nidal-hasan-execution-stayed",
+   "title": "בית משפט בארה\"ה עיכב זמנית את הוצאתו להורג של נידאל חסן, מבצע הטבח בפורט הוד",
+   "summary": "שופט בארה\"ב הוציא צו עיכוב זמני להוצאתו להורג של נידאל חסן, האחראי לטבח בבסיס פורט הוד. לפי ישראל היום ההוצאה להורג הייתה אמורה להתבצע שלושה ימים לאחר מכן. הדיווחים בעיתונות הישראלית ובאל-ג'זירה מתארים את העיכוב כזמני.",
+   "why": "הליך משפטי בארה\"ב בנוגע למחבל שביצע טבח בבסיס צבאי.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "world"
+   ],
+   "kind": "legal",
+   "entities": [
+    "ארה\"ב",
+    "טרור",
+    "עונש מוות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1xmxqjjqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21969052",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394007",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "ramallah-church-arson-attempt",
+   "title": "חשד לפשיעה לאומנית ברמאללה: ניסיון הצתת כנסייה וכתובות \"נקמה\"",
+   "summary": "לפי ynet, ישראל היום, וואלה ומעריב, בכפרים פלסטיניים באזור רמאללה נעשה ניסיון הצתת כנסייה ורכבים, ורוססו כתובות כגון \"נקמה\" ו\"מלחמת דת\". הפרשה מוגדרת בחשד לפשיעה לאומנית של יהודים.",
+   "why": "המשך גל האלימות הלאומנית ביו\"ש, עם השלכות ביטחוניות ומדיניות.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "אלימות מתנחלים",
+    "פשיעה לאומנית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1te3ajkme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21969179",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963912",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394036",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "wb-extremist-violence-hq-border-police",
+   "title": "לפי וואלה: המפקדה למאבק באלימות הקיצונית ביו\"ש תועבר לפיקוד מג\"ב",
+   "summary": "לפי דיווח של וואלה, המפקדה למאבק באלימות הקיצונית ביהודה ושומרון תועבר לפיקוד מג\"ב. הפרטים על מועד ההעברה לא פורסמו במקור שנבדק.",
+   "why": "שינוי באופן הטיפול באלימות הלאומנית ביו\"ש.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "יהודה ושומרון",
+    "אלימות מתנחלים",
+    "מג\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963861",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "reserve-emergency-orders-extended",
+   "title": "הממשלה אישרה להאריך את צווי ה-8 לזימון של עד 152 אלף מילואימניקים",
+   "summary": "לפי ynet, הממשלה אישרה להאריך את צווי ה-8, שמאפשרים זימון של עד 152 אלף מילואימניקים.",
+   "why": "משפיע על עומס השירות במילואים.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "מילואים",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1rarnskml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "state-commission-bill-tibi-withdraws",
+   "title": "טיבי משך את תמיכתו בהצעת החוק להקמת ועדת חקירה ממלכתית",
+   "summary": "לפי וואלה, אחמד טיבי משך את תמיכתו בהצעת החוק להקמת ועדת חקירה ממלכתית. לפי ישראל היום הוא אמר \"אל תעלו את זה להצבעה\" וציין שחמאס הוגדר כארגון טרור.",
+   "why": "הצעת החוק לוועדת חקירה ממלכתית תלויה בתמיכה מחוץ לקואליציה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ועדת חקירה ממלכתית",
+    "7 באוקטובר",
+    "טיבי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963847",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21968347",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "lebanon-arrests-syrian-ex-general-chemical",
+   "title": "לבנון עצרה גנרל סורי לשעבר שמבוקש בחשד לקשר להתקפות בנשק כימי",
+   "summary": "לפי BBC, ניו יורק טיימס ואל-ג'זירה, לבנון עצרה גנרל סורי לשעבר, בסאם אל-חסן, שמבוקש בחשד לקשר להתקפות בנשק כימי, ביניהן ב-2013. ישראל היום מתאר אותו כיועצו של אסד ומדווח על קשר לאיראן.",
+   "why": "מעצר בכיר סורי לשעבר בשל נשק כימי, בשכנה של ישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "לבנון",
+    "נשק כימי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "gaza-khan-yunis-yellow-line-fire-dec1",
+   "title": "צה\"ל טוען: ירי לעבר חיילים בקו הצהוב; צה\"ל תקף במרחב חאן יונס",
+   "summary": "לדברי צה\"ל, בוצע ירי לעבר כוחותיו באזור הקו הצהוב בעזה ללא נפגעים, והצבא תקף בתגובה במרחב חאן יונס. הטענה מגיעה מצה\"ל כצד מעוניין, ולא נמסרה גרסה פלסטינית בדיווחים שנבדקו.",
+   "why": "הפרות של הפסקת האש בעזה.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "הפסקת אש"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjms20o1qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963914",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394037",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "russian-cargo-ship-sunk-egypt-report",
+   "title": "על פי דיווח: אוניית מטען רוסית הותקפה וטבעה מול חופי מצרים",
+   "summary": "על פי דיווח שצוטט ב-ynet ובוואלה, אוניית מטען רוסית ככל הנראה הותקפה וטבעה מול חופי מצרים. הדיווחים מקשרים זאת להתקפה אוקראינית באזור לוב, ללא אישור רשמי.",
+   "why": "תקיפה אפשרית של ספינה בים התיכון.",
+   "change": "",
+   "next": "",
+   "status": "UNCONFIRMED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה",
+    "מצרים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1shv8syxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963894",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  }
+ ],
+ "filtered_out": 140,
+ "note": ""
+}
