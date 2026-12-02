@@ -2,76 +2,6 @@
  "date": "2026-12-02",
  "articles": [
   {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-   "summary": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
-   "time": "2026-11-30T21:00:58+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-   "url": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-   "summary": "The fate of Lina Attalah and her news outlet, Mada Masr, in two court cases is seen as a test of whether the country’s independent press can survive.",
-   "time": "2026-11-30T21:59:28+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
-   "time": "2026-11-30T23:28:16+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-   "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-   "time": "2026-12-01T06:12:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-   "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-   "summary": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem Israel’s demolition of schools, killing of teachers and students, and continued imposition of conditions that make attending ",
-   "time": "2026-12-01T09:00:18+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
-   "url": "https://www.nytimes.com/video/world/middleeast/100000011300541/defending-aden-yemens-holdout-against-the-houthis.html",
-   "summary": "The war in Iran has reignited Yemen’s decade-old civil war. Saudi-backed troops are scrambling to defend against advancing Houthi fighters as the wounded are taken to the port city of Aden, the government’s provisional capital.",
-   "time": "2026-12-01T10:48:37+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
-   "url": "https://www.theguardian.com/world/commentisfree/2026/dec/01/israel-gaza-hospital-attack-mourn-dead-colleague",
-   "summary": "One day before my deployment, I was denied entry. Did that denial save my life? A buzz on my phone at 12.30am Gaza/Athens time on 12 November. I wake up and look at the screen. Two photos, side by side on my WhatsApp. In the first, Dr Rizk Abu Shaaira and I stand outside the operating room in our su",
-   "time": "2026-12-01T11:00:52+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "Guardian",
    "outlet": "Guardian",
    "title": "UN group accuses Israel of crimes against humanity in Lebanon",
@@ -1952,7 +1882,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-02T02:48:00.374042+00:00",
+ "updated": "2026-12-02T17:06:47.702201+00:00",
  "clusters": [
   {
    "id": "ea27b36c0a",
@@ -2037,72 +1967,6 @@
    ]
   },
   {
-   "id": "25c13d0262",
-   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "sourceCount": 3,
-   "outlets": [
-    "BBC",
-    "Guardian",
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 6,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-01T06:12:20+00:00",
-   "lastSeen": "2026-12-01T19:05:05+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T06:12:20+00:00"
-    },
-    {
-     "source": "BBC",
-     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T13:46:27+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T14:14:49+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Israeli settlers attack Palestinian church in occupied West Bank – video",
-     "url": "https://www.theguardian.com/world/video/2026/dec/01/israeli-settlers-attack-palestinian-church-in-occupied-west-bank-video",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T17:34:27+00:00"
-    },
-    {
-     "source": "NYT",
-     "title": "Israeli Extremists Attack 2 Churches in West Bank",
-     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T19:04:24+00:00"
-    },
-    {
-     "source": "BBC",
-     "title": "Inside a West Bank church set on fire by Israeli extremists",
-     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T19:05:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "ba68e3f8d4",
    "title": "בגיל 93: כוכב הקולנוע הבריטי מייקל קיין הלך לעולמו",
    "sourceCount": 3,
@@ -2165,6 +2029,64 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-02T01:13:47+02:00"
+    }
+   ]
+  },
+  {
+   "id": "373c5a48c4",
+   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "sourceCount": 3,
+   "outlets": [
+    "BBC",
+    "Guardian",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 5,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-01T13:46:27+00:00",
+   "lastSeen": "2026-12-01T19:05:05+00:00",
+   "articles": [
+    {
+     "source": "BBC",
+     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-01T13:46:27+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-01T14:14:49+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Israeli settlers attack Palestinian church in occupied West Bank – video",
+     "url": "https://www.theguardian.com/world/video/2026/dec/01/israeli-settlers-attack-palestinian-church-in-occupied-west-bank-video",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-01T17:34:27+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Israeli Extremists Attack 2 Churches in West Bank",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-01T19:04:24+00:00"
+    },
+    {
+     "source": "BBC",
+     "title": "Inside a West Bank church set on fire by Israeli extremists",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-01T19:05:05+00:00"
     }
    ]
   },
@@ -2758,150 +2680,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-02T01:21:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7f9560fac1",
-   "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-30T21:00:58+00:00",
-   "lastSeen": "2026-11-30T21:00:58+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-30T21:00:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5e9ab4e9fe",
-   "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-30T21:59:28+00:00",
-   "lastSeen": "2026-11-30T21:59:28+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-     "url": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-30T21:59:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a34902b1c4",
-   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-11-30T23:28:16+00:00",
-   "lastSeen": "2026-11-30T23:28:16+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-11-30T23:28:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4025cc064",
-   "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-01T09:00:18+00:00",
-   "lastSeen": "2026-12-01T09:00:18+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-     "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T09:00:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dd60faf785",
-   "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-01T10:48:37+00:00",
-   "lastSeen": "2026-12-01T10:48:37+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
-     "url": "https://www.nytimes.com/video/world/middleeast/100000011300541/defending-aden-yemens-holdout-against-the-houthis.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T10:48:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2380c96506",
-   "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-01T11:00:52+00:00",
-   "lastSeen": "2026-12-01T11:00:52+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
-     "url": "https://www.theguardian.com/world/commentisfree/2026/dec/01/israel-gaza-hospital-attack-mourn-dead-colleague",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-01T11:00:52+00:00"
     }
    ]
   },
@@ -5883,8 +5661,8 @@
   }
  ],
  "stats": {
-  "articles": 195,
-  "clusters": 148,
+  "articles": 188,
+  "clusters": 142,
   "multiSource": 10
  }
 }

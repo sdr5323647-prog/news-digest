@@ -1,0 +1,527 @@
+{
+ "schema": 2,
+ "date": "2026-12-02",
+ "type": "daily",
+ "headline": "איזנקוט צפוי להכריז על הרכבת ממשלה, טראמפ משוחח איתו לראשונה, ודוח או\"ם מאשים את ישראל בפשעי מלחמה בלבנון.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט צפוי להכריז על הרכבת ממשלה בלי נתניהו; עבאס דורש תפקיד שר לסגלוביץ'",
+   "summary": "לפי ynet, איזנקוט מתכנן להכריז בעוד 24 השעות הקרובות שעלה בידו להרכיב ממשלה. ה-NYT וה-Guardian מדווחים שהוא קרוב להרכבת ממשלה בלי נתניהו. לפי ynet, ראשי גוש השינוי נפגשו וממתינים להחלטת רבני יהדות התורה. ynet וישראל היום מדווחים על דרישת מנסור עבאס לתפקיד שר ליואב סגלוביץ' ועל כניסה לממשלה בשני שלבים.",
+   "why": "הרכב הממשלה הבאה קובע גם את מדיניות ישראל מול איראן ואת הסדרי המשפט והביטחון.",
+   "change": "איזנקוט צפוי להכריז על הצלחה בהרכבת ממשלה בתוך 24 שעות; גוש השינוי ממתין להחלטת רבני יהדות התורה, ועבאס מציג דרישות כניסה.",
+   "next": "הכרזת איזנקוט ותגובת יהדות התורה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026",
+    "גיוס חרדים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s19l5tn1qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjsd8i2yql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkhy6onkmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21977873",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "trump-eisenkot-first-talks",
+   "title": "טראמפ שוחח עם איזנקוט: \"נראה שיש לו אותן עמדות כמו שלי\"",
+   "summary": "לפי ynet, ה-Guardian ואל-ג'זירה, טראמפ ואיזנקוט שוחחו בטלפון לראשונה. טראמפ אמר כי יוכל לעבוד עם איזנקוט וכי נראה לו שיש לו עמדות דומות לשלו. לפי ישראל היום, טראמפ מסר גם פרטים מהשיחה ואמר שאיזנקוט ונתניהו דומים בסוגיית איראן.",
+   "why": "היחסים בין ראש הממשלה הצפוי לבין הנשיא האמריקני משפיעים על התיאום מול איראן ועל הסכמי האזור.",
+   "change": "",
+   "next": "המשך המגעים בין איזנקוט לבית הלבן.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkj9dunymg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/21975772",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "trump-iran-long-term-end-war",
+   "title": "טראמפ: רוצים לסיים את המלחמה באיראן לטווח ארוך; \"מעולם לא דגלתי בהחלפת המשטר\"",
+   "summary": "לפי ynet, טראמפ אמר שארה\"ב רוצה לשים סוף למלחמה עם איראן לטווח הארוך ולא הקצר. בדיווח נוסף של ynet צוטט שמעולם לא דגל בהחלפת משטר באיראן ושארה\"ב אינה מחפשת הסכם עמה.",
+   "why": "עמדת ארה\"ב קובעת אם ישראל תפעל באיראן ואילו הסדרים אפשריים באזור.",
+   "change": "",
+   "next": "תגובת איראן והמשך הצהרות הממשל.",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "טראמפ",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1ollon1ml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1kdty2jme",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "un-lebanon-war-crimes-report",
+   "title": "ועדת חקירה של האו\"ם: ישראל ככל הנראה ביצעה פשעי מלחמה בלבנון",
+   "summary": "לפי ה-NYT, חוקרי האו\"ם קבעו כי ישראל ככל הנראה ביצעה פשעי מלחמה בלבנון במלחמה מול חיזבאללה. ה-Guardian מדווח על האשמה בפשעים נגד האנושות, וה-BBC מדווח שהאו\"ם מעריך שגם ישראל וגם חיזבאללה אולי ביצעו פשעי מלחמה. הדוח מייחס את הקביעות לחוקרי האו\"ם; הטענות לא הוכרעו בהליך משפטי.",
+   "why": "הדוח עלול להשפיע על הלגיטימציה הבינלאומית של ישראל ועל הליכים משפטיים עתידיים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "law"
+   ],
+   "kind": "data",
+   "entities": [
+    "לבנון",
+    "חיזבאללה",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "ramallah-church-arson-attempt",
+   "title": "הצתת כנסיות בגדה: שליח אמריקאי גינה, מפקד פיקוד המרכז קרא ללוחמים לפעול מול הפורעים",
+   "summary": "לפי BBC, Guardian ו-NYT, מתנחלים ישראלים הציתו כנסיות בגדה המערבית, והשליח האמריקני גינה את המעשים. לפי ישראל היום, מנהיג ש\"ס אמר ש\"דין רודף\" חל על מציתי הכנסיות. מעריב מצטט את מפקד פיקוד המרכז, שאמר כי חובת הלוחמים לפעול מול הפורעים.",
+   "why": "פשיעה לאומנית ביו\"ש פוגעת בביטחון האזור וביחסי ישראל עם ארה\"ב והעולם.",
+   "change": "הדיווח הבינלאומי על הצתת כנסיות נוספות, גינוי שליח אמריקאי, וקריאת מפקד פיקוד המרכז ללוחמים לפעול מול הפורעים.",
+   "next": "חקירות ועצורים; המשך הדיון בהעברת המפקדה למג\"ב.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "society",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "פשיעה לאומנית",
+    "יהודה ושומרון",
+    "כנסיות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/21975018",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394366",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "right-wing-rally-knesset-dec1",
+   "title": "הפגנת תמיכה בממשלה מול הכנסת; נתניהו נשא דברים בהקלטה",
+   "summary": "לפי ynet, ישראל היום ומעריב, אלפים התאספו בירושלים בהפגנת הימין. נתניהו נשא דברים מוקלטים וקרא לשמור על אחדות ולא לברוח מהמערכה. איזנקוט ומפלגתו מתחו ביקורת על ההפגנה. לפי ישראל היום, צוות חדשות 13 הותקף בהפגנה.",
+   "why": "ההפגנה משקפת את המאבק על הרכבת הממשלה ועל המתח הפוליטי לקראת ההכרעה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "נתניהו",
+    "איזנקוט",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21976664",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394376",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjdt8qn1qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkwb8a3jxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "lebanon-hezbollah-protests-dec2",
+   "title": "מחאות בביירות בעקבות פרשת חומרי נפץ של חיזבאללה; חייל לבנוני נהרג",
+   "summary": "לפי אל-ג'זירה, פרצו הפגנות בביירות סביב פרשת חומרי הנפץ של חיזבאללה, וחייל לבנוני נהרג במהלכן. ישראל היום מדווח על חייל שנדרס למוות ועל זעם חיזבאללה על החלטה בממשלת לבנון. הנסיבות המדויקות לא אומתו.",
+   "why": "אי-יציבות פנימית בלבנון משפיעה על ההסדר מול ישראל וחיזבאללה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21976029",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "turkey-f35-trump-claim",
+   "title": "טראמפ: טורקיה תוותר על ה-S-400 ותקבל מטוסי F-35",
+   "summary": "לפי מעריב ואל-ג'זירה, טראמפ אמר שארה\"ב תספק לטורקיה מטוסי F-35 ושטורקיה הסכימה לוותר על מערכות ה-S-400 הרוסיות. הדברים הם הצהרה של טראמפ; לא נמסר אישור טורקי בדיווחים שנבדקו.",
+   "why": "מכירת F-35 לטורקיה עשויה לשנות את מאזן הכוחות האווירי מול ישראל.",
+   "change": "",
+   "next": "תגובה רשמית של טורקיה.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "statement",
+   "entities": [
+    "טורקיה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394329",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "saudi-qatar-defence-pact",
+   "title": "סעודיה וקטאר חתמו על הסכם הגנה לתיאום משותף",
+   "summary": "לפי בלוג החדשות החי של אל-ג'זירה על המלחמה עם איראן, סעודיה וקטאר חתמו על הסכם הגנה לתיאום משותף. פרטי ההסכם לא פורטו במקור שנבדק.",
+   "why": "בריתות ביטחון חדשות במפרץ משפיעות על מערך האיומים האזורי.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "סעודיה",
+    "קטאר",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "winter-storm-dec3",
+   "title": "סערה חורפית תגיע ביום רביעי: גשם עז, הצפות בחוף ושלג בחרמון",
+   "summary": "לפי ישראל היום, צפויים עד כ-100 מ\"מ גשם ביום, הצפות בערי החוף ושלג בחרמון. ynet מדווח, בהסתמך על השירות המטאורולוגי, על מערכת גשם, ברד והצפות שתגיע לחוף הדרומי ובהמשך למרכז.",
+   "why": "אזהרה לציבור בנוגע לנסיעות, הצפות ונזק אפשרי.",
+   "change": "",
+   "next": "התפתחות הסערה מיום רביעי.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society"
+   ],
+   "kind": "data",
+   "entities": [
+    "מזג אוויר",
+    "סערה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/weather/article/21974423",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hko4pjnyxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/weather/article/21977864",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "hamas-air-wing-deputy-khan-yunis",
+   "title": "לפי מעריב: סגן ראש המערך האווירי של חמאס חוסל בחאן יונס",
+   "summary": "על פי דיווח של מעריב, סגן ראש המערך האווירי של חמאס חוסל בחאן יונס, ופיתח אמצעי לחימה. הפרטים לא אומתו ממקור נוסף או רשמי.",
+   "why": "פגיעה בבכירי חמאס קשורה למצב הביטחוני בגבול עזה.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394385",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "houthi-strike-saudi-yemeni-soldiers",
+   "title": "על פי דיווח של ה-Guardian: תקיפת חות'ים בסעודיה הרגה 60 חיילים תימנים",
+   "summary": "על פי דיווח של ה-Guardian, תקיפה של החות'ים בסעודיה הרגה כ-60 חיילים תימנים. המקור משתמש בלשון \"לפי הדיווחים\" והמספר לא אומת באופן עצמאי.",
+   "why": "החרפה בין החות'ים לסעודיה משפיעה על יציבות האזור וקווי השיט.",
+   "change": "",
+   "next": "",
+   "status": "UNCONFIRMED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "חות'ים",
+    "סעודיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-02"
+  }
+ ],
+ "filtered_out": 132,
+ "note": ""
+}
