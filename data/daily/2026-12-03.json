@@ -1,0 +1,345 @@
+{
+ "schema": 2,
+ "date": "2026-12-03",
+ "type": "daily",
+ "headline": "בנט שולל ממשלה הנשענת על המשותפת ולפיד שולל ישיבה עם נתניהו; ההוצאה להורג של נידאל חסן מתקרבת; גנרל סורי לשעבר נעצר בצרפת.",
+ "events": [
+  {
+   "change": "בנט הודיע שלא יתמוך בממשלה שנשענת על המשותפת; לפיד חזר על סירובו לשבת עם נתניהו; איזנקוט ממשיך במגעים.",
+   "next": "תגובת איזנקוט ושאר מפלגות גוש השינוי, והמשך המגעים להרכבת הממשלה.",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "coalition-building-after-election",
+   "title": "בנט: לא נתמוך בממשלה שנשענת על הרשימה המשותפת; לפיד: לא נשב עם נתניהו",
+   "summary": "נפתלי בנט הודיע בהצהרה מיוחדת שמפלגתו לא תתמוך בהקמת ממשלה שנשענת על הרשימה המשותפת, ואמר שהוא בעד ממשלה אך לא כזו. יו\"ר המשותפת תקף את בנט. יאיר לפיד מסר שהוא וחבריו לא ישבו בממשלה עם נתניהו בשום הרכב. איזנקוט מסר שהוא ממשיך בשיחות עם השותפים העתידיים.",
+   "why": "עמדת בנט מצמצמת את אפשרויות איזנקוט להרכיב ממשלה בלי נתניהו.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026"
+   ],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21985402",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394776",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964315",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk8mjg0kxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-10-29",
+   "sourceCount": 5
+  },
+  {
+   "change": "צו העיכוב בוטל ובית המשפט אישר את המשך ההליך להוצאה להורג.",
+   "next": "קביעת מועד ההוצאה להורג.",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "nidal-hasan-execution-stayed",
+   "title": "בארה\"ב נדחתה ההחלטה לעכב את הוצאתו להורג של נידאל חסן, שרצח 13 בפורט הוד",
+   "summary": "לפי ynet, מעריב וואלה, צו העיכוב שהוטל על הוצאתו להורג של נידאל חסן בוטל. חסן הורשע ברצח 13 בני אדם בבסיס פורט הוד ב-2009 וצפוי כעת להיות מוצא להורג.",
+   "why": "הכרעה בתיק הטרור הבולט ביותר שהתנהל בבסיס צבאי אמריקאי.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "world"
+   ],
+   "kind": "legal",
+   "entities": [
+    "נידאל חסן",
+    "ארה\"ב"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skqvxqc1me",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394826",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964337",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-01",
+   "sourceCount": 3
+  },
+  {
+   "change": "הגנרל הוסגר מלבנון לצרפת ונעצר שם.",
+   "next": "המשך ההליך המשפטי בצרפת.",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "lebanon-arrests-syrian-ex-general-chemical",
+   "title": "גנרל סורי לשעבר שהוסגר מלבנון נעצר בצרפת בחשד לקשר להתקפות כימיות ב-2013",
+   "summary": "לפי אל-ג'זירה והגרדיאן, לבנון הסגירה לצרפת גנרל סורי לשעבר החשוד בקשר להתקפות בנשק כימי ב-2013. ynet, מעריב וואלה מדווחים שהוא היה יועצו הצבאי והביטחוני הבכיר של אסד ונעצר בצרפת.",
+   "why": "צעד משפטי בינלאומי נגד בכיר לשעבר במשטר אסד, הנוגע ליציבות האזור ולמערכת היחסים בין לבנון לסוריה.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "סוריה",
+    "אסד",
+    "לבנון"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sj5mj1r1mx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964314",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-01",
+   "sourceCount": 4
+  },
+  {
+   "change": "",
+   "next": "תגובה סעודית או אמריקאית אפשרית.",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "houthi-missile-riyadh-dec3",
+   "title": "סעודיה: יורט טיל חות'י שוגר לעבר ריאד, ארבעה נפצעו",
+   "summary": "לפי ynet וואלה, סעודיה מסרה שטיל שוגר על ידי החות'ים לעבר ריאד יורט, ורסיסים פגעו בבניין משרדים. ארבעה בני אדם נפצעו.",
+   "why": "המשך התקפות החות'ים על סעודיה מעמיק את הלחימה באזור.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "החות'ים",
+    "סעודיה"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sy09obajqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964340",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-03",
+   "sourceCount": 2
+  },
+  {
+   "change": "",
+   "next": "פירוט היקף הסיוע ותגובת ישראל.",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "trump-syria-military-aid",
+   "title": "טראמפ קבע: סוריה זכאית לקבל סיוע צבאי אמריקאי",
+   "summary": "לפי וואלה וישראל היום, נשיא ארה\"ב טראמפ אישר שסוריה זכאית לקבל סיוע צבאי מארה\"ב, בנימוק שהצעד יחזק את ביטחון ארה\"ב.",
+   "why": "שינוי במדיניות ארה\"ב כלפי סוריה, הגובלת בישראל.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "סוריה",
+    "ארה\"ב",
+    "טראמפ"
+   ],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964285",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21984301",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-03",
+   "sourceCount": 2
+  }
+ ],
+ "unverified": [
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "trump-hegseth-replacement-report",
+   "title": "על פי דיווח: טראמפ התייעץ עם מקורבים מי יוכל להחליף את שר ההגנה הגסת'",
+   "summary": "על פי דיווח שצוטט בוואלה, מעריב ו-ynet, טראמפ שאל יועצים ומקורבים מי יכול להחליף את שר ההגנה פיט הגסת'. לא נמסרה אישור רשמי.",
+   "why": "החלפת שר ההגנה האמריקני תשפיע על המדיניות הצבאית של ארה\"ב, כולל מול איראן.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "טראמפ",
+    "ארה\"ב"
+   ],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by7iqmc1ml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394823",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964335",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-03",
+   "sourceCount": 3
+  },
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "iran-energy-infrastructure-threat",
+   "title": "איראן איימה לפגוע בתשתיות אנרגיה באזור; על פי דיווח, נתניהו מקדם מערכה נגד תשתיות האנרגיה האיראניות",
+   "summary": "לפי מעריב, איראן מאיימת שתפגע בתשתיות האנרגיה באזור אם מתקניה יותקפו. ישראל היום מביא דיווח שלפיו נתניהו מקדם מערכה להשמדת תשתיות האנרגיה באיראן. הדיווח והאיום לא אומתו ממקור רשמי.",
+   "why": "תקיפה בתשתיות אנרגיה עלולה להרחיב את המלחמה ולהשפיע על שוקי האנרגיה ועל ישראל.",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "נתניהו"
+   ],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394767",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21986487",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-03",
+   "sourceCount": 2
+  },
+  {
+   "change": "",
+   "next": "",
+   "noise": [],
+   "lastUpdated": "2026-12-03",
+   "id": "houthi-claim-israeli-drone-yemen",
+   "title": "החות'ים טוענים כי הפילו כטב\"ם סיור ישראלי בצפון תימן",
+   "summary": "לטענת החות'ים, כטב\"ם סיור ישראלי הופל בצפון תימן. הטענה פורסמה בוואלה ולא אומתה, ולא נמסרה תגובה ישראלית בדיווח.",
+   "why": "טענה על פעילות ישראלית בתימן, שעדיין לא אושרה.",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "statement",
+   "entities": [
+    "החות'ים",
+    "תימן"
+   ],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383964280",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "firstSeen": "2026-12-03",
+   "sourceCount": 1
+  }
+ ],
+ "filtered_out": 135,
+ "note": ""
+}
