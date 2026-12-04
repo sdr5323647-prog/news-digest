@@ -1,0 +1,323 @@
+{
+ "schema": 2,
+ "date": "2026-12-04",
+ "type": "daily",
+ "headline": "איזנקוט: ממשלה רחבה, ואם לא – ממשלת חירום או בחירות; עימות בדרום סוריה; נתניהו מציע להקפיא את הרפורמה.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט: פועל להקמת ממשלה רחבה, ואם לא יצליח – ממשלת חירום או חזרה לבוחר; שישה ח\"כים נפרדו מבנט",
+   "summary": "לפי מעריב, ישראל היום ו-ynet, איזנקוט אמר שהוא פועל להקים ממשלה רחבה ככל הניתן, ואם לא יצליח יביא להצבעה ממשלת חירום לאומית או יחזור אל הבוחר. ynet מדווח שבסיום פגישת ראשי גוש השינוי סוכמו העקרונות להמשך הקמת הממשלה, וישראל היום מוסיף שההכרעה תחכה למוצאי שבת. לפי ynet וישראל היום, שישה חברי סיעת \"ביחד\" שנפרדו מבנט מינו את איתן גינזבורג ליו\"ר זמני ונפגשו עם אנשי איזנקוט.",
+   "why": "פיצול סיעת בנט ומועד ההכרעה קובעים אם איזנקוט יצליח להרכיב ממשלה או שיוחזר הסיפור לקלפיות.",
+   "change": "איזנקוט הציג מסלולי חלופה (ממשלת חירום או חזרה לבוחר); שישה ח\"כים נפרדו מבנט ומינו יו\"ר זמני לסיעה; גוש השינוי סיכם עקרונות והכרעה צפויה במוצאי שבת.",
+   "next": "הכרעת גוש השינוי במוצאי שבת.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997365",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395379",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/H1MC8Bll7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sylxt8jg7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997294",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "south-syria-armed-clash",
+   "title": "דרום סוריה: חמושים ירו לעבר כוחות צה\"ל; לפי כ\"ץ חוסלו ארבעה מחבלים",
+   "summary": "לפי מעריב, ישראל היום ו-ynet, צה\"ל זיהה חמושים שהתקרבו למרחב האבטחה בדרום סוריה. לפי ynet, החמושים ירו לעבר רחפן צה\"לי שנפל באזור, ומסוק קרב ירה לעברם. שר הביטחון כ\"ץ מסר ש\"ארבעה מחבלים חוסלו\", וצה\"ל מסר שאחד ממסוקי הקרב נפגע קלות. צירים בדרום הגולן נסגרו ותושבי חיספין הונחו להיכנס למרחב מוגן.",
+   "why": "עימות ישיר בגבול הצפוני עם סוריה, שבו צה\"ל מחזיק מוצבים.",
+   "change": "",
+   "next": "תחקיר צה\"ל והאם יימשכו הכוחות באזור.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395348",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21996924",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by3qlmelxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sy5mssegxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rywizixgqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "netanyahu-reform-freeze-commission-offer",
+   "title": "נתניהו: אקפיא את הרפורמה ומוכן לוועדת חקירה ממלכתית עם שופט מוסכם",
+   "summary": "לפי ישראל היום ו-ynet, נתניהו קרא שוב לאחדות ואמר שיקפיא את הרפורמה ושהוא מוכן להקמת ועדת חקירה ממלכתית בראשות שופט מוסכם. לפי הדיווחים אלו הצהרות של נתניהו, ולא הוצג מנגנון ליישומן.",
+   "why": "הצעה כזו עשויה להשפיע על חישובי גוש השינוי ועל שאלת ועדת החקירה, שעמדה במרכז הבחירות.",
+   "change": "",
+   "next": "תגובת איזנקוט וגוש השינוי.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "נתניהו",
+    "ועדת חקירה ממלכתית",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997043",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1qcg4ggxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "syrian-officers-killed-saudi",
+   "title": "קציני צבא סורים נהרגו באירוע במדינת סעודיה; גופותיהם הוחזרו לדמשק",
+   "summary": "לפי ה-NYT, קציני צבא סורים נהרגו באירוע בסעודיה. אל-ג'זירה מדווחת שגופות הקצינים שנהרגו בבסיס ימי סעודי הוחזרו לדמשק. הדיווחים שנבדקו אינם מפרטים את נסיבות האירוע.",
+   "why": "אירוע ביטחוני שמערב את צבא סוריה בסעודיה, על רקע ההסלמה באזור.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "סעודיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "binyamin-outposts-evacuation-clashes",
+   "title": "שלושה לוחמי מג\"ב נפצעו בהפרות סדר בעקבות מבצע אכיפה במאחזים",
+   "summary": "לפי ישראל היום, מעריב ו-ynet, שלושה לוחמי מג\"ב נפצעו בהפרות סדר ביהודה ושומרון, בעקבות מבצע אכיפה במאחזים בלתי חוקיים. לפי הדיווחים נעשה שימוש באבנים, דוקרנים וגז פלפל.",
+   "why": "המשך החיכוך בין כוחות הביטחון לפורעים במאחזים.",
+   "change": "מבצע אכיפה חדש במאחזים הוביל להפרות סדר ולפציעת שלושה לוחמי מג\"ב.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "מג\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21997466",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395384",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkra2rglql",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-11",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "hawara-arson-arrests",
+   "title": "שלושה תושבי יהודה ושומרון נעצרו בחשד להצתה בחווארה; בחזקתם נמצאו נשק וכלי תקיפה",
+   "summary": "לפי ישראל היום ו-ynet, שלושה חשודים נעצרו בעקבות ההצתה וריסוס הכתובות בחווארה, ובכלי הרכב שלהם נמצאו אקדחים, רובה וכלי תקיפה. ynet מדווח שמעצרם הוארך.",
+   "why": "מעצרים בפרשת אלימות נגד פלסטינים, בהמשך לביקורת הציבורית והמשפטית על הטיפול באלימות כזו.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "law"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "חווארה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/21996535",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkqvhzegml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry3xubeeqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-04"
+  },
+  {
+   "id": "russia-nuclear-center-accident",
+   "title": "רוסיה: חמישה הרוגים באירוע חירום במרכז מחקר גרעיני",
+   "summary": "לפי ynet, הדיווח הרוסי תיאר \"מקרה חירום רציני\" במרכז חקר גרעיני בעיירה סגורה, ללא סכנה לסביבה, וחמישה בני אדם נהרגו. רוסיה מסרה שהאירוע הוא תוצאה של פיצוץ ספונטני. זלנסקי אמר שאוקראינה תקפה מתקנים צבאיים-תעשייתיים באותו מחוז; ישראל היום מצטט הערכה ל\"אירוע בעל השלכות חמורות\".",
+   "why": "אירוע במתקן גרעיני במדינה בעימות פעיל; הסיבה הרשמית שמסרה רוסיה לא אומתה ממקור עצמאי.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjiwmqlgml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rya2axgexl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21997155",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-04"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 240,
+ "note": ""
+}

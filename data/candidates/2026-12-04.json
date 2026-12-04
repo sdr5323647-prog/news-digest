@@ -2,26 +2,6 @@
  "date": "2026-12-04",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-   "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-   "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and ",
-   "time": "2026-12-03T08:59:58+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-   "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-   "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the tec",
-   "time": "2026-12-03T11:02:37+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "BBC",
    "outlet": "BBC",
    "title": "Race to form new Israeli governing coalition hit by ultimatum",
@@ -3362,7 +3342,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-04T14:57:22.968365+00:00",
+ "updated": "2026-12-04T17:06:14.056128+00:00",
  "clusters": [
   {
    "id": "7bed2598ff",
@@ -4727,54 +4707,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-04T13:40:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "18e796035b",
-   "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-03T08:59:58+00:00",
-   "lastSeen": "2026-12-03T08:59:58+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-     "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-03T08:59:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8beb7017e4",
-   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-03T11:02:37+00:00",
-   "lastSeen": "2026-12-03T11:02:37+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-     "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-03T11:02:37+00:00"
     }
    ]
   },
@@ -10108,8 +10040,8 @@
   }
  ],
  "stats": {
-  "articles": 336,
-  "clusters": 255,
+  "articles": 334,
+  "clusters": 253,
   "multiSource": 16
  }
 }
