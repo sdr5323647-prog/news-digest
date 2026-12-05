@@ -1,0 +1,397 @@
+{
+ "schema": 2,
+ "date": "2026-12-05",
+ "type": "daily",
+ "headline": "איזנקוט לקראת מועד אחרון להקמת ממשלה, תקרית בדרום סוריה והתרסקות F-16 אמריקני במצר הורמוז.",
+ "events": [
+  {
+   "id": "us-f16-hormuz-crash",
+   "title": "מטוס F-16 אמריקני התרסק סמוך למצר הורמוז; הטייס חולץ",
+   "summary": "לפי ynet, צבא ארה\"ב אישר את חילוץ הטייס, שנטש את המטוס סמוך לחופי עומאן. לפי אל-ג'זירה ו-NYT המטוס התרסק אל תוך המצר. טראמפ אמר שהטייס במצב מצוין ושייתכן שהמטוס נפגע. סיבת ההתרסקות לא נקבעה: ynet מביא דיווח על הערכה בפנטגון שאיראן הפילה אותו, ובאיראן נמסרו גרסאות שונות, כולל הכחשה.",
+   "why": "אובדן מטוס קרב אמריקני באזור הלחימה מול איראן עלול להשפיע על המשך ההסלמה ועל המגעים ביניהן.",
+   "change": "",
+   "next": "הבהרת סיבת ההתרסקות ותגובה אמריקנית אפשרית.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "מצר הורמוז"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjidpw11e7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1afpalg7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "south-syria-armed-clash",
+   "title": "דרום סוריה: צה\"ל מסר שששת החמושים חוסלו; הערכה שתכננו פיגוע",
+   "summary": "לפי ynet, צה\"ל מסר שששת החמושים שירו לעבר כוחותיו בדרום סוריה חוסלו, ושאחד ממסוקי הקרב נפגע קלות. בהערכה בצה\"ל, לפי ynet, החמושים תכננו פיגוע. ישראל היום מדווח על חשד להכוונה איראנית. לפי גורם סורי שצוטט ב-ynet ובמעריב, נפתחו ערוצי תקשורת דחופים בין סוריה לארה\"ב.",
+   "why": "תקרית בגבול הצפוני בתקופה של מתיחות אזורית, עם ממד אמריקני-סורי.",
+   "change": "צה\"ל מסר ששת החמושים חוסלו (לעומת ארבעה בדיווח הקודם); בצה\"ל מעריכים שתכננו פיגוע; גורם סורי מסר על ערוצי קשר דחופים עם ארה\"ב.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21996924",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjrserlxml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395399",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rywizixgqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט: מועד אחרון ביום ראשון להקמת ממשלה; הוא מקווה להקימה בתוך שבוע",
+   "summary": "לפי NYT וה-Guardian, איזנקוט פועל להקים ממשלה לפני מועד שנקבע ליום ראשון, ואמר שהוא מקווה שתקום בתוך שבוע. לפי ynet וישראל היום, הוא אמר שלא יהסס לחזור אל הבוחר אם לא יצליח, ולא שלל ממשלת חירום זמנית.",
+   "why": "הרכב הממשלה הבאה יקבע את מדיניות הביטחון והחוץ, ובכלל זה מול איראן.",
+   "change": "נמסר על מועד אחרון ביום ראשון ועל תקווה להקים ממשלה בתוך שבוע; איזנקוט חזר על האפשרות לפנות שוב לבוחר.",
+   "next": "סיום השבת והמשך המגעים ביום ראשון.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/H1MC8Bll7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997365",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "bihad-split-interim-chair",
+   "title": "שישה חברי כנסת מסיעת \"ביחד\" שהתנתקו מבנט מינו את איתן גינזבורג ליו\"ר זמני",
+   "summary": "לפי ynet וישראל היום, ששת חברי הסיעה שהתנתקו מבנט הודיעו שח\"כ איתן גינזבורג ישמש יו\"ר זמני של הסיעה, והם ימשיכו בלעדיו.",
+   "why": "פיצול בסיעה משנה את מערך הכוחות במגעים להקמת הממשלה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "בנט",
+    "ביחד",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rygi11heemg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997294",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "vance-gulf-iran-messages",
+   "title": "דיווח: ואנס נפגש עם בכירים מקטאר ומהאמירויות כדי לתאם מסרים מול איראן",
+   "summary": "לפי ynet וישראל היום, סגן הנשיא ואנס נפגש עם בכירים מקטאר ומהאמירויות כדי לתאם מסרים מול איראן. ynet מדווח בנפרד שאיראן ביקשה סיוע מבריטניה בתיווך מול ארה\"ב, וראש ממשלת פקיסטן הזמין את ארה\"ב ואיראן לחדש את שיחות המשא ומתן באיסלאמאבאד.",
+   "why": "ערוצי תיווך פעילים עשויים להשפיע על האפשרות להפסקת המלחמה באיראן.",
+   "change": "",
+   "next": "מעקב אחר תגובת איראן וארה\"ב להצעות התיווך.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "קטאר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1augcxx7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syclqvbxqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryc158exxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "pakistan-mine-hostages",
+   "title": "פקיסטן: 30 בני אדם, בהם אזרחים זרים, נחטפו במתקפה על אתר כרייה במערב המדינה",
+   "summary": "לפי ynet ואל-ג'זירה, חמושים מארגון בדלני חטפו כ-30 בני אדם, ובהם אזרחים זרים, באתר הכרייה של בריק במערב פקיסטן.",
+   "why": "אירוע חטיפה המערב אזרחים זרים ועלול לעורר תגובה בינלאומית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "פקיסטן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry7sog11xqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "china-tunnel-fire",
+   "title": "סין: 26 הרוגים בשריפה במנהרת כביש מהיר",
+   "summary": "לפי ynet ואל-ג'זירה, 26 בני אדם נהרגו בשריפה במנהרת כביש מהיר בסין. לפי אל-ג'זירה, נהג משאית נעצר.",
+   "why": "אחד האסונות הקשים בכבישים בסין בתקופה האחרונה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סין"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjpe11ebxxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "nidal-hasan-execution",
+   "title": "בית המשפט העליון בארה\"ב דחה בקשה לעיכוב ההוצאה להורג של ניידל חסן",
+   "summary": "לפי ישראל היום, אל-ג'זירה ו-ynet, בית המשפט העליון דחה את הבקשה לעכב את ההוצאה להורג של ניידל חסן, שרצח 13 בני אדם בבסיס בטקסס. לפי ישראל היום ההוצאה להורג צפויה מחר.",
+   "why": "סוף ההליכים המשפטיים בתיק טרור מוכר בארה\"ב.",
+   "change": "",
+   "next": "ההוצאה להורג, לפי ישראל היום, צפויה מחר.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "world"
+   ],
+   "kind": "legal",
+   "entities": [
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/21998311",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkqy89xxxl",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "hormuz-mine-boat-tanker-claim",
+   "title": "לפי סנטקום: תקפנו כשב\"ם איראני שניסה להניח מוקשים במצר הורמוז",
+   "summary": "לפי הודעת סנטקום שצוטטה ב-ynet, כוחות ארה\"ב תקפו כלי שיט איראני בלתי מאויש שניסה להניח מוקשים בהורמוז. מעריב מדווח בנפרד על התפוצצות מכלית נפט במצר. הטענה של סנטקום, צד מעוניין, לא אומתה ממקור עצמאי, ולא התקבלה גרסה איראנית בדיווחים שנבדקו.",
+   "why": "פעילות צבאית במצר הורמוז משפיעה על שיט ועל שוק האנרגיה.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "מצר הורמוז"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syn4xkleml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395445",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  }
+ ],
+ "filtered_out": 149,
+ "note": ""
+}

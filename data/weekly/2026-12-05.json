@@ -1,0 +1,521 @@
+{
+ "schema": 2,
+ "date": "2026-12-05",
+ "type": "weekly",
+ "headline": "השבוע: איזנקוט פועל להקמת ממשלה לקראת מועד אחרון, הלחימה מול איראן הגיעה להורמוז ולדרום סוריה, והימין ניצח בבחירות בספרד.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט: מועד אחרון ביום ראשון להקמת ממשלה; הוא מקווה להקימה בתוך שבוע",
+   "summary": "לפי NYT וה-Guardian, איזנקוט פועל להקים ממשלה לפני מועד שנקבע ליום ראשון, ואמר שהוא מקווה שתקום בתוך שבוע. לפי ynet וישראל היום, הוא אמר שלא יהסס לחזור אל הבוחר אם לא יצליח, ולא שלל ממשלת חירום זמנית.",
+   "why": "הרכב הממשלה הבאה יקבע את מדיניות הביטחון והחוץ, ובכלל זה מול איראן.",
+   "change": "נמסר על מועד אחרון ביום ראשון ועל תקווה להקים ממשלה בתוך שבוע; איזנקוט חזר על האפשרות לפנות שוב לבוחר.",
+   "next": "סיום השבת והמשך המגעים ביום ראשון.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/H1MC8Bll7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21997365",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "spain-election-nov29",
+   "title": "הבחירות בספרד: הימין ניצח וסאנצ'ס הודה בהפסד",
+   "summary": "לפי ynet, מעריב, ישראל היום ואל-ג'זירה, הימין ניצח בבחירות בספרד וראש הממשלה פדרו סאנצ'ס הודה בהפסד. לפי ynet, מפלגת הימין הקיצוני זינקה ב-17 מושבים לעומת הבחירות הקודמות. שר החוץ סער בירך על התוצאות ואמר שהן עשויות לשקם את היחסים עם ישראל.",
+   "why": "ספרד תחת סאנצ'ס הייתה בין המבקרות הבולטות של ישראל באירופה, ושינוי שלטון עשוי להשפיע על יחסי ישראל–האיחוד האירופי.",
+   "change": "הבחירות הסתיימו: הימין ניצח וסאנצ'ס הודה בהפסד (ביום המערכה פורסם רק שהימין עשוי להיכנס לממשלה).",
+   "next": "הרכבת הממשלה החדשה בספרד.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "israel_world",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "ספרד",
+    "סאנצ'ס"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkk00qz91mg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393617",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1x3x75jxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-29",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "gaza-international-force-cabinet-approval",
+   "title": "נתניהו: ישראל מחויבת לעבוד עם מועצת השלום בעזה; טראמפ מכנס את המועצה",
+   "summary": "נתניהו כתב בציוץ באנגלית כי ישראל מחויבת לעבוד עם מועצת השלום בעזה, לפי ynet. לפי הניו יורק טיימס טראמפ מכנס את מועצת השלום, ולפי דיווח במעריב הבית הלבן מסר שטראמפ עודכן בהתקדמות תוכנית השלום. ישראל היום מדווח על 500 חיילים זרים בעזה.",
+   "why": "הכוח הבינלאומי ומועצת השלום יקבעו את המשך הסדר בעזה.",
+   "change": "נתניהו הצהיר על מחויבות לעבוד עם מועצת השלום, וטראמפ מכנס אותה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "כוח בינלאומי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1qetnsyqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394010",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-12-01"
+  },
+  {
+   "id": "ramallah-church-arson-attempt",
+   "title": "הצתת כנסיות בגדה: שליח אמריקאי גינה, מפקד פיקוד המרכז קרא ללוחמים לפעול מול הפורעים",
+   "summary": "לפי BBC, Guardian ו-NYT, מתנחלים ישראלים הציתו כנסיות בגדה המערבית, והשליח האמריקני גינה את המעשים. לפי ישראל היום, מנהיג ש\"ס אמר ש\"דין רודף\" חל על מציתי הכנסיות. מעריב מצטט את מפקד פיקוד המרכז, שאמר כי חובת הלוחמים לפעול מול הפורעים.",
+   "why": "פשיעה לאומנית ביו\"ש פוגעת בביטחון האזור וביחסי ישראל עם ארה\"ב והעולם.",
+   "change": "הדיווח הבינלאומי על הצתת כנסיות נוספות, גינוי שליח אמריקאי, וקריאת מפקד פיקוד המרכז ללוחמים לפעול מול הפורעים.",
+   "next": "חקירות ועצורים; המשך הדיון בהעברת המפקדה למג\"ב.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "society",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "פשיעה לאומנית",
+    "יהודה ושומרון",
+    "כנסיות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/21975018",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1394366",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-02"
+  },
+  {
+   "id": "us-f16-hormuz-crash",
+   "title": "מטוס F-16 אמריקני התרסק סמוך למצר הורמוז; הטייס חולץ",
+   "summary": "לפי ynet, צבא ארה\"ב אישר את חילוץ הטייס, שנטש את המטוס סמוך לחופי עומאן. לפי אל-ג'זירה ו-NYT המטוס התרסק אל תוך המצר. טראמפ אמר שהטייס במצב מצוין ושייתכן שהמטוס נפגע. סיבת ההתרסקות לא נקבעה: ynet מביא דיווח על הערכה בפנטגון שאיראן הפילה אותו, ובאיראן נמסרו גרסאות שונות, כולל הכחשה.",
+   "why": "אובדן מטוס קרב אמריקני באזור הלחימה מול איראן עלול להשפיע על המשך ההסלמה ועל המגעים ביניהן.",
+   "change": "",
+   "next": "הבהרת סיבת ההתרסקות ותגובה אמריקנית אפשרית.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "מצר הורמוז"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjidpw11e7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1afpalg7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "south-syria-armed-clash",
+   "title": "דרום סוריה: צה\"ל מסר שששת החמושים חוסלו; הערכה שתכננו פיגוע",
+   "summary": "לפי ynet, צה\"ל מסר שששת החמושים שירו לעבר כוחותיו בדרום סוריה חוסלו, ושאחד ממסוקי הקרב נפגע קלות. בהערכה בצה\"ל, לפי ynet, החמושים תכננו פיגוע. ישראל היום מדווח על חשד להכוונה איראנית. לפי גורם סורי שצוטט ב-ynet ובמעריב, נפתחו ערוצי תקשורת דחופים בין סוריה לארה\"ב.",
+   "why": "תקרית בגבול הצפוני בתקופה של מתיחות אזורית, עם ממד אמריקני-סורי.",
+   "change": "צה\"ל מסר ששת החמושים חוסלו (לעומת ארבעה בדיווח הקודם); בצה\"ל מעריכים שתכננו פיגוע; גורם סורי מסר על ערוצי קשר דחופים עם ארה\"ב.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/21996924",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjrserlxml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395399",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rywizixgqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-05"
+  },
+  {
+   "id": "abbas-hamas-terror-declaration-expected",
+   "title": "מנסור עבאס הצהיר לראשונה: חמאס הוא ארגון טרור",
+   "summary": "לפי ynet, ישראל היום ומעריב, יו\"ר רע\"ם מנסור עבאס הצהיר כי חמאס הוא ארגון טרור. לפי ישראל היום, ההצהרה עוררה זעם בעזה. בראיון בערבית, לפי מעריב, אמר עבאס כי לא עשה ויתורים בחינם.",
+   "why": "ההצהרה עשויה להשפיע על האפשרות של רע\"ם להיות חלק מהרכב קואליציוני.",
+   "change": "לאחר דיווחים אתמול על הצהרה צפויה, עבאס אכן הצהיר.",
+   "next": "תגובת הצדדים בקואליציה ובעזה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "מנסור עבאס",
+    "חמאס",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjxbwsuk7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21950428",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393157",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-27",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "netanyahu-trial-judges-recommend-dropping",
+   "title": "הרצוג הזמין את היועמ\"שית ופרקליטי נתניהו לשיחות בבית הנשיא",
+   "summary": "לפי ישראל היום, ynet ומעריב, הנשיא הרצוג קרא ליועצת המשפטית לממשלה ולסנגורי נתניהו להידברות בבית הנשיא, לאחר דברי השופטים. בית הנשיא מסר, לפי מעריב, כי היועמ\"שית נענתה ואילו ראש הממשלה לא. פרקליטי נתניהו הודיעו, לפי מעריב ו-ynet, כי יגיעו לפגישה ושיש לסיים את המשפט בהקדם.",
+   "why": "הפגישה עשויה להוביל להסדר שיסיים או ישנה את ההליך הפלילי נגד ראש הממשלה.",
+   "change": "הרצוג הזמין לשיחות בבית הנשיא, וסנגורי נתניהו הסכימו להגיע.",
+   "next": "מועד ותוצאות הפגישה בבית הנשיא.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "נתניהו",
+    "משפט נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/21953191",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393253",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393258",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1ywxsykxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk6hsstyxg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-26",
+   "lastUpdated": "2026-11-29"
+  },
+  {
+   "id": "trump-israel-iran-attack-government-first",
+   "title": "טראמפ: ישראל לא צריכה לתקוף באיראן לפני שתקום ממשלה חדשה",
+   "summary": "לפי ישראל היום, ynet ומעריב, טראמפ אמר שישראל אינה צריכה לתקוף באיראן לפני שתקום בה ממשלה חדשה. מעריב הציג זאת כבלימה של נתניהו.",
+   "why": "עמדה אמריקאית פומבית בשאלת תקיפה ישראלית באיראן, בתקופה של מתיחות ישירה בין ארה\"ב לאיראן ושל מו\"מ קואליציוני בישראל.",
+   "change": "",
+   "next": "האם ישראל תשקול תקיפה באיראן בעת שהממשלה טרם הוקמה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "טראמפ",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/21963445",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1393770",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1po11a5yml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-11-30",
+   "lastUpdated": "2026-11-30"
+  },
+  {
+   "id": "judges-committee-ag-laws-repeal-first-reading",
+   "title": "הכנסת אישרה בקריאה ראשונה את ביטול השינוי בהרכב הוועדה לבחירת שופטים ואת ביטול החלשת מעמד היועמ\"ש",
+   "summary": "הכנסת אישרה בקריאה ראשונה הצעת חוק לביטול השינוי בהרכב הוועדה לבחירת שופטים, אחרי פיליבסטר ממושך, לפי ynet. כמו כן אושרה בקריאה ראשונה הצעה לביטול החוק שהחליש את מעמד היועץ המשפטי לממשלה, לפי וואלה ו-ynet.",
+   "why": "החוקים קובעים את מבנה מערכת המשפט ואת יחסי הכוחות בין הרשויות.",
+   "change": "",
+   "next": "הכנה לקריאה שנייה ושלישית בוועדה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "מערכת המשפט",
+    "היועמ\"שית",
+    "הוועדה לבחירת שופטים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by95bdikxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963897",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21968716",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1grmciymg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383963906",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-01",
+   "lastUpdated": "2026-12-01"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 0,
+ "note": ""
+}
