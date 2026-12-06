@@ -1,0 +1,348 @@
+{
+ "schema": 2,
+ "date": "2026-12-06",
+ "type": "daily",
+ "headline": "חיסול ראש הזרוע הצבאית של חמאס, איזנקוט לקראת הודעה על הרכבת ממשלה ומעצר חשודים בריגול עבור איראן.",
+ "events": [
+  {
+   "id": "hamas-military-chief-sabih-strike",
+   "title": "נתניהו וכ\"ץ: יעד התקיפה בעזה היה ראש הזרוע הצבאית של חמאס, נאפז סביח",
+   "summary": "לפי ynet, מעריב, אל-ג'זירה ו-BBC, צה\"ל ושב\"כ תקפו בלילה בעזה את נאפז סביח, ראש הזרוע הצבאית של חמאס. נתניהו וכ\"ץ מסרו שזה היה יעד התקיפה. לפי ynet, גורמים פלסטיניים אישרו שהוא חוסל; ישראל היום מביא דיווח שלפיו הוא יורשו של סינוואר ושחמאס הסתיר את מינויו.",
+   "why": "חיסול ראש הזרוע הצבאית של חמאס עשוי להשפיע על המשך הלחימה ברצועה ועל מבנה הארגון.",
+   "change": "",
+   "next": "פרסום רשמי של צה\"ל על תוצאות התקיפה ותגובת חמאס.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjnkrvmeml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1nj5tzgml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395686",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-06",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט צפוי להודיע לנשיא היום כי עלה בידו להרכיב ממשלה, לפני תום המנדט",
+   "summary": "לפי ynet, ישראל היום ומעריב, איזנקוט צפוי להודיע היום בצהריים לנשיא ש\"עלה בידו\" להרכיב ממשלה, שעות לפני פקיעת המנדט. לפי הדיווחים, ההכרעה של יהדות התורה בעניין ההצטרפות לא התקבלה הלילה. מעריב וישראל היום מדווחים בשם גורמים שלא נקבו בשמם כי לירן אבישר בן חורין צפויה להיות שרת האוצר.",
+   "why": "הקמת ממשלה חדשה תסיים את תקופת הבחירות ותקבע את מדיניות הביטחון והכלכלה.",
+   "change": "לעומת אתמול: דיווחים שאיזנקוט צפוי להודיע על הצלחה בהרכבה, ושמות לתפקידים נדונים.",
+   "next": "הודעת איזנקוט לנשיא והכרעת יהדות התורה.",
+   "status": "REPORTED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22003556",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hykz9egeqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395561",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/B1maubzeQe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "bihad-split-interim-chair",
+   "title": "ששת חברי הכנסת שהתנתקו מבנט יתמזגו עם \"ישר!\" של איזנקוט",
+   "summary": "לפי ynet ומעריב, ששת חברי סיעת \"ביחד\" שהתנתקו מבנט סיכמו שיתמזגו בהקדם עם סיעת \"ישר!\". איזנקוט בירך על ההצטרפות ולפיד אמר ש\"חוזרים להיות יש עתיד\". בנט אמר כי הם \"צועדים לממשלה איומה ונוראה\".",
+   "why": "המיזוג משנה את מאזן הכוחות בגוש שמנסה להקים ממשלה.",
+   "change": "בניגוד לאתמול, כשמונה להם יו\"ר זמני וטרם הוכרז מיזוג: הוכרזה כוונה להתמזג עם ישר!.",
+   "next": "השלמת המיזוג והסכמה על חלוקת תפקידים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "בנט",
+    "ביחד",
+    "איזנקוט",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryd411WzeXx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395655",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hybghp11lxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "iran-espionage-arrests-dec6",
+   "title": "שב\"כ ומשטרה: חמישה אזרחים וחייל נעצרו בחשד לריגול עבור איראן",
+   "summary": "לפי ynet וישראל היום, שב\"כ והמשטרה עצרו שישה צעירים, בהם חייל, בחשד לקשר עם גורמים איראניים ולריגול עבור איראן. הפרטים המלאים על החשדות טרם פורסמו בדיווחים שנבדקו.",
+   "why": "פרשות ריגול איראניות בתוך ישראל נוגעות לביטחון המדינה בזמן מלחמה מול איראן.",
+   "change": "",
+   "next": "פרסום פרטים והגשת כתבי אישום.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "איראן",
+    "שב\"כ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syvrqkmlql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/22003940",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-06",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "south-syria-armed-clash",
+   "title": "דרום סוריה: על גופות ששת המחבלים נמצאו חגורות נפץ; צה\"ל פרסם תיעוד",
+   "summary": "לפי ynet וישראל היום, על גופות ששת החמושים שחוסלו בדרום סוריה אותרו חגורות נפץ, וצה\"ל פרסם תיעוד מהאירוע ומסר שנמנע פיגוע גדול. ישראל היום מביא תיאור של מפקד טייסת שזינק לאזור ונקלע לקרב.",
+   "why": "אירוע ביטחוני בגבול הצפון שצה\"ל מציג כפיגוע שסוכל.",
+   "change": "חדש: נמצאו חגורות נפץ על הגופות וצה\"ל פרסם תיעוד.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjotu211exl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r18k4pzlxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22001084",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-04",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "nidal-hasan-execution",
+   "title": "ארה\"ב: ניידל חסן הוצא להורג בכיתת יורים, לראשונה בצבא מאז 1945",
+   "summary": "לפי ynet, מעריב, ישראל היום ואל-ג'זירה, ניידל חסן, שרצח 13 בני אדם בפורט הוד ב-2009, הוצא להורג בכיתת יורים. מעריב מדווח שזו הוצאה להורג ראשונה בצבא ארה\"ב בשיטה זו מאז 1945. שר ההגנה הגסת' כינה זאת \"צדק\".",
+   "why": "הוצאה להורג צבאית נדירה בארה\"ב.",
+   "change": "חדש: ההוצאה להורג בוצעה לאחר דחיית בקשת העיכוב.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "world"
+   ],
+   "kind": "legal",
+   "entities": [
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hj9c4jflme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395625",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-06"
+  },
+  {
+   "id": "pakistan-mine-hostages",
+   "title": "פקיסטן: לפי ynet, שמונה בני ערובה נרצחו במתקפה על אתר הכרייה",
+   "summary": "לפי ynet וישראל היום, שמונה מבני הערובה שנחטפו באתר כרייה בפקיסטן נרצחו. ישראל היום מדווח שהחוטפים צילמו אותם. מספר החטופים הכולל ופרטים נוספים לא אומתו מעבר לדיווחים אלה.",
+   "why": "פגיעה באזרחים, ובהם זרים, במתקן כלכלי בינלאומי.",
+   "change": "חדש: דיווח על רצח שמונה מבני הערובה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "פקיסטן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sysmotblql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/other/article/22002194",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-06"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "iran-hormuz-reopen-condition-claim",
+   "title": "על פי דיווח ב-Guardian: מזכ\"ל האו\"ם אמר שאיראן עשויה לפתוח מחדש את הורמוז אם ארה\"ב תכיר בזכויותיה הגרעיניות",
+   "summary": "על פי דיווח של ה-Guardian, מזכ\"ל האו\"ם אמר שאיראן עשויה לפתוח מחדש את מצר הורמוז אם ארה\"ב תקבל את זכויותיה הגרעיניות. זהו תיאור של עמדה איראנית כפי שמסר מזכ\"ל האו\"ם; לא נמצאה אישור מאיראן או מארה\"ב.",
+   "why": "פתיחת המצר היא תנאי מרכזי לסיום המשבר מול איראן.",
+   "change": "",
+   "next": "תגובה אמריקנית ואיראנית.",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "מצר הורמוז"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-06",
+   "lastUpdated": "2026-12-06"
+  }
+ ],
+ "filtered_out": 188,
+ "note": ""
+}

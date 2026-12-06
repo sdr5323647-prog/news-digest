@@ -2,46 +2,6 @@
  "date": "2026-12-06",
  "articles": [
   {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-   "summary": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
-   "time": "2026-12-05T03:11:56+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-   "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-   "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
-   "time": "2026-12-05T05:01:19+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-   "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-   "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
-   "time": "2026-12-05T09:51:11+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-   "summary": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.",
-   "time": "2026-12-05T10:48:17+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "ישראל היום",
    "outlet": "ישראל היום",
    "title": "בגלל גיא זוארץ: הגילוי המפתיע של יעל בר זוהר",
@@ -2762,7 +2722,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-06T07:42:21.209561+00:00",
+ "updated": "2026-12-06T17:06:03.366225+00:00",
  "clusters": [
   {
    "id": "56da2830ef",
@@ -4034,102 +3994,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-06T03:40:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "64820429ad",
-   "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-05T03:11:56+00:00",
-   "lastSeen": "2026-12-05T03:11:56+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-     "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-05T03:11:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b1700f04c6",
-   "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-05T05:01:19+00:00",
-   "lastSeen": "2026-12-05T05:01:19+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-     "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-05T05:01:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c4202e6707",
-   "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-05T09:51:11+00:00",
-   "lastSeen": "2026-12-05T09:51:11+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-     "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-05T09:51:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dff0d3f9cf",
-   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-05T10:48:17+00:00",
-   "lastSeen": "2026-12-05T10:48:17+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-     "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-05T10:48:17+00:00"
     }
    ]
   },
@@ -8143,8 +8007,8 @@
   }
  ],
  "stats": {
-  "articles": 276,
-  "clusters": 199,
+  "articles": 272,
+  "clusters": 195,
   "multiSource": 19
  }
 }
