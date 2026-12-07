@@ -2,36 +2,6 @@
  "date": "2026-12-07",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-   "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
-   "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions experts have to",
-   "time": "2026-12-06T06:00:46+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
-   "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
-   "summary": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November In the early hours of 12 November, Dr Goher Rahbour, a British doctor two weeks into a volunteer mission in Gaza, was in a rest room on",
-   "time": "2026-12-06T06:00:47+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "British businessman released after 18 years’ imprisonment in Dubai",
-   "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-   "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was co",
-   "time": "2026-12-06T08:26:16+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "BBC",
    "outlet": "BBC",
    "title": "Hamas military chief killed in overnight Gaza strike",
@@ -3092,7 +3062,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-07T08:36:29.451903+00:00",
+ "updated": "2026-12-07T17:06:09.985375+00:00",
  "clusters": [
   {
    "id": "04826975be",
@@ -4296,78 +4266,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-07T07:59:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c88df3f2ad",
-   "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-06T06:00:46+00:00",
-   "lastSeen": "2026-12-06T06:00:46+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-     "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-06T06:00:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "26d65d221b",
-   "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-06T06:00:47+00:00",
-   "lastSeen": "2026-12-06T06:00:47+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
-     "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-06T06:00:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1c007f48b5",
-   "title": "British businessman released after 18 years’ imprisonment in Dubai",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-06T08:26:16+00:00",
-   "lastSeen": "2026-12-06T08:26:16+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "British businessman released after 18 years’ imprisonment in Dubai",
-     "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-06T08:26:16+00:00"
     }
    ]
   },
@@ -9197,8 +9095,8 @@
   }
  ],
  "stats": {
-  "articles": 309,
-  "clusters": 231,
+  "articles": 306,
+  "clusters": 228,
   "multiSource": 16
  }
 }

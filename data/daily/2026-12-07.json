@@ -1,0 +1,298 @@
+{
+ "schema": 2,
+ "date": "2026-12-07",
+ "type": "daily",
+ "headline": "איזנקוט הכריז שעלה בידו להקים ממשלה, ארה\"ב: ה-F-16 ליד הורמוז הופל בטעות על ידי מטוס אמריקני, והחות'ים תקפו מגדל בריאד.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "איזנקוט הכריז \"עלה בידי\": הוא יכול להקים ממשלה",
+   "summary": "לפי ישראל היום, מעריב, ה-Guardian, ה-NYT ואל-ג'זירה, גדי איזנקוט הודיע שעלה בידו להרכיב ממשלה, סמוך לפקיעת המנדט. ynet וישראל היום מדווחים שהשבעת הממשלה צפויה לא לפני יום חמישי. לפי מעריב, בליכוד מחריפים את המאבק נגד ממשלת מיעוט. ynet מצטט את איזנקוט האומר שישלים קודם את הקמת הממשלה ואחר כך ימשיך במו\"מ להרחבתה, ושידו מושטת גם לליכוד.",
+   "why": "הקמת ממשלה חדשה תסיים את תקופת הבחירות ותקבע את מדיניות הביטחון והכלכלה.",
+   "change": "איזנקוט הכריז רשמית שעלה בידו להרכיב ממשלה (אתמול דווח שהוא צפוי לעשות זאת); דווח על מועד השבעה צפוי.",
+   "next": "השבעת הממשלה בכנסת, לא לפני יום חמישי לפי הדיווחים; המשך המגעים על הרחבתה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איזנקוט",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22000102",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1395992",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkqqvr7lqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "utj-coalition-decision",
+   "title": "יהדות התורה טרם הכריעה אם תצטרף לקואליציה של איזנקוט",
+   "summary": "לפי ישראל היום, ההכרעה ביהדות התורה התעכבה, לא התקבלה החלטה והפערים נשארו. ynet מדווח שהדרישה בסיעה היא לקבל מראש 61 חתימות לתמיכה בחוק הפטור מגיוס. ליברמן אמר, לפי ynet ומעריב, שהוא מקווה שכבר מחר תתבשר ההצטרפות.",
+   "why": "הצטרפות החרדים תקבע אם תקום ממשלה ברוב או ממשלת מיעוט, ומשפיעה על סוגיית הגיוס.",
+   "change": "",
+   "next": "החלטה של יהדות התורה בימים הקרובים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "יהדות התורה",
+    "איזנקוט",
+    "גיוס חרדים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22009348",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1800pgxexl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396004",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1hu9uxg7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-07",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "us-f16-hormuz-crash",
+   "title": "ארה\"ב: מטוס ה-F-16 ליד הורמוז הופל בטעות על ידי מטוס אמריקני",
+   "summary": "לפי ה-Guardian, אל-ג'זירה ו-BBC, צבא ארה\"ב מסר שה-F-16 שהתרסק ליד מצר הורמוז כנראה נפגע אחרי \"זיהוי מטרה שגוי\" של מטוס אמריקני אחר. בכך נסתרת ההערכה שאיראן הפילה אותו.",
+   "why": "מדובר במלחמה פעילה מול איראן; ההודאה משנה את התמונה על מי פגע במטוס.",
+   "change": "ארה\"ב מסרה שהמטוס נפגע מאש כוחותיה ולא מאש איראנית (אתמול הסיבה לא נקבעה).",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "מצר הורמוז",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "houthi-faisaliah-tower-strike",
+   "title": "החות'ים תקפו את מגדל אל-פיסלייה בריאד ותחנת כוח באי פרסאן",
+   "summary": "לפי ה-NYT וה-Guardian, החות'ים פגעו במגדל גורדי שחקים בריאד ובתחנת כוח באי נופש סעודי. פרטים על נפגעים ועל היקף הנזק לא נבדקו כאן מעבר לכותרות הדיווחים.",
+   "why": "הסלמה בתקיפות על סעודיה, בעלת ברית אזורית של ארה\"ב.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "חות'ים",
+    "סעודיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-07",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "hamas-military-chief-sabih-strike",
+   "title": "צה\"ל: ראש הזרוע הצבאית של חמאס שחוסל לקח חלק בחטיפת אורון שאול",
+   "summary": "לפי ynet, צה\"ל מסר שנאפז סביח, ראש הזרוע הצבאית של חמאס שחוסל אמש, השתתף בחטיפת אורון שאול. ישראל היום מביא ראיונות עם קצינים שהיו מעורבים בחיסול. הטענה היא של צה\"ל ולא אומתה ממקור עצמאי.",
+   "why": "מוסיף פרט על זהותו ותפקידו של בכיר חמאס שחוסל.",
+   "change": "חדש: טענת צה\"ל על מעורבותו בחטיפת אורון שאול.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "statement",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1r3xp7gmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22008624",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-06",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "gaza-jabaliya-deputy-commander-strike",
+   "title": "תקיפה בעיר עזה: דווח על שני הרוגים; היעד - סגן מפקד גדוד ג'באליה בחמאס",
+   "summary": "לפי מעריב וynet, צה\"ל תקף בעיר עזה והיעד היה סגן מפקד גדוד ג'באליה בחמאס. מעריב מדווח על שני הרוגים. הנתונים לא אומתו ממקור עצמאי.",
+   "why": "המשך פעילות צה\"ל נגד בכירי חמאס בעזה.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396038",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1ujivqlxl",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-07",
+   "lastUpdated": "2026-12-07"
+  },
+  {
+   "id": "pakistan-mine-hostages",
+   "title": "פקיסטן: מכונית תופת בהתקפה על אתר הכרייה; איסלאמאבאד מאשימה את הודו",
+   "summary": "לפי אל-ג'זירה, גורמים בפקיסטן מסרו שבהתקפה על מחנה הכרייה נעשה שימוש במכונית תופת גדולה, והאשימו את הודו. הטענה נגד הודו היא של פקיסטן ולא אומתה.",
+   "why": "מוסיף פרטים על התקיפה שבה, לפי דיווחי אתמול, נרצחו בני ערובה.",
+   "change": "חדש: פקיסטן מסרה שנעשה שימוש במכונית תופת והאשימה את הודו.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "פקיסטן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-05",
+   "lastUpdated": "2026-12-07"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 220,
+ "note": ""
+}
