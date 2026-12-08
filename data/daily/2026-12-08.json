@@ -1,0 +1,268 @@
+{
+ "schema": 2,
+ "date": "2026-12-08",
+ "type": "daily",
+ "headline": "איזנקוט החל בספירה לאחור של שבעה ימים להצבעה בכנסת, ויהדות התורה מתקדמת להסכם עמו.",
+ "events": [
+  {
+   "id": "utj-coalition-decision",
+   "title": "יהדות התורה מתקדמת במשא ומתן עם איזנקוט; האדמו\"ר מגור והרב לנדו אישרו להמשיך",
+   "summary": "לפי ישראל היום וynet, האדמו\"ר מגור אישר ליהדות התורה להתקדם במגעים עם \"ישר!\" של איזנקוט, והרב לנדו הורה לח\"כ יעקב אשר להתקדם לחתימה על הסכם. נציגי המפלגה נפגשים היום עם צוות איזנקוט. ynet מדווח על הערכה ביהדות התורה שהסכם יושג עד סוף השבוע, ועל דרישות המפלגה בנושאי דת ומדינה ובחוק הגיוס, שנציג שלה מעריך כי \"לא עובר בג\"ץ\".",
+   "why": "תמיכת יהדות התורה עשויה להכריע אם תקום ממשלה בראשות איזנקוט, ונוסח חוק הגיוס הוא הנושא השנוי ביותר במחלוקת.",
+   "change": "עד אתמול טרם הכריעה המפלגה; היום ניתן אור ירוק מהאדמו\"ר מגור ומהרב לנדו להתקדם לחתימה על הסכם, ונקבעה פגישה.",
+   "next": "חתימה אפשרית על הסכם ביום-יומיים הקרובים; חוק הגיוס עשוי להגיע לבג\"ץ.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "יהדות התורה",
+    "איזנקוט",
+    "גיוס חרדים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22015493",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1mcx4vgqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sywcwwexql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22018297",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-07",
+   "lastUpdated": "2026-12-08"
+  },
+  {
+   "id": "coalition-building-after-election",
+   "title": "ספירה לאחור של שבעה ימים להצבעה בכנסת על ממשלת איזנקוט; איזנקוט נפגש עם חברי כנסת מתלבטים",
+   "summary": "לפי ה-Guardian, ה-NYT וה-BBC, החל מניין שבעת הימים עד להצבעת הכנסת על הממשלה שיציג איזנקוט, והוא פועל להרחיב את הקואליציה. ynet וישראל היום מדווחים שאיזנקוט נפגש עם ח\"כ אליסף פרץ. נתניהו אמר למתלבטים כי \"התפטרות זו בריחה משדה הקרב\". ynet ומעריב מדווחים על הערכות שמנהיג הציבור החרדי הליטאי, ח\"כ שרון שרעבי ולפי שעה גם בנט לא יצביעו נגד הממשלה.",
+   "why": "ההצבעה תקבע אם נתניהו יוחלף בראשות הממשלה.",
+   "change": "נפתח מניין שבעת הימים להצבעה, ודווחו הערכות על חברי כנסת שלא יתנגדו, לצד מגעים עם מתלבטים.",
+   "next": "הצבעת אמון בכנסת בתוך שבעה ימים.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "בחירות 2026",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/Sy1RsPNl7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396482",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sydoeube7l",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-08"
+  },
+  {
+   "id": "netanyahu-ronen-bar-defamation-suit",
+   "title": "נתניהו ביקש לדחות על הסף את תביעת הדיבה של רונן בר בטענת חסינות מהותית",
+   "summary": "לפי מעריב וישראל היום, נתניהו הגיש בקשה לדחות על הסף את תביעת הדיבה שהגיש נגדו ראש השב\"כ לשעבר רונן בר, בטענה ל\"חסינות מהותית מוחלטת\". מעריב מדווח כי בהמשך ניתן צו עיכוב זמני בהליך. פרטי הצו לא נבדקו מעבר לכותרת הדיווח.",
+   "why": "טענת חסינות מהותית של ראש ממשלה מול תביעה אזרחית היא שאלה משפטית עקרונית.",
+   "change": "",
+   "next": "החלטת בית המשפט בבקשת הדחייה על הסף.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "נתניהו",
+    "רונן בר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396315",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22015841",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396504",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-08",
+   "lastUpdated": "2026-12-08"
+  },
+  {
+   "id": "soldier-incitement-eisenkot",
+   "title": "חייל עוכב לחקירה בחשד להסתה לאלימות נגד איזנקוט ברשתות",
+   "summary": "לפי ynet וישראל היום, חייל מאור יהודה עוכב לחקירה בחשד שקרא ברשתות החברתיות לפעול באלימות נגד גדי איזנקוט. פרטים על תוכן הפרסום ועל מהלך החקירה לא פורסמו בהרחבה.",
+   "why": "אירוע המצביע על מתיחות סביב הקמת הממשלה והחשש מאלימות פוליטית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/22018042",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1800kzrxxx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-08",
+   "lastUpdated": "2026-12-08"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "iran-fm-nuclear-fatwa-remark",
+   "title": "שר החוץ האיראני: \"כבר אין פתווה כזאת\" בנוגע לאיסור על נשק גרעיני",
+   "summary": "לפי ynet וישראל היום, שר החוץ האיראני אמר בהקשר לאיסור הדתי על נשק גרעיני \"כבר אין פתווה כזאת\", ובנפרד אמר כי איראן אינה רוצה מלחמה אך ערוכה לעימות. מדובר בהצהרה של גורם איראני; ההקשר המלא והמשמעות המדינית לא אומתו.",
+   "why": "אמירה על איסור הנשק הגרעיני עשויה להעיד על שינוי בעמדת איראן.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22017419",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1wajsee7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-08",
+   "lastUpdated": "2026-12-08"
+  },
+  {
+   "id": "us-state-dept-payment-cyberattack",
+   "title": "דיווח: מערכת התשלומים של מחלקת המדינה האמריקנית נפרצה והושבתה",
+   "summary": "על פי דיווחים בynet ובמעריב, מערכת התשלומים של מחלקת המדינה האמריקנית נפרצה בהתקפת סייבר והושבתה. הדיווחים אינם מציינים אישור רשמי, והיקף הפגיעה והזהות התוקפת לא ידועים.",
+   "why": "פריצה למערכת ממשלתית אמריקנית עלולה להשפיע על תשלומים ועל ביטחון המידע.",
+   "change": "",
+   "next": "",
+   "status": "UNCONFIRMED",
+   "importance": 3,
+   "categories": [
+    "tech",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ארה\"ב",
+    "סייבר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1396437",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rycjeh4gmx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-08",
+   "lastUpdated": "2026-12-08"
+  }
+ ],
+ "filtered_out": 270,
+ "note": ""
+}

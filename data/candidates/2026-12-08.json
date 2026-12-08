@@ -2,26 +2,6 @@
  "date": "2026-12-08",
  "articles": [
   {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-   "time": "2026-12-07T09:34:52+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-   "time": "2026-12-07T10:49:32+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "NYT",
    "outlet": "NYT",
    "title": "5 Things to Know About Gadi Eisenkot",
@@ -3552,7 +3532,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-08T10:58:45.168681+00:00",
+ "updated": "2026-12-08T17:05:57.099726+00:00",
  "clusters": [
   {
    "id": "72fe91d990",
@@ -3719,56 +3699,6 @@
    ]
   },
   {
-   "id": "14a8d80776",
-   "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-   "sourceCount": 3,
-   "outlets": [
-    "BBC",
-    "Guardian",
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 4,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-07T09:34:52+00:00",
-   "lastSeen": "2026-12-07T17:50:13+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-07T09:34:52+00:00"
-    },
-    {
-     "source": "BBC",
-     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-07T15:21:07+00:00"
-    },
-    {
-     "source": "NYT",
-     "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-07T16:01:51+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-07T17:50:13+00:00"
-    }
-   ]
-  },
-  {
    "id": "60ad6f7695",
    "title": "אביו של החטוף עידן שתיוי ז\"ל פתח בשביתת רעב מול ביתו של איזנקוט במחאה על הקמת הממשלה",
    "sourceCount": 3,
@@ -3865,6 +3795,48 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-07T23:20:55+02:00"
+    }
+   ]
+  },
+  {
+   "id": "cdab1ff3fd",
+   "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+   "sourceCount": 3,
+   "outlets": [
+    "BBC",
+    "Guardian",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 3,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-07T15:21:07+00:00",
+   "lastSeen": "2026-12-07T17:50:13+00:00",
+   "articles": [
+    {
+     "source": "BBC",
+     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-07T15:21:07+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-07T16:01:51+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-07T17:50:13+00:00"
     }
    ]
   },
@@ -4932,30 +4904,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-08T10:11:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c2be529a29",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-07T10:49:32+00:00",
-   "lastSeen": "2026-12-07T10:49:32+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-07T10:49:32+00:00"
     }
    ]
   },
@@ -10841,8 +10789,8 @@
   }
  ],
  "stats": {
-  "articles": 355,
-  "clusters": 279,
+  "articles": 353,
+  "clusters": 278,
   "multiSource": 23
  }
 }
