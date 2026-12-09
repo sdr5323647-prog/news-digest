@@ -1,0 +1,410 @@
+{
+  "schema": 2,
+  "date": "2026-12-09",
+  "type": "daily",
+  "headline": "טרופר התפטר מהכנסת, השבעת ממשלת איזנקוט נקבעה למחר, והחות'ים פגעו במגדל בריאד.",
+  "events": [
+    {
+      "id": "coalition-building-after-election",
+      "title": "חילי טרופר התפטר מהכנסת; השבעת ממשלת איזנקוט נקבעה למחר ב-14:00",
+      "summary": "לפי ynet, מעריב וישראל היום, ח\"כ חילי טרופר התפטר מהכנסת ופרסם כי הוא מסיים את תפקידו לנוכח \"הפער בין ההתחייבות לציבור להתחייבות לאיזנקוט\". איזנקוט מסר כי טרופר פועל באופן ראוי ומכבד את הסיכום ביניהם, והליכוד מתח ביקורת על ההחלטה. יו\"ר הכנסת הודיע כי השבעת הממשלה תתקיים מחר, יום חמישי, בשעה 14:00. כותרת של ישראל היום מציינת מפת קולות של 54 בעד ו-46 נגד.",
+      "why": "ההצבעה בכנסת תכריע אם תקום ממשלה חדשה בראשות איזנקוט ותסיים את כהונת נתניהו.",
+      "change": "עד אתמול נספרו שבעה ימים להצבעה; היום התפטר טרופר, והמועד נקבע למחר ב-14:00.",
+      "next": "הצבעת אמון והשבעת הממשלה מחר ב-14:00.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "politics"
+      ],
+      "kind": "decision",
+      "entities": [
+        "איזנקוט",
+        "בחירות 2026",
+        "נתניהו"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22024197",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/ryjqpchgml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1396825",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 5,
+      "firstSeen": "2026-10-29",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "utj-coalition-decision",
+      "title": "יהדות התורה וישר! במשא ומתן אחרון; לפי ישראל היום, יהדות התורה מוותרת על ראשות ועדת הכנסת",
+      "summary": "לפי ישראל היום, החתימה על ההסכם בין יהדות התורה ל\"ישר!\" צפויה הלילה, ויהדות התורה מוותרת על ראשות ועדת הכנסת ותקבל תיקים אחרים. ה-NYT דיווח, בלשון \"לפי הערכות\", כי הושג הסכם קואליציוני עם המפלגה.",
+      "why": "תמיכת יהדות התורה נדרשת להשבעת הממשלה מחר.",
+      "change": "אתמול ניתן אור ירוק להתקדם; היום דווח על משא ומתן אחרון וחתימה צפויה הלילה.",
+      "next": "חתימה על ההסכם צפויה הלילה, לפני השבעת הממשלה.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics"
+      ],
+      "kind": "negotiation",
+      "entities": [
+        "יהדות התורה",
+        "איזנקוט",
+        "גיוס חרדים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22028016",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22024955",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-07",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "draft-exemption-outline-leak",
+      "title": "דלפו עיקרי מתווה הפטור מגיוס: מי שלימוד תורה הוא מרכז חייו לא יתגייס; בנט תקף",
+      "summary": "לפי ישראל היום וynet, פורסמו עיקרי מתווה הפטור מגיוס של הממשלה המתגבשת, ולפיו מי שלימוד תורה הוא מרכז חייו לא יתגייס. ynet מדווח כי המתווה הופץ לאישור הרבנים וכי גורמים בישר! מכחישים ומציינים שיתן מענה לצורכי צה\"ל. נפתלי בנט כינה את העסקה \"חוק יסוד ריסוק צה\"ל\", ואיזנקוט הגיב כי מטרתו לחזק את צה\"ל.",
+      "why": "חוק הגיוס הוא הנושא השנוי ביותר במחלוקת בהקמת הממשלה, ועם השלכות על צה\"ל.",
+      "change": "",
+      "next": "ייתכנו עתירות לבג\"ץ אם יעוגן בחקיקה.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "security"
+      ],
+      "kind": "dispute",
+      "entities": [
+        "גיוס חרדים",
+        "איזנקוט",
+        "בנט",
+        "יהדות התורה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22021930",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1kqzcrl7x",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1b00p9remg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1396734",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "houthi-kingdom-tower-strike",
+      "title": "חות'ים פגעו במגדל הממלכה בריאד; 13 נפצעו, לפי גורמים סעודיים",
+      "summary": "לפי BBC, NYT, ה-Guardian וynet, טיל או רקטה שנורו על ידי החות'ים פגעו במגדל הממלכה בריאד. 13 בני אדם נפצעו לפי גורמים סעודיים, ואל-ג'זירה הציגה תיעוד של נזק למבנה. זו תקיפה נוספת של החות'ים בעיר בימים האחרונים.",
+      "why": "התקפות חות'ים על מרכז הבירה הסעודית מעידות על החרפה באזור, שלה השלכות על ישראל ועל שוק האנרגיה.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "world"
+      ],
+      "kind": "event",
+      "entities": [
+        "סעודיה",
+        "החות'ים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hkbtfsllme",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "iran-spy-ramat-gan-sentence",
+      "title": "נגזרו 58 חודשי מאסר על תושב רמת גן שהורשע במגע עם סוכן איראני",
+      "summary": "לפי ynet, מעריב וישראל היום, נגזרו 58 חודשי מאסר על עדן דבס, תושב רמת גן, שהורשע במגע עם סוכן חוץ איראני. ישראל היום מציינת כי לפי הפרסום קיבל כ-12 אלף דולר.",
+      "why": "המשך הפללת ישראלים בריגול עבור איראן, בתקופת עימות עם איראן.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "law"
+      ],
+      "kind": "legal",
+      "entities": [
+        "איראן",
+        "שב\"כ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bkmqx9ixmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1396874",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/law/article/22026674",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "golan-civilians-crossed-into-syria",
+      "title": "צה\"ל: אזרחים ישראלים חצו את הגבול לסוריה ברמת הגולן",
+      "summary": "לפי ynet וישראל היום, צה\"ל מסר כי אזרחים ישראלים חצו משטח ישראל לסוריה ברמת הגולן. ישראל היום מדווחת על כעס בצה\"ל על האירוע.",
+      "why": "חציית גבול לשטח סורי עלולה לסכן אזרחים וחיילים באזור רגיש.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "צה\"ל",
+        "סוריה",
+        "רמת הגולן"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bksjrcsg7e",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22022642",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "hilltop-youth-terror-petition",
+      "title": "ברק, אולמרט ובכירים לשעבר עתרו לבג\"ץ להכריז על \"נוער הגבעות\" כארגון טרור",
+      "summary": "לפי מעריב וישראל היום, אהוד ברק, אהוד אולמרט ובכירים נוספים לשעבר עתרו לבג\"ץ בבקשה שיכריז על \"נוער הגבעות\" כארגון טרור. מעריב מכנה את העתירה \"דחופה\".",
+      "why": "פסיקה כזו תשנה את אופן הטיפול באלימות קיצונית ביהודה ושומרון.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "law",
+        "security"
+      ],
+      "kind": "legal",
+      "entities": [
+        "אלימות מתנחלים",
+        "יהודה ושומרון",
+        "מערכת המשפט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1396938",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22028748",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "afd-state-government-germany",
+      "title": "בגרמניה: ה-AfD הקיצונית מקימה שלטון במדינה פדרלית לראשונה מאז מלחמת העולם השנייה",
+      "summary": "לפי אל-ג'זירה, ה-AfD קיבלה את השלטון באחת ממדינות גרמניה, לראשונה מאז מלחמת העולם השנייה, ואלפים הפגינו נגד. ynet וישראל היום מדווחים כי הקנצלר אמר ש\"אנשים מפחדים\".",
+      "why": "שינוי פוליטי בגרמניה, בעלת ברית מרכזית של ישראל באירופה.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "world",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "גרמניה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/b1ssmksxqg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "id": "treasury-accountants-payment-halt-threat",
+      "title": "עובדי החשבויות באוצר מאיימים לעצור את כל תשלומי הממשלה",
+      "summary": "לפי ynet וישראל היום, עובדי החשבויות באוצר מאיימים לעצור את כל תשלומי הממשלה, על רקע סכסוך עבודה. הדיווחים מבוססים על איום ולא על השבתה בפועל.",
+      "why": "השבתת תשלומי הממשלה תפגע בספקים, בשכר ובשירותים.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "economy"
+      ],
+      "kind": "statement",
+      "entities": [
+        "ממשלה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sj9nuclx7g",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/local/article/22025974",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-09"
+    }
+  ],
+  "unverified": [],
+  "filtered_out": 270,
+  "note": ""
+}

@@ -2,16 +2,6 @@
  "date": "2026-12-09",
  "articles": [
   {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Two years after Assad, optimism gives way to realism in Syria",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-   "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-   "time": "2026-12-08T05:53:15+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "Guardian",
    "outlet": "Guardian",
    "title": "An Eye for an Eye review – blood money and retribution in real-life chronicle of abuse and murder in Iran",
@@ -3702,7 +3692,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-09T11:34:12.841989+00:00",
+ "updated": "2026-12-09T17:06:15.205053+00:00",
  "clusters": [
   {
    "id": "c0a72cfb0d",
@@ -4255,39 +4245,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-09T11:36:16+02:00"
-    }
-   ]
-  },
-  {
-   "id": "7776b9a27a",
-   "title": "Two years after Assad, optimism gives way to realism in Syria",
-   "sourceCount": 2,
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-08T05:53:15+00:00",
-   "lastSeen": "2026-12-08T19:08:48+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Two years after Assad, optimism gives way to realism in Syria",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-08T05:53:15+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Syrians celebrate two years since ouster of Assad dynasty",
-     "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-08T19:08:48+00:00"
     }
    ]
   },
@@ -7005,6 +6962,30 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-08T19:06:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fceb2a6796",
+   "title": "Syrians celebrate two years since ouster of Assad dynasty",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-08T19:08:48+00:00",
+   "lastSeen": "2026-12-08T19:08:48+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Syrians celebrate two years since ouster of Assad dynasty",
+     "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-08T19:08:48+00:00"
     }
    ]
   },
@@ -11282,8 +11263,8 @@
   }
  ],
  "stats": {
-  "articles": 370,
+  "articles": 369,
   "clusters": 288,
-  "multiSource": 25
+  "multiSource": 24
  }
 }
