@@ -4,56 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it w",
-   "time": "2026-12-09T00:07:34+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Will a UAE diplomat who denied war crimes become the next UN chief? – podcast",
-   "url": "https://www.theguardian.com/news/audio/2026/dec/09/will-a-uae-diplomat-who-denied-war-crimes-become-the-next-un-chief-podcast",
-   "summary": "Emirati diplomat Lana Nusseibeh is the front runner to become secretary general – but a group of British MPs are firmly opposed to her. Nesrine Malik reports It has not been a vintage few years for the rules-based world order. And Donald Trump has certainly played his part – criticising Nato, the in",
-   "time": "2026-12-09T03:00:01+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-   "time": "2026-12-09T10:33:42+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "People in Iran: how are soaring costs affecting your daily lives?",
-   "url": "https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs",
-   "summary": "The IMF puts inflation at nearly 80%. We would like to hear from Iranians in the country or abroad about the impact on you or your friends and family Iran shut government offices and public facilities on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exa",
-   "time": "2026-12-09T10:35:53+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-   "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-   "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national int",
-   "time": "2026-12-09T11:00:37+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
    "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
    "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan",
@@ -1972,66 +1922,8 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-10T03:12:47.786064+00:00",
+ "updated": "2026-12-10T17:06:05.066744+00:00",
  "clusters": [
-  {
-   "id": "4de71e58e8",
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "sourceCount": 3,
-   "outlets": [
-    "BBC",
-    "Guardian",
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 5,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-09T10:33:42+00:00",
-   "lastSeen": "2026-12-09T19:27:04+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T10:33:42+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Why are the Houthis ramping up attacks on Saudi Arabia? – The Latest",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T17:28:13+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Why are Houthis ramping up attacks on Saudi Arabia? - The Latest",
-     "url": "https://www.theguardian.com/news/video/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T18:15:24+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T19:00:14+00:00"
-    },
-    {
-     "source": "NYT",
-     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T19:27:04+00:00"
-    }
-   ]
-  },
   {
    "id": "a3cb970bd9",
    "title": "מרד נגד הרב לנדו? ההוראה שקיבל ח\"כ אליקים שטארק: תצביע נגד הממשלה | דיווח",
@@ -2251,6 +2143,55 @@
    ]
   },
   {
+   "id": "f0620e11f9",
+   "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+   "sourceCount": 2,
+   "outlets": [
+    "Guardian",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 4,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-09T17:28:13+00:00",
+   "lastSeen": "2026-12-09T19:27:04+00:00",
+   "articles": [
+    {
+     "source": "Guardian",
+     "title": "Why are the Houthis ramping up attacks on Saudi Arabia? – The Latest",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-09T17:28:13+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Why are Houthis ramping up attacks on Saudi Arabia? - The Latest",
+     "url": "https://www.theguardian.com/news/video/2026/dec/09/why-are-the-houthis-ramping-up-attacks-on-saudi-arabia-the-latest",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-09T18:15:24+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-09T19:00:14+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-09T19:27:04+00:00"
+    }
+   ]
+  },
+  {
    "id": "5751a7bd00",
    "title": "פרוש ושטארק הוכנסו לרשימת השרים של איזנקוט - באגודת ישראל מבהירים: \"על דעתם בלבד\"",
    "sourceCount": 2,
@@ -2288,39 +2229,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-09T22:37:44+02:00"
-    }
-   ]
-  },
-  {
-   "id": "5ce8697c09",
-   "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-   "sourceCount": 2,
-   "outlets": [
-    "Al Jazeera",
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-09T11:00:37+00:00",
-   "lastSeen": "2026-12-10T02:00:56+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-     "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T11:00:37+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-     "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-10T02:00:56+00:00"
     }
    ]
   },
@@ -2793,78 +2701,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-09T17:36:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8dfe47631e",
-   "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-09T00:07:34+00:00",
-   "lastSeen": "2026-12-09T00:07:34+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T00:07:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ea99541975",
-   "title": "Will a UAE diplomat who denied war crimes become the next UN chief? – podcast",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-09T03:00:01+00:00",
-   "lastSeen": "2026-12-09T03:00:01+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Will a UAE diplomat who denied war crimes become the next UN chief? – podcast",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/09/will-a-uae-diplomat-who-denied-war-crimes-become-the-next-un-chief-podcast",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T03:00:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ee0e9112cd",
-   "title": "People in Iran: how are soaring costs affecting your daily lives?",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-09T10:35:53+00:00",
-   "lastSeen": "2026-12-09T10:35:53+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "People in Iran: how are soaring costs affecting your daily lives?",
-     "url": "https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-09T10:35:53+00:00"
     }
    ]
   },
@@ -5749,6 +5585,30 @@
    ]
   },
   {
+   "id": "768dcb2db1",
+   "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-10T02:00:56+00:00",
+   "lastSeen": "2026-12-10T02:00:56+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-10T02:00:56+00:00"
+    }
+   ]
+  },
+  {
    "id": "661738a69c",
    "title": "דיווח: מפקד סנטקום הזהיר לפני המלחמה באיראן כי הסיכוי להפלת המשטר נמוך",
    "sourceCount": 1,
@@ -6038,8 +5898,8 @@
   }
  ],
  "stats": {
-  "articles": 197,
-  "clusters": 155,
-  "multiSource": 16
+  "articles": 192,
+  "clusters": 152,
+  "multiSource": 15
  }
 }

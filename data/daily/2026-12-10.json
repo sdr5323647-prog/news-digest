@@ -1,0 +1,442 @@
+{
+ "schema": 2,
+ "date": "2026-12-10",
+ "type": "daily",
+ "headline": "הכנסת מצביעה על הקמת ממשלת איזנקוט, יהדות התורה מתפצלת, וכוננות בגבול סוריה.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "הכנסת מצביעה היום על הקמת ממשלת איזנקוט; מפלגת ישר פרסמה את הרכב הממשלה",
+   "summary": "על פי דיווחי ynet ומעריב, מפלגת ישר פרסמה את הרכב הממשלה ה-38 בראשות גדי איזנקוט, והכנסת צפויה להצביע היום על כינונה. ההרכב כולל את ח\"כ שטארק וח\"כ פרוש מיהדות התורה; באגודת ישראל מסרו כי השניים פועלים על דעתם ולפי הוראת גדולי ישראל.",
+   "why": "מדובר בהחלפת השלטון בישראל בעקבות הבחירות.",
+   "change": "פורסם הרכב הממשלה וההצבעה על כינונה נקבעה להיום.",
+   "next": "הצבעה בכנסת והשבעת השרים.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איזנקוט",
+    "בחירות 2026",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry9cr4wgxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397124",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "utj-coalition-decision",
+   "title": "יהדות התורה מתפצלת: ח\"כ שטארק הונחה להצביע נגד הממשלה",
+   "summary": "לפי מעריב, ynet וישראל היום, האדמו\"ר מבעלז הורה לח\"כ אליקים שטארק להצביע נגד ממשלת איזנקוט, ופרוש לא צפוי לתמוך בה. ynet מדווח בנפרד כי ח\"כ אליסף פרץ מסר לאיזנקוט שיצביע נגד הממשלה.",
+   "why": "הפיצול בסיעה החרדית עשוי להשפיע על גודל הרוב שיעמוד לממשלה בהצבעה.",
+   "change": "הוראת האדמו\"ר מבעלז לשטארק להצביע נגד הממשלה והערכה שפרוש לא יתמוך.",
+   "next": "הצבעת הכנסת היום.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "יהדות התורה",
+    "איזנקוט",
+    "גיוס חרדים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397137",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22033918",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syz42hdxxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/SywZDzvg7g",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-07",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "ag-closes-regev-cohen-kariv-cases",
+   "title": "היועמ\"שית סגרה את תיקי החקירה נגד מירי רגב, אלי כהן וגלעד קריב",
+   "summary": "לפי ynet, מעריב וישראל היום, היועצת המשפטית לממשלה החליטה לסגור את תיקי החקירה נגד שלושת הפוליטיקאים, סמוך להשבעת הממשלה. רגב מסרה, לפי ynet, כי העובדה שההחלטה התקבלה מבלי שנחקרה \"מדברת בעד עצמה\".",
+   "why": "ההחלטה מסירה חשד פלילי מפוליטיקאים מרכזיים ערב מעבר השלטון.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "היועמ\"שית",
+    "מירי רגב",
+    "אלי כהן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syf2mmdgxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397089",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22033156",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "syria-border-alert-dec10",
+   "title": "העלאת כוננות בגבול סוריה: הוקפצו כוחות ומסוק, מבוצעות סריקות לשלילת חדירה",
+   "summary": "לפי ynet, מעריב וישראל היום, תוגברו כוחות בגבול סוריה, הוקפץ מסוק קרב ומבוצעות סריקות לשלילת חדירה. ynet מדווח בנפרד כי צה\"ל הכריז \"אביר לילה ב'\" בכמה יישובים ברמת הגולן.",
+   "why": "חשש לחדירה לשטח ישראל בגבול הצפוני.",
+   "change": "",
+   "next": "תוצאות הסריקות.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rySmlHDlme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397127",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22033587",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkvcv4pl7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "trump-iran-war-statements-dec10",
+   "title": "טראמפ: \"בדרך לניצחון\" במלחמה באיראן, ו\"המכה הבאה\" תהיה בהר המכוש",
+   "summary": "לפי ynet ו-Al Jazeera, טראמפ אמר כי ארה\"ב בדרך לניצחון במלחמה באיראן ולא תוכל \"לפרוש\" ממנה. לפי ynet וישראל היום, באירוע חנוכה בבית הלבן רמז לתקיפה נוספת, אמר כי \"המכה הבאה באיראן תהיה בהר המכוש\" וכי לאיראן לא יהיה נשק גרעיני.",
+   "why": "הצהרות על המשך הלחימה מול איראן, שישראל מעורבת בה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk9j6pdeqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22033951",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bje1aldl7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "iran-fuel-flu-shutdown",
+   "title": "איראן סוגרת משרדי ממשלה ועסקים בשל מחסור באנרגיה ומחלת שפעת",
+   "summary": "לפי ה-Guardian, NYT ו-BBC, איראן סגרה משרדי ממשלה ועסקים כדי לחסוך בדלק, על רקע מחסור בגז ובאנרגיה שנגרם לפי ה-Guardian ממלחמת ארה\"ב וישראל, וכן התפרצות שפעת.",
+   "why": "המלחמה מעמידה את המשק והתשתיות האיראניים בלחץ.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "משבר האנרגיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "lebanon-hezbollah-protests-day9",
+   "title": "לבנון: תומכי חיזבאללה חוסמים כבישים ומתעמתים עם המשטרה ביום התשיעי להפגנות",
+   "summary": "לפי NYT ו-Al Jazeera, תומכי חיזבאללה חסמו כבישים ברחבי לבנון והתעמתו עם כוחות משטרה, כשההפגנות נמשכות תשעה ימים ומעמיקות את העימות עם הממשלה.",
+   "why": "אי יציבות בלבנון, שכנה לצפון ישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "right-protest-jerusalem-eisenkot-gov",
+   "title": "הפגנת ימין בירושלים נגד ממשלת איזנקוט; נתניהו: \"לא הייתה הונאת בחירות כזאת\"",
+   "summary": "לפי ynet, אלפים הגיעו להפגנת הימין בירושלים בעד ממשלת אחדות ונגד ממשלת איזנקוט. נתניהו טען בהצהרה מוקלטת כי \"לא הייתה הונאת בחירות כזאת מאז קום המדינה\"; איזנקוט השיב כי נתניהו \"בחר להגביר את השסע\". סמוטריץ' אמר שיפילו את הממשלה.",
+   "why": "מתח פוליטי חריף ערב השבעת הממשלה. הטענה להונאת בחירות היא טענת נתניהו ואינה מאומתת בדיווחים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "נתניהו",
+    "איזנקוט",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjlstfvxxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sj2hmgdl7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397084",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1uwe7vexl",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "us-shutdown-looming-dec10",
+   "title": "ארה\"ב: בית הנבחרים אישר הצעה זמנית למימון, והסנאט לא קידם חוק למניעת השבתת הממשל",
+   "summary": "לפי Al Jazeera, בית הנבחרים האמריקני אישר הצעת מימון זמנית על רקע חשש להשבתת הממשל. לפי ynet, הסנאט לא הצליח לקדם את הצעת החוק למניעת ההשבתה.",
+   "why": "השבתת ממשל אמריקני עלולה להשפיע על פעילות הממשל ועל השווקים.",
+   "change": "",
+   "next": "הצבעות נוספות לפני מועד ההשבתה.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "economy"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ארה\"ב",
+    "תקציב ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1c4cvde7g",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  },
+  {
+   "id": "fed-rate-hike-dec10",
+   "title": "הפד העלה את הריבית בארה\"ב, בפעם השנייה השנה",
+   "summary": "לפי מעריב, הפדרל ריזרב העלה את הריבית בפעם השנייה השנה. הדיווח מבוסס על מקור אחד שנבדק כאן.",
+   "why": "שינוי ריבית בארה\"ב משפיע על השווקים, על הדולר ועל המשק הישראלי.",
+   "change": "",
+   "next": "פרטי ההחלטה ותגובת השווקים.",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "economy",
+    "world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הפד",
+    "ריבית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397100",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-10",
+   "lastUpdated": "2026-12-10"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 142,
+ "note": ""
+}
