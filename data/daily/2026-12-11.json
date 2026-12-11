@@ -1,0 +1,403 @@
+{
+ "schema": 2,
+ "date": "2026-12-11",
+ "type": "daily",
+ "headline": "ממשלת איזנקוט הושבעה והחלה לעבוד; נתניהו עבר לאופוזיציה וקורא להפגנה, והבורסה ירדה.",
+ "events": [
+  {
+   "id": "coalition-building-after-election",
+   "title": "ממשלת איזנקוט הושבעה; איזנקוט נכנס לתפקיד ראש הממשלה במקום נתניהו",
+   "summary": "על פי דיווחי ה-Guardian, מעריב וישראל היום, גדי איזנקוט הושבע כראש ממשלה והממשלה קיימה את ישיבתה הראשונה, שבה אמר כי ״נעשה הכל גם בעבור מי שלא בחר בנו״. לפי ה-New York Times, יאיר גולן החליף את איתמר בן גביר בממשלה החדשה. ynet מדווח כי איזנקוט ייפגש עם נתניהו לחפיפה, ומנכ״לי משרדים מתחלפים.",
+   "why": "זו החלפת השלטון בישראל לאחר הבחירות, והיא קובעת את מדיניות הביטחון, החוץ והפנים בתקופה הקרובה.",
+   "change": "הממשלה הושבעה, התקיימה ישיבתה הראשונה ואיזנקוט נכנס לתפקיד.",
+   "next": "חפיפה עם נתניהו והחלפת מנכ״לים במשרדי הממשלה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איזנקוט",
+    "נתניהו",
+    "בחירות 2026"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397567",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22043197",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1gv11mkg7l",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-10-29",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "new-gov-first-diplomatic-contacts",
+   "title": "שיחות ראשונות של הממשלה החדשה: איזנקוט עם טראמפ, לפיד עם רוביו ועם נציגת האיחוד האירופי",
+   "summary": "לפי מעריב, טראמפ אמר לאחר שיחה עם איזנקוט כי ״הוא אדם נחמד מאוד״ וכי השניים צפויים להיפגש בקרוב. ישראל היום מדווח כי איזנקוט אמר לטראמפ שארה״ב היא שותפה מרכזית באתגרים הביטחוניים באזור. מעריב מדווח כי שר החוץ לפיד שוחח עם מזכיר המדינה רוביו וסוכם שייפגשו בקרוב, וכן עם שרת החוץ של האיחוד האירופי.",
+   "why": "שיקום היחסים עם ארה״ב והאיחוד האירופי הוא אחד האתגרים המרכזיים של הממשלה החדשה.",
+   "change": "",
+   "next": "פגישות צפויות של איזנקוט עם טראמפ ולפיד עם רוביו.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "ארצות הברית",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397565",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/other/article/22042871",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397566",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "draft-exemption-outline-leak",
+   "title": "NYT: איזנקוט התפשר על גיוס חרדים במסגרת ההסכם הקואליציוני",
+   "summary": "על פי דיווח של ה-New York Times, איזנקוט התפשר בנושא השירות הצבאי של חרדים במסגרת ההסכם הקואליציוני. ישראל היום מדווח כי חוק הפטור הוא בין התוכניות הראשונות של הממשלה. הדיווח אינו מאושר בינתיים ממקור נוסף.",
+   "why": "סוגיית הגיוס היא מהמחלוקות הציבוריות והקואליציוניות הבולטות.",
+   "change": "ה-NYT דיווח על פשרה של איזנקוט בנושא שירות חרדים בהסכם הקואליציוני.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "גיוס חרדים",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-09",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "netanyahu-kaplan-protest-call",
+   "title": "נתניהו קורא לתומכיו להפגין בקפלן במוצאי שבת",
+   "summary": "לפי ynet וישראל היום, נתניהו, ביומו הראשון באופוזיציה, קרא לתומכיו להגיע להפגנה בקפלן במוצאי השבת.",
+   "why": "מסמן את תחילת המאבק הציבורי של מחנה נתניהו נגד הממשלה החדשה.",
+   "change": "",
+   "next": "הפגנה בקפלן במוצאי שבת.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "נתניהו",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byc9oxkxmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22044604",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "tase-dollar-after-government-swap",
+   "title": "ירידות בבורסה בתל אביב ועליית הדולר מול השקל לאחר החלפת הממשלה",
+   "summary": "ynet מדווח על ירידות חדות במסחר בבורסה בתל אביב, וישראל היום מדווח כי הדולר מזנק מול השקל ואילו הבורסה ירדה לאחר השבעת הממשלה.",
+   "why": "תגובת השווקים משפיעה על מחירי ההון והמטבע בישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "economy"
+   ],
+   "kind": "data",
+   "entities": [
+    "שוק ההון",
+    "שקל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkfmv4txxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22043957",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "hebron-attacker-house-demolished",
+   "title": "צה״ל הרס את ביתו של מחבל מחברון שביצע פיגוע דריסה בגוש עציון",
+   "summary": "לפי מעריב ו-ynet, צה״ל הרס את ביתו של מחבל מחברון שדרס שתי נערות ישראליות בגוש עציון בחודש מאי.",
+   "why": "צעד מדיניות ביטחוני כלפי משפחות מחבלים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "חברון",
+    "גוש עציון",
+    "פיגועים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397591",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjyuhzkexx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "new-defense-police-ministers-first-meetings",
+   "title": "שר הביטחון ליברמן נפגש עם הרמטכ״ל זמיר; השר גולן נפגש עם מפכ״ל המשטרה",
+   "summary": "לפי מעריב ו-ynet, שר הביטחון ליברמן קיים פגישת עבודה ראשונה עם הרמטכ״ל זמיר. ynet מדווח כי יאיר גולן נפגש עם מפכ״ל המשטרה ואמר כי הפגישה ״הייתה מקצועית ועניינית״.",
+   "why": "מסמן את תחילת העבודה של הצמרת הביטחונית החדשה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "ליברמן",
+    "צה״ל",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1397597",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/HyViymFxXx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1uz3qygxe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "dg-resignations-new-gov",
+   "title": "מנכ״לי משרדים מסיימים תפקידם עם כניסת הממשלה: הביטחון, הפנים ושני משרדי ש״ס",
+   "summary": "ynet מדווח כי מנכ״ל משרד הביטחון אלוף אמיר ברעם הודיע לליברמן שיסיים את תפקידו, מנכ״ל משרד הפנים הודיע על סיום תפקידו, והמנכ״לים שמינתה ש״ס למשרד לשירותי דת ולמשרד העבודה התפטרו.",
+   "why": "החלפת בכירים משפיעה על המשכיות העבודה במשרדי הממשלה.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "מנכ״לים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b18dlvkx7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byvhlmtlqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkvz1nkeml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "us-house-iran-war-vote-dec11",
+   "title": "ארה״ב: בית הנבחרים הצביע שוב בעד סיום המלחמה באיראן, בתמיכת ארבעה רפובליקנים",
+   "summary": "על פי דיווח של אל-ג׳זירה, בית הנבחרים האמריקני הצביע שוב בעד סיום המלחמה באיראן, כשארבעה רפובליקנים תמכו בהצעה.",
+   "why": "משקף את המחלוקת בארה״ב על המשך המלחמה באיראן.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איראן",
+    "ארצות הברית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  },
+  {
+   "id": "ukraine-drone-strikes-dec11",
+   "title": "אוקראינה: תקיפות כטב״מים רוסיות בדניפרו ובקייב; שני הרוגים בדניפרו",
+   "summary": "ynet מדווח על שני הרוגים במתקפות כטב״מים בדניפרו ועל הפצצת גשר ותחנות כוח בקייב. אל-ג׳זירה מדווח כי תקיפות רוסיות הרגו שישה אנשים ופגעו בתשתיות מרכזיות ברחבי אוקראינה.",
+   "why": "המלחמה באוקראינה ממשיכה לפגוע בתשתיות האנרגיה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "אוקראינה",
+    "רוסיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bk7ni11txml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-11",
+   "lastUpdated": "2026-12-11"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 145,
+ "note": ""
+}

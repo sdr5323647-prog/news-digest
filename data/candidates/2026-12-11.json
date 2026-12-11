@@ -2,36 +2,6 @@
  "date": "2026-12-11",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-   "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-   "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secr",
-   "time": "2026-12-10T05:00:18+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-   "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-   "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controver",
-   "time": "2026-12-10T06:00:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/10/violence-soldiers-naza-film-israel-war-gaza",
-   "summary": "This extraordinary film digs beneath the surface of Israel’s war in Gaza to expose what lies buried underneath Jacqueline Rose is co-director of the Birkbeck Institute for the Humanities. She was the 2026 recipient of the PEN Pinter Prize What on earth, you might think watching the film NAZA , would",
-   "time": "2026-12-10T06:00:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "NYT",
    "outlet": "NYT",
    "title": "5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Prime Minister",
@@ -2122,7 +2092,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-11T10:55:32.969533+00:00",
+ "updated": "2026-12-11T17:05:58.183527+00:00",
  "clusters": [
   {
    "id": "a0db2bdfd2",
@@ -2679,27 +2649,19 @@
    ]
   },
   {
-   "id": "5f31036886",
-   "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+   "id": "fae3fe7799",
+   "title": "Iran’s shadow soldiers: the secret network behind Europe terror plots - The Latest",
    "sourceCount": 1,
    "outlets": [
     "Guardian"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 3,
+   "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-12-10T05:00:18+00:00",
+   "firstSeen": "2026-12-10T18:39:24+00:00",
    "lastSeen": "2026-12-10T19:00:52+00:00",
    "articles": [
-    {
-     "source": "Guardian",
-     "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-     "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-10T05:00:18+00:00"
-    },
     {
      "source": "Guardian",
      "title": "Iran’s shadow soldiers: gig economy terrorism? – The Latest",
@@ -2811,54 +2773,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-11T12:51:54+02:00"
-    }
-   ]
-  },
-  {
-   "id": "f82d11ed34",
-   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-10T06:00:20+00:00",
-   "lastSeen": "2026-12-10T06:00:20+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-     "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-10T06:00:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f6f04259d4",
-   "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-10T06:00:20+00:00",
-   "lastSeen": "2026-12-10T06:00:20+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/10/violence-soldiers-naza-film-israel-war-gaza",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-10T06:00:20+00:00"
     }
    ]
   },
@@ -6272,8 +6186,8 @@
   }
  ],
  "stats": {
-  "articles": 212,
-  "clusters": 157,
+  "articles": 209,
+  "clusters": 155,
   "multiSource": 7
  }
 }
