@@ -1,0 +1,495 @@
+{
+  "schema": 2,
+  "date": "2026-12-12",
+  "type": "daily",
+  "headline": "יום ראשון לממשלת איזנקוט: תקיפות בעזה, ליברמן מחזיר מעצרים מנהליים, והסכמה על הפסקות אש בין רוסיה לאוקראינה.",
+  "events": [
+    {
+      "id": "milwaukee-mosque-shooting",
+      "title": "ירי במרכז איסלאמי במילווקי: שומר נהרג והיורה, בן 19, נורה למוות",
+      "summary": "לפי ynet, בירי במרכז האיסלאמי במילווקי שבוויסקונסין נהרגו שני בני אדם: השומר בכניסה והיורה. ynet מוסיף כי היורה, בן 19, ענד צלב קרס. Al Jazeera מדווח כי נהרג אדם אחד לפחות וכי החשוד נורה למוות. ישראל היום מדווח כי היורה שידר את המתקפה בשידור חי.",
+      "why": "פגיעה אלימה בקהילה דתית בארה״ב, עם סממנים אידאולוגיים, עלולה להשפיע על הביטחון של קהילות מיעוט.",
+      "change": "",
+      "next": "חקירת המשטרה והפרטים על המניע.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "world",
+        "society"
+      ],
+      "kind": "event",
+      "entities": [
+        "ארצות הברית",
+        "טרור"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hyql9lqgxx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "ukraine-holiday-ceasefire",
+      "title": "רוסיה ואוקראינה הסכימו להפסקות אש לרגל החגים בתיווך טראמפ",
+      "summary": "לפי ynet, טראמפ שוחח עם זלנסקי על הפסקות אש בשנה האזרחית החדשה, וזלנסקי הודיע שהוא תומך בהצעה. Al Jazeera מדווח כי פוטין וזלנסקי תמכו בהצעה וכי רוסיה ואוקראינה הסכימו להפסקות אש בתיווך טראמפ. הפרטים על משך ההפסקות לא פורסמו בדיווחים שנבדקו.",
+      "why": "הפסקת אש, גם אם זמנית, היא צעד ראשון במלחמה שהשפיעה על הכלכלה והביטחון העולמיים.",
+      "change": "",
+      "next": "פרסום מועדי ההפסקות ובחינה אם יישמרו.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "world"
+      ],
+      "kind": "negotiation",
+      "entities": [
+        "רוסיה",
+        "אוקראינה",
+        "טראמפ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1lwbjqgqx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965625",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "us-shutdown-looming-dec10",
+      "title": "הסנאט האמריקני אישר את התקציב ומנע את השבתת הממשל",
+      "summary": "לפי ynet ווואלה, הסנאט האמריקני אישר את הצעת החוק למימון הממשל ובכך מנע את השבתתו.",
+      "why": "השבתת ממשל בארה״ב משפיעה על שירותים פדרליים ועל השווקים.",
+      "change": "הסנאט אישר את הצעת החוק למניעת ההשבתה, לאחר שיום קודם לא קידם אותה.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "world",
+        "economy"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ארצות הברית"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rjgbjxqxqg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965641",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-10",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "us-saudi-nuclear-deal-normalization",
+      "title": "טראמפ: הסכם הגרעין האזרחי עם סעודיה רק אחרי נורמליזציה עם ישראל",
+      "summary": "לפי ישראל היום, טראמפ בולם את עסקת הגרעין עם סעודיה ומתנה אותה בנורמליזציה עם ישראל. ynet מדווח כי טראמפ דבק בעמדתו וכי ההסכם מותנה בהצטרפות לאברהם. הדיווחים אינם מצטטים הודעה רשמית.",
+      "why": "נורמליזציה עם סעודיה היא יעד מדיני מרכזי של ישראל, ועמדת ארה״ב משפיעה על קצב ההתקדמות.",
+      "change": "",
+      "next": "",
+      "status": "REPORTED",
+      "importance": 4,
+      "categories": [
+        "israel_world",
+        "politics"
+      ],
+      "kind": "statement",
+      "entities": [
+        "סעודיה",
+        "טראמפ",
+        "הסכמי אברהם"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046799",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bydyug9emx",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "houthi-riyadh-intercepts-dec12",
+      "title": "סעודיה: יורטו שיגורים של החות'ים לעבר ריאד",
+      "summary": "לפי ynet, סעודיה הודיעה כי יירטה שני טילים בליסטיים שהחות'ים שיגרו לריאד. וואלה מדווח כי יורטו שני כטב״מים ששוגרו לעבר הממלכה, כך שיש פער בין הדיווחים בסוג האמצעי. Al Jazeera מדווח על שיגורי טילים של החות'ים לריאד בתוך הסלמה בלחימה בתימן.",
+      "why": "מתקפות על סעודיה מרחיבות את המלחמה האזורית באיראן ומאיימות על יציבות המפרץ.",
+      "change": "",
+      "next": "המשך השיגורים והתגובה הסעודית.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "world"
+      ],
+      "kind": "event",
+      "entities": [
+        "חות'ים",
+        "סעודיה",
+        "איראן"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hyymh19lme",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965642",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "lieberman-administrative-detentions",
+      "title": "ליברמן הודיע: יחזיר את הצווים המנהליים ביהודה ושומרון",
+      "summary": "לפי וואלה וישראל היום, שר הביטחון ליברמן הודיע שיחזיר את הצווים המנהליים ביהודה ושומרון, ובכך הפך החלטה של קודמו כ״ץ ביום הראשון לכהונתו. ישראל היום מדווח על ויכוח סביב הנושא, שבו ההתיישבות מתנגדת וצה״ל תומך. כ״ץ תקף את ליברמן בהצהרה.",
+      "why": "המעצרים המנהליים הם כלי ביטחוני שנוי במחלוקת, והחלטה בנושא משפיעה על היחס למתיישבים אלימים ולפלסטינים.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "politics"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ליברמן",
+        "יהודה ושומרון",
+        "מעצרים מנהליים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965591",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22045442",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22046051",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "gaza-strikes-eisenkot-first-day",
+      "title": "רצף תקיפות בעזה ביום הראשון לממשלת איזנקוט; לפי דיווחים, ארבעה הרוגים מהבוקר",
+      "summary": "לפי ישראל היום, חיל האוויר תקף בעזה בכמה מקומות ביום הראשון לכהונת איזנקוט. וואלה מדווח על תקיפה במבנה עם הרוג ושני פצועים. מעריב מדווח כי ארבעה בני אדם נהרגו בתקיפות ישראליות מהבוקר, לפי דיווחים בעזה.",
+      "why": "התקיפות מראות איך הממשלה החדשה פועלת בעזה מהיום הראשון.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "עזה",
+        "חמאס",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046796",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965620",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397787",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "gaza-isf-liberia-troops",
+      "title": "חיילים מליבריה יצטרפו לכוח הייצוב בעזה",
+      "summary": "לפי מעריב, מועצת השלום הודיעה כי חיילים מליבריה יצטרפו לכוח הייצוב בעזה. ynet מדווח כי משלחת מליבריה ביקרה במפקדה בקריית גת לקראת ההשתתפות.",
+      "why": "הרכב כוח הייצוב קובע מי יפעל בעזה ומה יהיה היקף הנוכחות הבינלאומית.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "עזה",
+        "כוח הייצוב",
+        "מועצת השלום"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397753",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rjs6gcygxx",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "new-gov-first-diplomatic-contacts",
+      "title": "שיחות ראשונות של הממשלה החדשה: ואנס עם ליברמן, לפיד עם האקבי; שגריר ישראל בארה״ב מסיים תפקיד",
+      "summary": "לפי וואלה וynet, סגן נשיא ארה״ב ואנס שוחח עם שר הביטחון ליברמן ובירך על הקמת הממשלה. לפי וואלה וישראל היום, שגריר ישראל בארה״ב יחיאל לייטר הודיע על סיום תפקידו, ושר החוץ לפיד שוחח עם שגריר ארה״ב האקבי. וואלה מדווח גם כי לפיד החזיר את שגריר ישראל בהולנד לתפקידו. האקבי העריך כי איזנקוט יבקר בארה״ב בתוך שבועות.",
+      "why": "שיקום היחסים עם ארה״ב ומינוי שגריר חדש הם צעדים מרכזיים של הממשלה החדשה.",
+      "change": "התווספו שיחת ואנס–ליברמן, הודעת השגריר לייטר על סיום תפקידו, וההערכה על ביקור איזנקוט בארה״ב.",
+      "next": "ביקור איזנקוט בארה״ב ומינוי שגריר.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איזנקוט",
+        "ארצות הברית",
+        "טראמפ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965639",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bjubvzcx7g",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22045828",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965614",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-11",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "airlines-passenger-data-breach",
+      "title": "פריצות סייבר לחברות תעופה: נתוני יותר מ-500 אלף נוסעים של ריינאייר נחשפו",
+      "summary": "Al Jazeera מדווח כי ריינאייר אישרה פריצת מידע שפגעה בכ-500 אלף לקוחות. וואלה מדווח על מתקפות סייבר גם על וויז אייר וג׳ט2 ומידע אישי של יותר מחצי מיליון נוסעים. ynet מדווח כי וויז אייר הודיעה שגורם לא מורשה קיבל גישה לכתובות, וכי על הלקוחות לשנות סיסמה.",
+      "why": "פגיעה בנתונים אישיים של נוסעים חושפת את הלקוחות לסיכוני הונאה והתחזות.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "tech"
+      ],
+      "kind": "event",
+      "entities": [
+        "סייבר",
+        "חברות תעופה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965640",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hjcrpz9gme",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "hormuz-tanker-hit-dec12",
+      "title": "על פי סוכנות הסחר הימי הבריטית: מכלית נפגעה מירי במצר הורמוז",
+      "summary": "על פי דיווח של ynet בשם סוכנות הסחר הימי הבריטית, מכלית נפגעה מירי במצר הורמוז ואין נפגעים. הדיווח לא אושר בינתיים ממקור נוסף.",
+      "why": "המצר הוא נתיב מרכזי לנפט, ופגיעה בספינות משפיעה על מחירי האנרגיה.",
+      "change": "",
+      "next": "",
+      "status": "REPORTED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "economy"
+      ],
+      "kind": "event",
+      "entities": [
+        "הורמוז",
+        "איראן"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syq78g5g7x",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "rubio-regime-change-plan-claim",
+      "title": "על פי דיווח בארה״ב: רוביו גיבש מבצע להפלת המשטר באיראן עד ינואר",
+      "summary": "על פי דיווח בארה״ב שמביא ישראל היום, שר החוץ רוביו גיבש מבצע להפלת המשטר באיראן עד ינואר, בלי תוכנית ליום שאחרי. הדיווח לא אושר ממקור רשמי או ממקור עצמאי נוסף.",
+      "why": "אם יתברר כנכון, מדובר בהסלמה משמעותית במלחמה באיראן.",
+      "change": "",
+      "next": "",
+      "status": "UNCONFIRMED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "statement",
+      "entities": [
+        "איראן",
+        "ארצות הברית"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22046994",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    }
+  ],
+  "filtered_out": 100,
+  "note": ""
+}

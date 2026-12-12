@@ -1,0 +1,525 @@
+{
+  "schema": 2,
+  "date": "2026-12-12",
+  "type": "weekly",
+  "headline": "השבוע: איזנקוט הקים ממשלה והושבע, נתניהו עבר לאופוזיציה, והמלחמה מול איראן והחות'ים נמשכה.",
+  "events": [
+    {
+      "id": "coalition-building-after-election",
+      "title": "ממשלת איזנקוט הושבעה; איזנקוט נכנס לתפקיד ראש הממשלה במקום נתניהו",
+      "summary": "על פי דיווחי ה-Guardian, מעריב וישראל היום, גדי איזנקוט הושבע כראש ממשלה והממשלה קיימה את ישיבתה הראשונה, שבה אמר כי ״נעשה הכל גם בעבור מי שלא בחר בנו״. לפי ה-New York Times, יאיר גולן החליף את איתמר בן גביר בממשלה החדשה. ynet מדווח כי איזנקוט ייפגש עם נתניהו לחפיפה, ומנכ״לי משרדים מתחלפים.",
+      "why": "זו החלפת השלטון בישראל לאחר הבחירות, והיא קובעת את מדיניות הביטחון, החוץ והפנים בתקופה הקרובה.",
+      "change": "איזנקוט הכריז ב-7 בדצמבר שהצליח להקים ממשלה; הכנסת אישרה אותה ב-10 בדצמבר, והיא הושבעה ונתניהו עבר לאופוזיציה.",
+      "next": "חפיפה עם נתניהו והחלפת מנכ״לים במשרדי הממשלה.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "politics"
+      ],
+      "kind": "decision",
+      "entities": [
+        "איזנקוט",
+        "נתניהו",
+        "בחירות 2026"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397567",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22043197",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1gv11mkg7l",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 5,
+      "firstSeen": "2026-10-29",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "hamas-military-chief-sabih-strike",
+      "title": "צה\"ל: ראש הזרוע הצבאית של חמאס שחוסל לקח חלק בחטיפת אורון שאול",
+      "summary": "לפי ynet, צה\"ל מסר שנאפז סביח, ראש הזרוע הצבאית של חמאס שחוסל אמש, השתתף בחטיפת אורון שאול. ישראל היום מביא ראיונות עם קצינים שהיו מעורבים בחיסול. הטענה היא של צה\"ל ולא אומתה ממקור עצמאי.",
+      "why": "מוסיף פרט על זהותו ותפקידו של בכיר חמאס שחוסל.",
+      "change": "צה״ל חיסל את ראש הזרוע הצבאית של חמאס בתקיפה בעזה.",
+      "next": "",
+      "status": "REPORTED",
+      "importance": 3,
+      "categories": [
+        "security"
+      ],
+      "kind": "statement",
+      "entities": [
+        "חמאס",
+        "עזה",
+        "צה\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1r3xp7gmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22008624",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-06",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "iran-espionage-arrests-dec6",
+      "title": "שב\"כ ומשטרה: חמישה אזרחים וחייל נעצרו בחשד לריגול עבור איראן",
+      "summary": "לפי ynet וישראל היום, שב\"כ והמשטרה עצרו שישה צעירים, בהם חייל, בחשד לקשר עם גורמים איראניים ולריגול עבור איראן. הפרטים המלאים על החשדות טרם פורסמו בדיווחים שנבדקו.",
+      "why": "פרשות ריגול איראניות בתוך ישראל נוגעות לביטחון המדינה בזמן מלחמה מול איראן.",
+      "change": "שב״כ והמשטרה עצרו חמישה אזרחים וחייל בחשד לריגול עבור איראן.",
+      "next": "פרסום פרטים והגשת כתבי אישום.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "law"
+      ],
+      "kind": "legal",
+      "entities": [
+        "איראן",
+        "שב\"כ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syvrqkmlql",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/crime/article/22003940",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-06",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "utj-coalition-decision",
+      "title": "יהדות התורה מתפצלת: ח\"כ שטארק הונחה להצביע נגד הממשלה",
+      "summary": "לפי מעריב, ynet וישראל היום, האדמו\"ר מבעלז הורה לח\"כ אליקים שטארק להצביע נגד ממשלת איזנקוט, ופרוש לא צפוי לתמוך בה. ynet מדווח בנפרד כי ח\"כ אליסף פרץ מסר לאיזנקוט שיצביע נגד הממשלה.",
+      "why": "הפיצול בסיעה החרדית עשוי להשפיע על גודל הרוב שיעמוד לממשלה בהצבעה.",
+      "change": "יהדות התורה ניהלה משא ומתן עם איזנקוט ובסוף השבוע התפצלה בהצבעה על הממשלה.",
+      "next": "הצבעת הכנסת היום.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics"
+      ],
+      "kind": "dispute",
+      "entities": [
+        "יהדות התורה",
+        "איזנקוט",
+        "גיוס חרדים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397137",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22033918",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syz42hdxxx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/SywZDzvg7g",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-07",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "draft-exemption-outline-leak",
+      "title": "NYT: איזנקוט התפשר על גיוס חרדים במסגרת ההסכם הקואליציוני",
+      "summary": "על פי דיווח של ה-New York Times, איזנקוט התפשר בנושא השירות הצבאי של חרדים במסגרת ההסכם הקואליציוני. ישראל היום מדווח כי חוק הפטור הוא בין התוכניות הראשונות של הממשלה. הדיווח אינו מאושר בינתיים ממקור נוסף.",
+      "why": "סוגיית הגיוס היא מהמחלוקות הציבוריות והקואליציוניות הבולטות.",
+      "change": "עיקרי מתווה הפטור מגיוס דלפו, ו-NYT דיווח על פשרה של איזנקוט בנושא גיוס חרדים.",
+      "next": "",
+      "status": "REPORTED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "society"
+      ],
+      "kind": "negotiation",
+      "entities": [
+        "גיוס חרדים",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "houthi-kingdom-tower-strike",
+      "title": "חות'ים פגעו במגדל הממלכה בריאד; 13 נפצעו, לפי גורמים סעודיים",
+      "summary": "לפי BBC, NYT, ה-Guardian וynet, טיל או רקטה שנורו על ידי החות'ים פגעו במגדל הממלכה בריאד. 13 בני אדם נפצעו לפי גורמים סעודיים, ואל-ג'זירה הציגה תיעוד של נזק למבנה. זו תקיפה נוספת של החות'ים בעיר בימים האחרונים.",
+      "why": "התקפות חות'ים על מרכז הבירה הסעודית מעידות על החרפה באזור, שלה השלכות על ישראל ועל שוק האנרגיה.",
+      "change": "החות'ים תקפו מגדלים בריאד במהלך השבוע, ועד סוף השבוע דווח על יירוט שיגורים לעבר העיר.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "world"
+      ],
+      "kind": "event",
+      "entities": [
+        "סעודיה",
+        "החות'ים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hkbtfsllme",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2026-12-09",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "us-f16-hormuz-crash",
+      "title": "ארה\"ב: מטוס ה-F-16 ליד הורמוז הופל בטעות על ידי מטוס אמריקני",
+      "summary": "לפי ה-Guardian, אל-ג'זירה ו-BBC, צבא ארה\"ב מסר שה-F-16 שהתרסק ליד מצר הורמוז כנראה נפגע אחרי \"זיהוי מטרה שגוי\" של מטוס אמריקני אחר. בכך נסתרת ההערכה שאיראן הפילה אותו.",
+      "why": "מדובר במלחמה פעילה מול איראן; ההודאה משנה את התמונה על מי פגע במטוס.",
+      "change": "ארה״ב מסרה שמטוס ה-F-16 ליד הורמוז הופל בטעות על ידי מטוס אמריקני.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "מצר הורמוז",
+        "ארה\"ב"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-05",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "ag-closes-regev-cohen-kariv-cases",
+      "title": "היועמ\"שית סגרה את תיקי החקירה נגד מירי רגב, אלי כהן וגלעד קריב",
+      "summary": "לפי ynet, מעריב וישראל היום, היועצת המשפטית לממשלה החליטה לסגור את תיקי החקירה נגד שלושת הפוליטיקאים, סמוך להשבעת הממשלה. רגב מסרה, לפי ynet, כי העובדה שההחלטה התקבלה מבלי שנחקרה \"מדברת בעד עצמה\".",
+      "why": "ההחלטה מסירה חשד פלילי מפוליטיקאים מרכזיים ערב מעבר השלטון.",
+      "change": "היועמ״שית סגרה את תיקי החקירה נגד רגב, כהן וקריב.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "law",
+        "politics"
+      ],
+      "kind": "legal",
+      "entities": [
+        "היועמ\"שית",
+        "מירי רגב",
+        "אלי כהן"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syf2mmdgxe",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397089",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/law/article/22033156",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-10",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "fed-rate-hike-dec10",
+      "title": "הפד העלה את הריבית בארה\"ב, בפעם השנייה השנה",
+      "summary": "לפי מעריב, הפדרל ריזרב העלה את הריבית בפעם השנייה השנה. הדיווח מבוסס על מקור אחד שנבדק כאן.",
+      "why": "שינוי ריבית בארה\"ב משפיע על השווקים, על הדולר ועל המשק הישראלי.",
+      "change": "הפד העלה את הריבית בפעם השנייה השנה.",
+      "next": "פרטי ההחלטה ותגובת השווקים.",
+      "status": "REPORTED",
+      "importance": 4,
+      "categories": [
+        "economy",
+        "world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "הפד",
+        "ריבית"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397100",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-10",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "new-gov-first-diplomatic-contacts",
+      "title": "שיחות ראשונות של הממשלה החדשה: ואנס עם ליברמן, לפיד עם האקבי; שגריר ישראל בארה״ב מסיים תפקיד",
+      "summary": "לפי וואלה וynet, סגן נשיא ארה״ב ואנס שוחח עם שר הביטחון ליברמן ובירך על הקמת הממשלה. לפי וואלה וישראל היום, שגריר ישראל בארה״ב יחיאל לייטר הודיע על סיום תפקידו, ושר החוץ לפיד שוחח עם שגריר ארה״ב האקבי. וואלה מדווח גם כי לפיד החזיר את שגריר ישראל בהולנד לתפקידו. האקבי העריך כי איזנקוט יבקר בארה״ב בתוך שבועות.",
+      "why": "שיקום היחסים עם ארה״ב ומינוי שגריר חדש הם צעדים מרכזיים של הממשלה החדשה.",
+      "change": "הממשלה החדשה ערכה שיחות ראשונות עם ארה״ב והאיחוד האירופי; שגריר ישראל בארה״ב הודיע על סיום תפקידו.",
+      "next": "ביקור איזנקוט בארה״ב ומינוי שגריר.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איזנקוט",
+        "ארצות הברית",
+        "טראמפ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965639",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bjubvzcx7g",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22045828",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965614",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-11",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "lieberman-administrative-detentions",
+      "title": "ליברמן הודיע: יחזיר את הצווים המנהליים ביהודה ושומרון",
+      "summary": "לפי וואלה וישראל היום, שר הביטחון ליברמן הודיע שיחזיר את הצווים המנהליים ביהודה ושומרון, ובכך הפך החלטה של קודמו כ״ץ ביום הראשון לכהונתו. ישראל היום מדווח על ויכוח סביב הנושא, שבו ההתיישבות מתנגדת וצה״ל תומך. כ״ץ תקף את ליברמן בהצהרה.",
+      "why": "המעצרים המנהליים הם כלי ביטחוני שנוי במחלוקת, והחלטה בנושא משפיעה על היחס למתיישבים אלימים ולפלסטינים.",
+      "change": "חדש השבוע.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "politics"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ליברמן",
+        "יהודה ושומרון",
+        "מעצרים מנהליים"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965591",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22045442",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22046051",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    },
+    {
+      "id": "ukraine-holiday-ceasefire",
+      "title": "רוסיה ואוקראינה הסכימו להפסקות אש לרגל החגים בתיווך טראמפ",
+      "summary": "לפי ynet, טראמפ שוחח עם זלנסקי על הפסקות אש בשנה האזרחית החדשה, וזלנסקי הודיע שהוא תומך בהצעה. Al Jazeera מדווח כי פוטין וזלנסקי תמכו בהצעה וכי רוסיה ואוקראינה הסכימו להפסקות אש בתיווך טראמפ. הפרטים על משך ההפסקות לא פורסמו בדיווחים שנבדקו.",
+      "why": "הפסקת אש, גם אם זמנית, היא צעד ראשון במלחמה שהשפיעה על הכלכלה והביטחון העולמיים.",
+      "change": "חדש השבוע.",
+      "next": "פרסום מועדי ההפסקות ובחינה אם יישמרו.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "world"
+      ],
+      "kind": "negotiation",
+      "entities": [
+        "רוסיה",
+        "אוקראינה",
+        "טראמפ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1lwbjqgqx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383965625",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-12",
+      "lastUpdated": "2026-12-12"
+    }
+  ],
+  "unverified": [],
+  "filtered_out": 0,
+  "note": ""
+}
