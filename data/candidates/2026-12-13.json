@@ -4,26 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "Netanyahu’s ousting closes a chapter – but until Gaza is addressed, the page of history is yet to turn | Steve Bloomfield",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/12/benjamin-netanyahu-gaza-ceasefire-peace-plan",
-   "summary": "Despite a ‘ceasefire’ and ‘peace plan’, the nightmare in Gaza goes on. If Gadi Eisenkot’s new government fails to act, it is no better than the last A few hours before the Knesset met on Thursday evening to usher in the new Israeli government and end, for now, the rule of Benjamin Netanyahu, Navi Pi",
-   "time": "2026-12-12T09:00:30+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-   "time": "2026-12-12T10:01:04+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
    "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
    "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s ",
@@ -2612,7 +2592,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-13T13:32:32.982203+00:00",
+ "updated": "2026-12-13T17:06:10.757700+00:00",
  "clusters": [
   {
    "id": "c85b010671",
@@ -3666,54 +3646,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-13T11:42:44+02:00"
-    }
-   ]
-  },
-  {
-   "id": "683e7f4d65",
-   "title": "Netanyahu’s ousting closes a chapter – but until Gaza is addressed, the page of history is yet to turn | Steve Bloomfield",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-12T09:00:30+00:00",
-   "lastSeen": "2026-12-12T09:00:30+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Netanyahu’s ousting closes a chapter – but until Gaza is addressed, the page of history is yet to turn | Steve Bloomfield",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/12/benjamin-netanyahu-gaza-ceasefire-peace-plan",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-12T09:00:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "77857bf98a",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-12T10:01:04+00:00",
-   "lastSeen": "2026-12-12T10:01:04+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Iran War Could Usher in a New Energy World Order",
-     "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-12T10:01:04+00:00"
     }
    ]
   },
@@ -7631,8 +7563,8 @@
   }
  ],
  "stats": {
-  "articles": 261,
-  "clusters": 189,
+  "articles": 259,
+  "clusters": 187,
   "multiSource": 12
  }
 }

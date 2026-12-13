@@ -1,0 +1,201 @@
+{
+  "schema": 2,
+  "date": "2026-12-13",
+  "type": "daily",
+  "headline": "ועדת חקירה ממלכתית ל-7 באוקטובר תובא מחר לאישור ממשלת איזנקוט, והפגנת הימין באיילון הידרדרה לאלימות.",
+  "events": [
+    {
+      "id": "state-commission-oct7-approval",
+      "title": "ראש הממשלה איזנקוט: הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר תובא מחר לאישור הממשלה",
+      "summary": "לפי ynet ומעריב, ראש הממשלה גדי איזנקוט עדכן בשיחה את נשיא בית המשפט העליון יצחק עמית כי הממשלה תאשר מחר את הקמת ועדת חקירה ממלכתית לטבח. ynet מוסיף כי עמית שוקל למנות לוועדה שני שופטים בדימוס של בית המשפט העליון. ישראל היום מדווח כי ההצעה צפויה לעלות להצבעה במהלך השבוע.",
+      "why": "ועדת חקירה ממלכתית היא ההליך הבכיר ביותר לבירור כשלי 7 באוקטובר, והחלטה עליה עשויה להשפיע על הזירה הפוליטית והציבורית.",
+      "change": "",
+      "next": "אישור הממשלה מחר והחלטת נשיא העליון על הרכב הוועדה.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "politics",
+        "law"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ועדת חקירה ממלכתית",
+        "7 באוקטובר",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/BkPD512l7l",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1398114",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22050085",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-13",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "netanyahu-kaplan-protest-call",
+      "title": "מהומות בהפגנת הימין באיילון: 16 נעצרו וארבעה שוטרים נפצעו; בן גביר הצטרף לחוסמים",
+      "summary": "לפי ynet, מעריב וישראל היום, מפגינים נגד ממשלת איזנקוט חסמו את נתיבי איילון, הדליקו אבוקות וצמיגים והשליכו אבנים וגדרות. 16 אנשים נעצרו וארבעה שוטרים נפצעו. ynet מדווח כי איתמר בן גביר הצטרף לחסימה. השר לביטחון פנים יאיר גולן אמר כי \"חופש המחאה אינו היתר להסתה לאלימות\", והליכוד מתח ביקורת על התנהלות המשטרה.",
+      "why": "ההפגנות נגד הממשלה החדשה הפכו לאלימות, מה שמעמיד את המשטרה ואת השר הממונה עליה במבחן כבר בימיה הראשונים.",
+      "change": "לאחר ההפגנה בקפלן שאליה קרא נתניהו, מפגינים חסמו את איילון; 16 נעצרו וארבעה שוטרים נפצעו.",
+      "next": "המשך ההפגנות נגד הממשלה.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "society"
+      ],
+      "kind": "event",
+      "entities": [
+        "הפגנות",
+        "איזנקוט",
+        "בן גביר"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sj8vlqjlqx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397983",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22050609",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-11",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "ron-prosor-ambassador-us",
+      "title": "על פי Al Jazeera: איזנקוט בחר ברון פרוזור לשגריר ישראל בארצות הברית",
+      "summary": "לפי Al Jazeera, ראש הממשלה איזנקוט בחר בדיפלומט רון פרוזור לתפקיד שגריר ישראל בארצות הברית. הדיווח מגיע אחרי שהשגריר המכהן סיים את תפקידו עם החלפת הממשלה. לא מצאנו אישור ממקור ישראלי רשמי.",
+      "why": "השגריר בוושינגטון הוא ערוץ מרכזי ליחסים עם ממשל טראמפ.",
+      "change": "",
+      "next": "אישור רשמי של המינוי.",
+      "status": "REPORTED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ארצות הברית",
+        "איזנקוט",
+        "שגריר ישראל בארצות הברית"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-13",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "gaza-yellow-line-navy-eliminations",
+      "title": "צה\"ל: מחבלים שחצו את הקו הצהוב וחיל הים שחיסל שני מחבלים שהפרו את הסגר הימי בדרום עזה",
+      "summary": "לפי ynet ומעריב, צה\"ל מסר כי בסוף השבוע חוסלו מחבלים שהטמינו מטענים וחצו את הקו הצהוב ברצועת עזה, וכי חיל הים חיסל שני מחבלים שהפרו את הסגר הימי והתקרבו לכוחות בדרום הרצועה. הנתונים הם של צה\"ל ולא אומתו ממקור עצמאי.",
+      "why": "מראה כי הלחימה והאכיפה בעזה נמשכות גם תחת הממשלה החדשה.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "עזה",
+        "חמאס",
+        "הקו הצהוב"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bk6je4ixxe",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1397973",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-13",
+      "lastUpdated": "2026-12-13"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "us-lebanon-sovereignty-summit-claim",
+      "title": "על פי דיווח בישראל היום: ארצות הברית יוזמת פסגה בינלאומית לחיזוק הריבונות של לבנון",
+      "summary": "על פי דיווח של ישראל היום, ארצות הברית יוזמת פסגה בינלאומית שמטרתה לחזק את ריבונות לבנון. הדיווח לא אושר ממקור רשמי או ממקור עצמאי נוסף.",
+      "why": "פסגה כזו עשויה להשפיע על הגבול הצפוני ועל מעמד חיזבאללה.",
+      "change": "",
+      "next": "",
+      "status": "UNCONFIRMED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "statement",
+      "entities": [
+        "לבנון",
+        "ארצות הברית",
+        "חיזבאללה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22048160",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-13",
+      "lastUpdated": "2026-12-13"
+    }
+  ],
+  "filtered_out": 181,
+  "note": ""
+}
