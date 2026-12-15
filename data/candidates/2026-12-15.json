@@ -2,56 +2,6 @@
  "date": "2026-12-15",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-   "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, ",
-   "time": "2026-12-14T05:00:25+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-   "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-   "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas,",
-   "time": "2026-12-14T05:00:27+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Trump to host new Israeli PM in Florida next week",
-   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-   "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-   "time": "2026-12-14T05:17:58+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-   "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international ai",
-   "time": "2026-12-14T09:57:54+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-   "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-   "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-   "time": "2026-12-14T10:24:59+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "NYT",
    "outlet": "NYT",
    "title": "Born Into Yemen’s War",
@@ -2192,7 +2142,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-15T01:58:26.089108+00:00",
+ "updated": "2026-12-15T17:06:06.217593+00:00",
  "clusters": [
   {
    "id": "2ec3562dd4",
@@ -3138,126 +3088,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-15T00:22:24+02:00"
-    }
-   ]
-  },
-  {
-   "id": "39640beb69",
-   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-14T05:00:25+00:00",
-   "lastSeen": "2026-12-14T05:00:25+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-     "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-14T05:00:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "63a335b33e",
-   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-14T05:00:27+00:00",
-   "lastSeen": "2026-12-14T05:00:27+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-     "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-14T05:00:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cb82f0e65c",
-   "title": "Trump to host new Israeli PM in Florida next week",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-14T05:17:58+00:00",
-   "lastSeen": "2026-12-14T05:17:58+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Trump to host new Israeli PM in Florida next week",
-     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-14T05:17:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2bdd0f1734",
-   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-14T09:57:54+00:00",
-   "lastSeen": "2026-12-14T09:57:54+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-     "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-14T09:57:54+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ac55cf1a18",
-   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-14T10:24:59+00:00",
-   "lastSeen": "2026-12-14T10:24:59+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-14T10:24:59+00:00"
     }
    ]
   },
@@ -6095,8 +5925,8 @@
   }
  ],
  "stats": {
-  "articles": 219,
-  "clusters": 140,
+  "articles": 214,
+  "clusters": 135,
   "multiSource": 13
  }
 }

@@ -1,0 +1,348 @@
+{
+ "schema": 2,
+ "date": "2026-12-15",
+ "type": "daily",
+ "headline": "הממשלה אישרה ועדת חקירה ממלכתית לטבח 7 באוקטובר; מרוקו תמנה שגרירה בישראל; טראמפ הכריז על הסכמה לעסקת F-35 עם טורקיה.",
+ "events": [
+  {
+   "id": "state-commission-oct7-approval",
+   "title": "הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר",
+   "summary": "לפי דיווחי BBC וה-Guardian, ממשלת ישראל החדשה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר 2023. פרטי הרכב הוועדה וסמכויותיה לא נבדקו במלואם בידי המערכת.",
+   "why": "ועדת חקירה ממלכתית נדרשה זמן רב ומהווה צעד מרכזי בבירור כשלי הטבח.",
+   "change": "ההצעה, שעודכן כי תובא לאישור, אושרה בפועל בישיבת הממשלה.",
+   "next": "מינוי חברי הוועדה על ידי נשיא בית המשפט העליון.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "law",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "7 באוקטובר",
+    "ועדת חקירה ממלכתית",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-13",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "jerusalem-tower-fire",
+   "title": "שריפה בבניין מגורים במרכז ירושלים: פצועים וחשש ללכודים",
+   "summary": "לפי מעריב, ynet, וואלה וישראל היום פרצה שריפה בבניין מגורים במרכז ירושלים, ובשלב הראשון דווח על חשש ללכודים. לפי ישראל היום נפצעו שניים קשה וארבעה בינוני והושגה שליטה מלאה; מעריב דיווח על שמונה פצועים בדרגות קל ובינוני וכן על אישה כבת 70 במצב קשה. מספרי הפצועים השתנו במהלך הדיווחים.",
+   "why": "אירוע חירום בעיר הבירה עם פצועים רבים.",
+   "change": "",
+   "next": "חקירת סיבת השריפה ועדכון מצב הפצועים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "ירושלים",
+    "שריפה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sj10dape7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22066553",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1398775",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966040",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-15",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "morocco-ambassador-israel",
+   "title": "מלך מרוקו הודיע על מינוי שגרירה רשמית בישראל",
+   "summary": "לפי וואלה, מעריב, ynet וישראל היום, מלך מרוקו הודיע על מינוי שגרירה לישראל, לראשונה מאז נרמול היחסים. ראש הממשלה איזנקוט בירך על המינוי.",
+   "why": "שדרוג דיפלומטי בהסכמי אברהם בימים הראשונים של הממשלה החדשה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "מרוקו",
+    "הסכמי אברהם",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/BJmDvppgml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1398738",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966016",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-15",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "idf-bekaa-underground-weapons-strike",
+   "title": "צה\"ל: הותקפו אתרי אחסון אמל\"ח תת-קרקעיים של חיזבאללה בבקעה",
+   "summary": "לפי הודעת צה\"ל כפי שדווחה ב-ynet, מעריב, וואלה וישראל היום, חיל האוויר תקף אתרי אחסון אמל\"ח תת-קרקעיים של חיזבאללה בבקעת הלבנון. מעריב מציין כי זו התקיפה הראשונה בלבנון שאושרה על ידי ראש הממשלה איזנקוט. הנתונים הם של צה\"ל ולא אומתו ממקור עצמאי.",
+   "why": "המשך מדיניות המניעה מול חיזבאללה תחת הממשלה החדשה.",
+   "change": "",
+   "next": "תגובת חיזבאללה ולבנון.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "לבנון",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1lhgkclxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1398767",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966037",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22066626",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-15",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "turkey-f35-trump-claim",
+   "title": "טראמפ הכריז על הסכמה למכירת מטוסי F-35 לטורקיה",
+   "summary": "לפי ynet, מעריב וואלה, טראמפ אמר כי הושגה הסכמה על מכירת מטוסי F-35 לטורקיה, וכי הכמות עדיין במשא ומתן. מדובר בהצהרה של הנשיא; לא פורסם הסכם רשמי.",
+   "why": "מכירת מטוסים מתקדמים לטורקיה משפיעה על יתרון איכותי ועל מאזן האזור.",
+   "change": "טראמפ הודיע כעת על הסכמה, והכמות עדיין במו\"מ.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "טורקיה",
+    "F-35",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1ybcatxxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1398755",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966025",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-02",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "saudi-f35-sale-report",
+   "title": "דיווח בבלומברג: ארה\"ב וסעודיה הסכימו על מכירת עד 48 מטוסי F-35",
+   "summary": "על פי דיווח של בלומברג, כפי שצוטט בישראל היום ובוואלה, ארה\"ב וסעודיה הגיעו להסכמה על מכירת עד 48 מטוסי F-35 לסעודיה. הדיווח לא אושר רשמית.",
+   "why": "עסקה כזו תשפיע על יתרון ישראל האיכותי ועל קידום הסכמי אברהם.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "סעודיה",
+    "F-35",
+    "הסכמי אברהם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22064853",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383965994",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-15",
+   "lastUpdated": "2026-12-15"
+  },
+  {
+   "id": "sinwar-guard-eliminated",
+   "title": "צה\"ל ושב\"כ: חוסלו שלושה מחבלי חמאס, בהם שומרו של יחיא סינוואר",
+   "summary": "לפי הודעת צה\"ל ושב\"כ כפי שדווחה בוואלה, מעריב וישראל היום, חוסלו שלושה פעילי חמאס, בהם מי ששימש שומר של יחיא סינוואר וסייען של אחיו מוחמד. הנתונים הם של צה\"ל ושב\"כ.",
+   "why": "המשך פגיעה במעגל הקרוב של הנהגת חמאס.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "סינוואר",
+    "עזה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383965995",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1398691",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22064942",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-15",
+   "lastUpdated": "2026-12-15"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "title": "לדברי וויטקוף וטראמפ: הפסקת אש באוקראינה גם בחג המולד",
+   "summary": "לפי וואלה, שליח הנשיא וויטקוף אמר כי תהיה הפסקת אש בין רוסיה לאוקראינה גם בערב חג המולד וביומו, וטראמפ אמר כי שוחח עם פוטין ורוצה הפסקת אש קבועה. אלה הצהרות של גורמים אמריקאים; לא נמצא אישור מרוסיה או אוקראינה.",
+   "why": "מהלך מדיני אמריקאי סביב המלחמה באוקראינה.",
+   "change": "וויטקוף וטראמפ הצהירו על הפסקת אש גם בחג המולד ושאיפה להפסקה קבועה.",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "אוקראינה",
+    "רוסיה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966009",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-12",
+   "lastUpdated": "2026-12-15"
+  }
+ ],
+ "filtered_out": 128,
+ "note": ""
+}
