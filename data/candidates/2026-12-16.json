@@ -4,46 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-   "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-   "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at ",
-   "time": "2026-12-15T06:00:12+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Palestine has been abandoned again. Stop the excuses and allow us to vote | Samer Sinijlawi",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/palestine-abandoned-vote-postponing-elections-war-hamas",
-   "summary": "The postponing of elections is a tactic to preserve the corrupt status quo – but neither the war nor a possible Hamas victory justify silencing citizens Samer Sinijlawi is the leader of Palestinian political party Masar Jadid (New Path) Several European governments recently recognised the state of P",
-   "time": "2026-12-15T08:00:15+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-   "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-   "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
-   "time": "2026-12-15T10:02:23+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "What does Netanyahu’s departure mean for the US? | Moustafa Bayoumi",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/netanyahu-eisenkot-us",
-   "summary": "The former prime minister made the American myth of Israel harder to sustain. Will Eisenkot’s ascent shift the narrative? To Palestinians and their supporters in the United States, there have always been two versions of the state of Israel: the Israel that exists and the Israel of the American liber",
-   "time": "2026-12-15T11:00:06+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
    "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
    "summary": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the system” after UK government red tape left him unable to reunite with his wife, who is stuck in Gaza, where Israeli strikes continue unabated . A",
@@ -3972,7 +3932,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-16T11:46:20.673381+00:00",
+ "updated": "2026-12-16T17:06:04.129889+00:00",
  "clusters": [
   {
    "id": "95fb461c68",
@@ -4623,39 +4583,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-16T01:02:03+02:00"
-    }
-   ]
-  },
-  {
-   "id": "a51d79beab",
-   "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-   "sourceCount": 2,
-   "outlets": [
-    "Al Jazeera",
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-15T10:02:23+00:00",
-   "lastSeen": "2026-12-15T18:51:59+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-15T10:02:23+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-15T18:51:59+00:00"
     }
    ]
   },
@@ -5872,78 +5799,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-16T10:35:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "17ee7d3ab6",
-   "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-15T06:00:12+00:00",
-   "lastSeen": "2026-12-15T06:00:12+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-     "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-15T06:00:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9526984804",
-   "title": "Palestine has been abandoned again. Stop the excuses and allow us to vote | Samer Sinijlawi",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-15T08:00:15+00:00",
-   "lastSeen": "2026-12-15T08:00:15+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Palestine has been abandoned again. Stop the excuses and allow us to vote | Samer Sinijlawi",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/15/palestine-abandoned-vote-postponing-elections-war-hamas",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-15T08:00:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "113bc68b22",
-   "title": "What does Netanyahu’s departure mean for the US? | Moustafa Bayoumi",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-15T11:00:06+00:00",
-   "lastSeen": "2026-12-15T11:00:06+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "What does Netanyahu’s departure mean for the US? | Moustafa Bayoumi",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/15/netanyahu-eisenkot-us",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-15T11:00:06+00:00"
     }
    ]
   },
@@ -7600,6 +7455,30 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-15T18:37:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "df23950765",
+   "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-15T18:51:59+00:00",
+   "lastSeen": "2026-12-15T18:51:59+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-15T18:51:59+00:00"
     }
    ]
   },
@@ -12093,8 +11972,8 @@
   }
  ],
  "stats": {
-  "articles": 397,
-  "clusters": 307,
-  "multiSource": 31
+  "articles": 393,
+  "clusters": 304,
+  "multiSource": 30
  }
 }

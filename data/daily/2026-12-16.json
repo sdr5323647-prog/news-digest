@@ -1,0 +1,519 @@
+{
+ "schema": 2,
+ "date": "2026-12-16",
+ "type": "daily",
+ "headline": "ההפגנות בירושלים והתנגשויות סביבן, פגישת נשיא העליון עם המועמדים לראשות ועדת החקירה, וטראמפ מאיים על איראן לקראת ביקור איזנקוט.",
+ "events": [
+  {
+   "id": "jerusalem-entrance-protest-dec16",
+   "title": "מפגינים נגד הממשלה חסמו את הכניסה לירושלים; איזנקוט גינה אלימות נגד ערבים",
+   "summary": "לפי ynet ומעריב, מאות מפגינים נגד ממשלת איזנקוט חסמו את הכניסה לירושלים, ולפי מעריב שלושה נעצרו. ynet מדווח כי המשטרה החלה בפינוי המפגינים, ארבעה נעצרו על הפרת סדר והוקם צוות חקירה מיוחד. לפי וואלה וישראל היום, איזנקוט גינה את \"האירועים הקשים והגזעניים\" שהתרחשו אמש בירושלים, שבהם לפי הדיווחים הופעלה אלימות נגד ערבים במחאה.",
+   "why": "המחאה נגד הממשלה החדשה מתחדדת, וראש הממשלה מגדיר את האלימות כחציית קו אדום.",
+   "change": "",
+   "next": "תוצאות חקירת צוות החקירה המיוחד של המשטרה והמשך ההפגנות.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "הפגנות",
+    "ירושלים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sytqcg111xe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399161",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966244",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22076050",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "state-commission-oct7-approval",
+   "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן כמועמדים לראשות ועדת החקירה הממלכתית",
+   "summary": "לפי וואלה, ynet, מעריב וישראל היום, נשיא בית המשפט העליון יצחק עמית נפגש עם אסתר חיות ועם עוזי פוגלמן, המועמדים לעמוד בראש ועדת החקירה הממלכתית לטבח 7 באוקטובר.",
+   "why": "זהות יו\"ר הוועדה תקבע את אופן ניהול החקירה ואת אמון הציבור בה.",
+   "change": "נשיא העליון החל בבחינת המועמדים לראשות הוועדה ונפגש עם חיות ופוגלמן.",
+   "next": "בחירת יו\"ר הוועדה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "politics",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "7 באוקטובר",
+    "ועדת חקירה ממלכתית",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bygb1ylb7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966282",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399284",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22077864",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-13",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "eisenkot-first-cabinet-meeting",
+   "title": "איזנקוט כינס לראשונה את הקבינט המדיני-ביטחוני",
+   "summary": "לפי ynet, מעריב וישראל היום, ראש הממשלה איזנקוט כינס לראשונה את הקבינט המדיני-ביטחוני בלשכתו בירושלים. לפי ynet, השרים קיבלו סקירות על זירות הלחימה. ישראל היום מדווח על דרישות שטראמפ צפוי להציב בפני איזנקוט.",
+   "why": "זו הישיבה הראשונה של הפורום המכריע בענייני ביטחון וחוץ בממשלה החדשה.",
+   "change": "",
+   "next": "פגישת איזנקוט וטראמפ בשבוע הבא.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "קבינט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1sovfywxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399123",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22074564",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "competition-tribunal-meta-whatsapp-ai",
+   "title": "בית הדין לתחרות: צו נגד הגבלת סוכני בינה מלאכותית מתחרים בוואטסאפ",
+   "summary": "לפי וואלה, מעריב וישראל היום, בית הדין לתחרות הוציא צו מניעה נגד מטא ווואטסאפ, שאוסר להגביל את פעילות כלי הבינה המלאכותית של מתחרים בישראל.",
+   "why": "הצו קובע גבולות לשליטת חברה גלובלית בפלטפורמת מסרים רחבה בישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "tech",
+    "law",
+    "economy"
+   ],
+   "kind": "legal",
+   "entities": [
+    "מטא",
+    "וואטסאפ",
+    "בינה מלאכותית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966256",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399224",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22076509",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "cpi-november-inflation-1-4",
+   "title": "מדד המחירים לצרכן ירד, אך האינפלציה השנתית עלתה ל-1.4%",
+   "summary": "לפי ynet ומעריב, מדד המחירים לצרכן ירד, ואף על פי כן האינפלציה השנתית עלתה ל-1.4%. ynet מוסיף כי מחירי הדירות חזרו לעלות.",
+   "why": "נתוני האינפלציה והדיור משפיעים על ההחלטות בנושא הריבית ועל יוקר המחיה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "economy"
+   ],
+   "kind": "data",
+   "entities": [
+    "אינפלציה",
+    "מדד המחירים",
+    "דיור"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1wyf11bxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399070",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "idf-medical-profile-70",
+   "title": "צה\"ל מכריז על פרופיל רפואי חדש, 70, לשילוב מי שנפסלו בעבר בתפקידי לחימה",
+   "summary": "לפי ynet, וואלה וישראל היום, צה\"ל הודיע על מדרג כשירות רפואי חדש, פרופיל 70, שיאפשר השתלבות בתפקידי לחימה נוספים. ישראל היום מציין כי זו הפעם הראשונה מאז שנות ה-80 שמשנים את המערך. מעריב קושר זאת למשבר בכוח האדם.",
+   "why": "השינוי מרחיב את מאגר המועמדים לשירות קרבי בצבא שחסר בכוח אדם.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "decision",
+   "entities": [
+    "צה\"ל",
+    "גיוס",
+    "כוח אדם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjh8vrkzml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966280",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22077131",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "shas-no-entry-government",
+   "title": "הרב יוסף: ש\"ס לא תיכנס לממשלה \"בשום פנים ואופן\"",
+   "summary": "לפי ישראל היום, מעריב וynet, מנהיגה הרוחני של ש\"ס שלל כניסה של המפלגה לממשלה. לפי ynet אמר כי אין להיכנס לממשלה הנשענת על רפורמים ועל שונאי ישראל. הדברים נאמרו על רקע שמועות על צירוף ש\"ס.",
+   "why": "הקביעה משפיעה על הרכב הקואליציה ועל יציבות הממשלה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "ש\"ס",
+    "איזנקוט",
+    "קואליציה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22074139",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399114",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1zia111bmx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "trump-iran-mashhad-threat-dec16",
+   "title": "טראמפ: איראן רוצה הסכם, \"אם נצטרך, נתקוף את הר המכוש\"",
+   "summary": "לפי וואלה וynet, טראמפ אמר כי איראן \"מרוסקת לגמרי\" ורוצה להגיע להסכם, וכי אם יהיה צורך ארה\"ב תתקוף את הר המכוש. לפי ynet אמר גם כי איזנקוט יגיע בשבוע הבא וכי יוחלט על הדרך מול איראן. מעריב מדווח כי פיקוד העורף מגביר את מוכנות החירום.",
+   "why": "הצהרה על אפשרות תקיפה באיראן, לצד ביקור איזנקוט המתוכנן בוושינגטון.",
+   "change": "",
+   "next": "פגישת איזנקוט וטראמפ בשבוע הבא.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "טראמפ",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hybjubkzxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966226",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399249",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "knesset-budget-deadline-warning",
+   "title": "לפי ישראל היום: היועמ\"שית הודיעה לח\"כים כי בלי תקציב עד מאי הכנסת תתפזר",
+   "summary": "לפי ישראל היום, היועצת המשפטית לכנסת הודיעה לחברי הכנסת שאם לא יאושר תקציב עד מאי, הכנסת תתפזר על פי החוק.",
+   "why": "מועד אישור התקציב מגדיר את חלון היציבות של הממשלה החדשה.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "תקציב",
+    "כנסת",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22078653",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "high-court-draft-sanctions-extension",
+   "title": "המדינה ביקשה מבג\"ץ ארכה בעניין הסנקציות על עריקים ואכיפת הגיוס",
+   "summary": "לפי ynet וישראל היום, המדינה, באמצעות היועמ\"שית, ביקשה מבג\"ץ ארכה להגשת עמדתה בסוגיית הסנקציות על עריקים ואכיפת גיוס החרדים.",
+   "why": "הדחייה משפיעה על מועד אכיפת הגיוס ועל ההליך המשפטי המתנהל בנושא.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "society"
+   ],
+   "kind": "legal",
+   "entities": [
+    "גיוס חרדים",
+    "בג\"ץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1ei3yywme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22073111",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "peace-council-gaza-plan-claim",
+   "title": "מועצת השלום: ישראל הסכימה לתוכנית לעזה תחת נתניהו",
+   "summary": "על פי מעריב, ynet וישראל היום, מועצת השלום מסרה כי ישראל הסכימה לתוכנית לעזה בתקופת ממשלת נתניהו וכי ההסכמות נותרות בתוקף. מעריב מדווח כי לשכת רה\"מ הכחישה פרסומים על אישור הממשלה תוכניות בעזה, והליכוד האשים את הממשלה בכניעה ללחץ בינלאומי. אין אישור עצמאי לתוכן ההסכמות.",
+   "why": "המחלוקת על ההסכמות קודמות משפיעה על כוח הייצוב והמשך ההסדר בעזה.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "עזה",
+    "מועצת השלום",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399165",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skblms1zqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  },
+  {
+   "id": "hormuz-tanker-mine-dec16",
+   "title": "איראן טוענת: מכלית פגעה במוקש ימי ממזרח למצר הורמוז ועלתה באש",
+   "summary": "לטענת איראן, כפי שדווחה בוואלה וב-ynet, מכלית נפט פגעה במוקש ימי ממזרח למצר הורמוז ועלתה באש. לא נמצא אישור עצמאי לנסיבות האירוע.",
+   "why": "שיט במצר הורמוז משפיע על מחירי האנרגיה ועל המתיחות מול איראן.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "הורמוז",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966250",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkrgd2ywqx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-16",
+   "lastUpdated": "2026-12-16"
+  }
+ ],
+ "filtered_out": 290,
+ "note": ""
+}
