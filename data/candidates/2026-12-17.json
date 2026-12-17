@@ -2,66 +2,6 @@
  "date": "2026-12-17",
  "articles": [
   {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-   "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-   "time": "2026-12-16T06:09:13+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-   "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
-   "summary": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
-   "time": "2026-12-16T06:13:18+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-   "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-   "summary": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that ha",
-   "time": "2026-12-16T07:00:32+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-   "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-   "summary": "Fatimah first heard about the practice on her journey out of Sudan. Once in Egypt and with no other source of income to feed her children she took a chance A young woman wearing a black niqab wipes a tear from her eye. We are at her flat in the Egyptian capital, Cairo, drinking Sudanese coffee. The ",
-   "time": "2026-12-16T08:00:33+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "A New, Fragile Coalition Takes Power in Israel",
-   "url": "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
-   "summary": "Some Israelis and Palestinians are cautiously hopeful as Israel’s new prime minister, Gadi Eisenkot, promises a reset after Benjamin Netanyahu’s ouster.",
-   "time": "2026-12-16T11:00:18+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-   "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-   "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the stat",
-   "time": "2026-12-16T11:00:37+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "Guardian",
    "outlet": "Guardian",
    "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
@@ -2682,7 +2622,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-17T09:58:25.153175+00:00",
+ "updated": "2026-12-17T17:06:01.823297+00:00",
  "clusters": [
   {
    "id": "75a5213883",
@@ -4051,150 +3991,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-17T09:47:37+02:00"
-    }
-   ]
-  },
-  {
-   "id": "286a0c28ab",
-   "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T06:09:13+00:00",
-   "lastSeen": "2026-12-16T06:09:13+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-     "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T06:09:13+00:00"
-    }
-   ]
-  },
-  {
-   "id": "65f5161291",
-   "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T06:13:18+00:00",
-   "lastSeen": "2026-12-16T06:13:18+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-     "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T06:13:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "95434790fb",
-   "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T07:00:32+00:00",
-   "lastSeen": "2026-12-16T07:00:32+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T07:00:32+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1ae96faf1b",
-   "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T08:00:33+00:00",
-   "lastSeen": "2026-12-16T08:00:33+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "‘I was afraid they would take all my body parts’: a refugee’s story of surviving organ trafficking",
-     "url": "https://www.theguardian.com/global-development/2026/dec/16/i-was-afraid-they-would-take-all-my-body-parts-a-refugees-story-of-surviving-organ-trafficking",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T08:00:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4f09afa41b",
-   "title": "A New, Fragile Coalition Takes Power in Israel",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T11:00:18+00:00",
-   "lastSeen": "2026-12-16T11:00:18+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "A New, Fragile Coalition Takes Power in Israel",
-     "url": "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T11:00:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c9c2f18fc6",
-   "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-16T11:00:37+00:00",
-   "lastSeen": "2026-12-16T11:00:37+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-     "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-16T11:00:37+00:00"
     }
    ]
   },
@@ -7968,8 +7764,8 @@
   }
  ],
  "stats": {
-  "articles": 268,
-  "clusters": 195,
+  "articles": 262,
+  "clusters": 189,
   "multiSource": 25
  }
 }

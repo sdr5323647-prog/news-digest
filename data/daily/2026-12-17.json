@@ -1,0 +1,347 @@
+{
+ "schema": 2,
+ "date": "2026-12-17",
+ "type": "daily",
+ "headline": "הרוגים בקרב חיילי או\"ם בסוריה מירי צה\"ל, אלימות בהפגנות ימין בצפון, וביטול חוק השידורים של קרעי.",
+ "events": [
+  {
+   "id": "un-peacekeepers-killed-syria",
+   "title": "ארבעה חיילי שלום של האו\"ם נהרגו מירי צה\"ל בדרום סוריה; צה\"ל הקים ועדת חקירה",
+   "summary": "לפי NYT ו-BBC, האו\"ם מסר כי ארבעה חיילי שלום נהרגו מירי ישראלי בדרום סוריה. לפי הגרדיאן, ישראל הכירה בכך שהפגיעה הייתה \"בשוגג\". ynet מדווח כי צה\"ל הודיע על הקמת ועדת חקירה לבחינת הירי לעבר מוצב האו\"ם, וכי מפקד פיקוד הצפון הורה על הפסקת ירי ארטילרי ומרגמות. לפי ynet, מצבו של חייל או\"ם נוסף שנפצע שופר ומוגדר קל; לפי אל-ג'זירה נפאל דורשת חקירה.",
+   "why": "פגיעה בכוח האו\"ם עלולה להחריף את הביקורת הבינלאומית על ישראל ולהשפיע על פעילות צה\"ל בסוריה.",
+   "change": "",
+   "next": "ממצאי ועדת החקירה של צה\"ל ותגובות בינלאומיות, ובהן דרישת נפאל לחקירה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "צה\"ל",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1abnle117l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399582",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 6,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "אלימות בהפגנות ימין בצפון נגד ערבים; נתניהו וגורמים בממשלה גינו, עשרה נעצרו",
+   "summary": "לפי ynet, בהפגנת ימין בקריית אתא הותקף נהג ערבי והמשתתפים קראו \"מוות לערבים\". לפי המשטרה, כפי שדווח ב-ynet, עשרה מתפרעים נעצרו בהפרות הסדר בצפון; ישראל היום מדווח על 18 חשודים במעצר, ו-ynet מוסיף ש-12 מהם שוחררו. נתניהו גינה את \"מעשי האלימות שחייבים להיפסק\", ו-ynet מציין שלא הזכיר שהקורבנות ערבים. יאיר גולן אמר כי מדובר ב\"טרור יהודי בתוך ישראל\" ושיפעלו ביד קשה.",
+   "why": "גל האלימות מתחבר למחאה נגד הממשלה ומעמיד את אכיפת החוק מול אלימות על רקע לאומני.",
+   "change": "",
+   "next": "המשך החקירות והאם יוגשו כתבי אישום, והמשך ההפגנות.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות",
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1yibugzxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22085950",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399650",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "knesset-repeals-karhi-broadcasting-law",
+   "title": "הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק השידורים של קרעי",
+   "summary": "לפי מעריב ו-ynet, הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק השידורים שקידם שלמה קרעי. שרת התקשורת אפרת רייטן אמרה כי \"הניסיון להכניע את התקשורת החופשית בישראל נכשל\".",
+   "why": "הצעד מבטל חקיקה שנויה במחלוקת בתחום התקשורת ומסמן את סדר העדיפויות של הממשלה והקואליציה החדשות.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "חוק השידורים",
+    "כנסת",
+    "תקשורת"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399538",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sj8f9cxbme",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "trump-eisenkot-meeting",
+   "title": "לשכת רה\"מ: איזנקוט ייפגש עם טראמפ ביום שלישי ויחזור לישראל מיד אחריה",
+   "summary": "לפי ynet, מעריב וישראל היום, לשכת ראש הממשלה הודיעה רשמית כי איזנקוט ייפגש עם הנשיא טראמפ ביום שלישי, ולפי ynet ישוב לישראל מיד אחרי הפגישה. מעריב מדווח שיטוס במטוס \"כנף ציון\".",
+   "why": "הפגישה הראשונה בין ראש הממשלה החדש לנשיא ארה\"ב, על רקע המשבר מול איראן והמלחמה באזור.",
+   "change": "הפגישה אושרה רשמית על ידי לשכת רה\"מ, והוגדרה כפגישת בזק ביום שלישי.",
+   "next": "תוצאות הפגישה ובעיקר הנושאים האיראני והאזורי.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryY39QZ11Qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/article/22086138",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399654",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-14",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "shaked-defense-ministry-dg",
+   "title": "ליברמן מינה את איילת שקד למנכ\"לית משרד הביטחון",
+   "summary": "לפי ynet, מעריב וישראל היום, שר הביטחון אביגדור ליברמן החליט למנות את איילת שקד למנכ\"לית משרד הביטחון. ישראל היום מציין שלשקד אין רקע ביטחוני מקצועי.",
+   "why": "מינוי בכיר בראש המשרד המנהל את תקציב הביטחון והרכש, בתקופת מלחמה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "משרד הביטחון",
+    "ליברמן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryFD00e11117x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399567",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22084583",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "settler-attacks-mosque-tayibe-dec17",
+   "title": "ynet: ניסיון הצתה למסגד ביו\"ש ובית בטייבה, עם כתובות \"נקמה\"",
+   "summary": "ynet מדווח כי יהודים ניסו להצית מסגד ביהודה ושומרון, שרפו משאית וריססו כתובות, ובהן \"נקמה, למקדש פנינו\". ynet מדווח גם על ניסיון הצתה של בית בטייבה וכתובת \"דש מהטרור היהודי\". הדיווח מבוסס על מקור אחד.",
+   "why": "המקרים מצטרפים לגל האלימות הלאומנית שהממשלה מגדירה כ\"טרור יהודי\".",
+   "change": "",
+   "next": "התייחסות המשטרה והשב\"כ וחקירות.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "טרור יהודי",
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryk3seb117x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rk0ygmww7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "trump-vetoes-epstein-bill",
+   "title": "אל-ג'זירה: טראמפ הטיל וטו על חוק פרסום תיקי אפשטיין",
+   "summary": "לפי אל-ג'זירה, טראמפ הטיל וטו על החוק החדש בנושא תיקי אפשטיין דקות לפני תום המועד, והגן על ההחלטה. הדיווח מבוסס על כלי תקשורת אחד.",
+   "why": "וטו על חקיקה שנויה במחלוקת בארה\"ב.",
+   "change": "",
+   "next": "המשך הדרך בקונגרס, כולל האפשרות לביטול הווטו.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "טראמפ",
+    "אפשטיין"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  },
+  {
+   "id": "iran-energy-crisis-shutdown",
+   "title": "NYT: איראן משביתה בתי ספר, מפעלים ועסקים בשל משבר אנרגיה",
+   "summary": "לפי ה-NYT, איראן משביתה בתי ספר, מפעלים ועסקים על רקע משבר אנרגיה בחורף. הדיווח מבוסס על כלי תקשורת אחד.",
+   "why": "משבר כלכלי באיראן משפיע על הלחץ במשא ומתן מול ארה\"ב.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "economy"
+   ],
+   "kind": "data",
+   "entities": [
+    "איראן",
+    "אנרגיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-17"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 175,
+ "note": ""
+}
