@@ -4,16 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-   "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Tony Blair, then the UK",
-   "time": "2026-12-17T10:00:10+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "The west wants to believe Israel’s new prime minister is a moderate. Tell that to the Palestinians | Owen Jones",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity",
    "summary": "To think Gadi Eisenkot will effect radical change is delusional. We need to end western complicity in enabling Israel’s atrocities “Judge us by our actions,” said Gadi Eisenkot, on the day he took office. So yes, let’s. On Eisenkot’s first full day as prime minister, an Israeli drone reportedly stru",
@@ -3902,7 +3892,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-18T12:54:16.060530+00:00",
+ "updated": "2026-12-18T17:06:04.550204+00:00",
  "clusters": [
   {
    "id": "39b89f364e",
@@ -5501,30 +5491,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-18T12:17:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "286bd3afa9",
-   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-17T10:00:10+00:00",
-   "lastSeen": "2026-12-17T10:00:10+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-     "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-17T10:00:10+00:00"
     }
    ]
   },
@@ -10906,8 +10872,8 @@
   }
  ],
  "stats": {
-  "articles": 390,
-  "clusters": 260,
+  "articles": 389,
+  "clusters": 259,
   "multiSource": 21
  }
 }

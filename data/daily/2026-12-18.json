@@ -1,0 +1,463 @@
+{
+ "schema": 2,
+ "date": "2026-12-18",
+ "type": "daily",
+ "headline": "מחאות ימין חסמו כבישים בארץ, הסכם להכשרת משטרה בעזה, ושמונה מכליות נפגעו בהורמוז לפי אל-ג'זירה.",
+ "events": [
+  {
+   "id": "un-peacekeepers-killed-syria",
+   "title": "ארבעה חיילי שלום של האו\"ם נהרגו מירי צה\"ל בדרום סוריה; באו"ם ובנפאל דורשים תשובות",
+   "summary": "ארבעה חיילי שלום נפאלים של האו\"ם נהרגו מירי ישראלי בדרום סוריה. לפי אל-ג'זירה, שליחים באו\"ם דורשים כעת נסיגה ישראלית מסוריה ואחריותיות על ההרג, ונפאל מבקשת תשובות. לפי וואלה, מצבם של חיילי האו\"ם הנפאלים המאושפזים ברמב\"ם השתפר באופן ניכר.",
+   "why": "פגיעה בכוח האו\"ם מגבירה את הלחץ הבינלאומי על ישראל ועל נוכחות צה\"ל בסוריה.",
+   "change": "שליחים באו\"ם דורשים נסיגה ישראלית מסוריה והבהרת אחריות; מצב הפצועים הנפאלים ברמב\"ם השתפר.",
+   "next": "תגובות בינלאומיות וממצאי ועדת החקירה של צה\"ל.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "צה\"ל",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966536",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "מחאות ימין חסמו כבישים ברחבי הארץ; עימותים עם המשטרה ועיתונאים הותקפו",
+   "summary": "מפגינים מהימין חסמו כבישים בכמה ערים, בהן ירושלים, תל אביב ובאר שבע. לפי מעריב, המשטרה עצרה חמישה מפגינים שירדו לנתיבי איילון, ובירושלים נעצרו חמישה עד כה לפי ynet. לפי הדיווחים נעשה שימוש ברימוני הלם, ועיתונאית ynet הותקפה בבאר שבע. משטרת ישראל מסרה כי נסיבות סרטון שבו נראה שוטר נוגח במפגין נבדקות.",
+   "why": "המחאות נמשכות ומחריפות מול ממשלת איזנקוט, עם אלימות כלפי שוטרים ועיתונאים.",
+   "change": "המחאות התרחבו מהצפון לחסימות ארציות, עם עצורים בירושלים ובאיילון, ותלונה על אלימות שוטר שנבדקת.",
+   "next": "המשך המחאות ובדיקת התנהלות המשטרה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות",
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22089248",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399876",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryfxvs11wqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rko1phbw7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399914",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "gaza-police-egypt-training",
+   "title": "מועצת השלום חתמה עם מצרים על הסכם להכשרת כוח משטרה חדש בעזה",
+   "summary": "מועצת השלום בראשות ארה\"ב וקהיר חתמו על הסכם להכשרת כוח משטרה פלסטיני חדש לעזה במצרים. לפי ישראל היום, מדובר במאות מועמדים שיוכשרו.",
+   "why": "הקמת משטרה מקומית היא חלק מתוכנית היום שאחרי בעזה ויכולה להשפיע על הסדרי הביטחון לאורך הגבול.",
+   "change": "",
+   "next": "תחילת ההכשרה וגיוס המועמדים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "עזה",
+    "מועצת השלום",
+    "מצרים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966579",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22091630",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 6,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "liberman-outposts-admin-detention",
+   "title": "ליברמן הנחה לפנות מאחזים בלתי חוקיים ולגבש רשימת מועמדים למעצר מנהלי",
+   "summary": "שר הביטחון ליברמן הורה לפנות מאחזים בלתי חוקיים ולהציג לו רשימת מועמדים למעצר מנהלי, לפי וואלה וישראל היום.",
+   "why": "צעד שמשנה את מדיניות האכיפה ביהודה ושומרון על רקע אירועי אלימות של מתנחלים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "יהודה ושומרון",
+    "ליברמן",
+    "טרור יהודי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966563",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22091557",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "hadera-explosive-arab-home",
+   "title": "מטען הושלך לעבר בית משפחה ערבית בחדרה; שב\"כ ומשטרה חוקרים",
+   "summary": "מטען חבלה הושלך לעבר בניין מגורים של משפחה ערבית בחדרה, והפיצוץ תועד. החשודים נמלטו, והמשטרה והשב\"כ חוקרים את האירוע.",
+   "why": "אירוע נוסף על רקע מתיחות בין יהודים וערבים בימים האחרונים, שנחקר גם על ידי השב\"כ.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "טרור יהודי",
+    "חדרה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/22093571",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by2zvvzzme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400010",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "hormuz-tanker-attacks-dec17",
+   "title": "אל-ג'זירה: שמונה מכליות נפגעו בהורמוז ביום אחד, מספר שיא מאז תחילת המלחמה",
+   "summary": "לפי אל-ג'זירה, איראן תקפה שמונה מכליות נפט במצר הורמוז ביום אחד, המספר הגבוה ביותר מאז תחילת המלחמה. הדיווח מבוסס על כלי תקשורת אחד.",
+   "why": "פגיעה בשיט בהורמוז משפיעה על מחירי האנרגיה ועל היציבות האזורית.",
+   "change": "",
+   "next": "תגובות בינלאומיות ואישור מגורמים נוספים.",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world",
+    "economy"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "הורמוז",
+    "אנרגיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "trump-vetoes-epstein-bill",
+   "title": "הקונגרס ביטל את הווטו של טראמפ על חוק חשיפת תיקי אפשטיין",
+   "summary": "לפי וואלה, ישראל היום, ynet ואל-ג'זירה, הקונגרס הצביע לבטל את הווטו של הנשיא טראמפ על החוק לחשיפת מסמכי אפשטיין, והחוק ייכנס לתוקף. אל-ג'זירה מדווחת שטראמפ מתח ביקורת על הקונגרס.",
+   "why": "ביטול וטו נשיאותי נדיר, והחוק יחייב חשיפת מסמכים נוספים.",
+   "change": "הקונגרס ביטל את הווטו והחוק ייכנס לתוקף.",
+   "next": "פרסום מסמכים נוספים.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "טראמפ",
+    "אפשטיין"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966555",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22091026",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkarrowwqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "eisenkot-gaza-envelope-visit",
+   "title": "איזנקוט בעוטף עזה: מחויב לפירוז הרצועה ולא ינסוג מהקו הצהוב",
+   "summary": "ראש הממשלה איזנקוט נפגש עם ראשי רשויות בעוטף ועם אוגדת עזה. לפי ישראל היום הוא אמר כי הוא מחויב לפירוז הרצועה ולא ינסוג מהקו הצהוב, ולפי מעריב אמר כי צה\"ל הוא \"תעודת הביטוח\" של ישראל. ראשי הרשויות ביקשו סיוע בהקמת יישוב חדש.",
+   "why": "מסמן את קו המדיניות של הממשלה החדשה בעזה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "עזה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22093913",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400046",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyldy9fzmg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "idf-rocket-propulsion-test-dec18",
+   "title": "משרד הביטחון: בוצע ניסוי שיגור מתוכנן של מערכת הנעה רקטית במרכז הארץ",
+   "summary": "תושבים במרכז הארץ צילמו שובל עשן בשמיים. משרד הביטחון מסר כי מדובר בניסוי שיגור מתוכנן של מערכת הנעה רקטית מבסיס במרכז הארץ.",
+   "why": "הבהרה רשמית שמנעה חשש מאירוע ביטחוני.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "משרד הביטחון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966602",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1399958",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22092852",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rk1puEGbXx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  },
+  {
+   "id": "zelensky-eisenkot-call",
+   "title": "זלנסקי שוחח לראשונה עם איזנקוט והזמין אותו לאוקראינה",
+   "summary": "נשיא אוקראינה זלנסקי שוחח לראשונה עם ראש הממשלה איזנקוט והזמין אותו לביקור. איזנקוט שוחח גם עם מנהיגי איטליה, יוון וקפריסין.",
+   "why": "פתיחת הערוצים הדיפלומטיים של הממשלה החדשה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "אוקראינה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383966577",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rko1ghww7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-18"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 249,
+ "note": ""
+}
