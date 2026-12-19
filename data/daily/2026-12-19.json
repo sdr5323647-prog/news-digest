@@ -1,0 +1,393 @@
+{
+ "schema": 2,
+ "date": "2026-12-19",
+ "type": "daily",
+ "headline": "התרעה על פיגוע ביו\"ש הובילה לפעילות התקפית וכוננות גבוהה, האו\"ם אישר את סיום משימת יוניפי\"ל בלבנון, ועסקת נשק של כ-7 מיליארד דולר לישראל מקדימה את פגישת טראמפ-איזנקוט.",
+ "events": [
+  {
+   "id": "west-bank-offensive-alert-dec19",
+   "title": "צה\"ל פועל ביוזמה התקפית ביו\"ש לאחר התרעה על פיגוע; הכוננות הועלתה ותושבים הונחו לא לצאת מיישובים",
+   "summary": "לפי ynet ומעריב, בעקבות התרעה חריגה ביהודה ושומרון הונחו תושבים בכמה יישובים שלא לצאת מתחומם, ופיקוד המרכז העלה את רמת הכוננות ותגבר כוחות. ynet מצטט גורם צבאי בכיר לפיו הייתה אינדיקציה לפיגוע מורכב, ושר הביטחון ליברמן אמר כי הפעילות ההתקפית נמשכת והעורף בשגרה. אל-ג'זירה דיווחה על סגירת כבישים ועל מבצע צבאי רחב היקף, וישראל היום דיווחה על עשרות מעצרים ועל כך שההתרעה צומצמה לאזור ממוקד ורוב הכוחות צפויים לחזור לשגרה במוצאי שבת.",
+   "why": "התרעה על פיגוע מורכב משפיעה ישירות על תנועת התושבים ועל פריסת הכוחות ביו\"ש.",
+   "change": "",
+   "next": "צה\"ל צפוי להמשיך בפעילות ממוקדת; הפחתת הכוננות צפויה במוצאי שבת לפי ישראל היום.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "צה\"ל",
+    "ליברמן",
+    "טרור"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjo0hfxz7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400147",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hj1ite411xx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22096171",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "us-arms-sale-israel-7b",
+   "title": "הממשל האמריקני מקדם עסקת נשק לישראל בהיקף של כ-7 מיליארד דולר, בעקיפת הקונגרס",
+   "summary": "לפי NYT, ממשל טראמפ מקדם עסקת נשק לישראל בהיקף של כמעט 7 מיליארד דולר תוך עקיפת הקונגרס. אל-ג'זירה מדווחת על האשמות שהבית הלבן עוקף את הקונגרס, וישראל היום ומעריב מדווחים כי הדמוקרטים מתנגדים וכי העסקה מוצגת כ\"מתנה\" לקראת פגישת טראמפ ואיזנקוט.",
+   "why": "עסקה בהיקף כזה משפיעה על יכולות צה\"ל ועל מערכת היחסים עם ארה\"ב, והיא נתונה במחלוקת פוליטית בוושינגטון.",
+   "change": "",
+   "next": "פגישת טראמפ ואיזנקוט בשבוע הקרוב; תגובות של חברי קונגרס.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ארה\"ב",
+    "טראמפ",
+    "איזנקוט",
+    "עסקת נשק"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22095392",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400177",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "unifil-withdrawal-approved",
+   "title": "מועצת הביטחון אישרה את סיום מנדט יוניפי\"ל בלבנון ונסיגה הדרגתית של הכוח",
+   "summary": "לפי BBC ואל-ג'זירה, מועצת הביטחון של האו\"ם אישרה סיום פעילות יוניפי\"ל בלבנון לאחר כמעט 50 שנה, בנסיגה הדרגתית שתימשך כשנה. ynet וישראל היום מדווחים כי המנדט מסתיים בסוף השנה. ממשלת לבנון קיבלה את ההחלטה בזהירות.",
+   "why": "היעדר כוח האו\"ם בדרום לבנון משנה את המציאות הביטחונית לאורך הגבול הצפוני.",
+   "change": "",
+   "next": "הנסיגה בפועל לאורך 2027 וסדרי הפיקוח בדרום לבנון.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "לבנון",
+    "האו\"ם",
+    "יוניפי\"ל",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hycj6yqwxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095075",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "un-peacekeepers-killed-syria",
+   "title": "נפאל וסוריה דורשות אחריותיות על מות חיילי האו\"ם בסוריה; הרמטכ\"ל אסר ירי ארטילרי שלא לפגיעה באויב",
+   "summary": "ארבעה חיילי שלום נפאלים נהרגו מירי צה\"ל בדרום סוריה. לפי ynet ואל-ג'זירה, נפאל דורשת חקירה עצמאית של האו\"ם וסוריה תובעת אחריותיות, ובקטמנדו נערכה הפגנה מול שגרירות ישראל. ynet מדווח כי בעקבות האירוע אסר הרמטכ\"ל על ירי ארטילרי שלא לפגיעה באויב בכל הגזרות.",
+   "why": "האירוע מגביר את הלחץ הבינלאומי על ישראל ומוביל לשינוי נהלי אש בצה\"ל.",
+   "change": "נפאל דורשת חקירה עצמאית של האו\"ם, והרמטכ\"ל הוציא איסור על ירי ארטילרי שלא לפגיעה באויב.",
+   "next": "תגובת ישראל לדרישת החקירה ותוצאות חקירת צה\"ל.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "האו\"ם",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hywn9114wmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryX2TszW7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "eisenkot-gaza-envelope-visit",
+   "title": "איזנקוט בחטיבת עזה: \"נפרק את חמאס תוך 18 חודשים\"; צה\"ל יישאר ברצועה זמן רב",
+   "summary": "לפי ynet, ראש הממשלה איזנקוט אמר באוגדת עזה כי צה\"ל יפרק את חמאס תוך 18 חודשים. לפי אל-ג'זירה, הוא אמר שכוחות צה\"ל יישארו ברצועה \"זמן רב מאוד\" ושחמאס יפורק.",
+   "why": "לוח זמנים לנוכחות צה\"ל בעזה משפיע על המגעים עם ארה\"ב ועל עתיד הרצועה.",
+   "change": "איזנקוט הציב לוח זמנים של 18 חודשים לפירוק חמאס ואמר שהצבא יישאר ברצועה זמן רב.",
+   "next": "פגישת איזנקוט וטראמפ.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "עזה",
+    "חמאס",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byqbn9gzqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-18",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "eisenkot-incitement-arabs-violence",
+   "title": "איזנקוט: \"לא נעמוד מנגד\" לאלימות נגד ערבים; לפיד קורא לממשלה לפעול",
+   "summary": "לפי ynet ו-Guardian, ראש הממשלה איזנקוט האשים גורמים בימין הקיצוני בהסתה לאלימות גזענית נגד ערבים ואמר כי לא יעמוד מנגד. ynet מציין כי יאיר לפיד טען שהאלימות היא ניצחון לחמאס וקרא לממשלה לפעול. ראש עיריית ירושלים הודיע כי בתי הספר בעיר יפתחו ביום ראשון בשיח על אלימות.",
+   "why": "המשך גל האלימות והמחאות מציב אתגר לאכיפה ולממשלה החדשה.",
+   "change": "",
+   "next": "הפגנת הימין בקפלן הערב והיערכות משטרתית.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "הפגנות",
+    "ירושלים",
+    "טרור יהודי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/S1tR83M11Qg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "hormuz-tanker-attacks-dec19",
+   "title": "על פי דיווחים: שתי מכליות הותקפו במצרי הורמוז ואיראן שיגרה עשרות טילים נגד ספינות",
+   "summary": "על פי ynet הותקפו שתי מכליות נפט במצר הורמוז, ולפי דיווח של ישראל היום איראן שיגרה עשרות טילים נגד ספינות בתוך שעות ספורות. הדיווחים לא אומתו ממקור עצמאי או רשמי.",
+   "why": "פגיעה בתנועת הספנות במצרים משפיעה על מחירי האנרגיה העולמיים.",
+   "change": "",
+   "next": "אישור רשמי ופרטים על הנזק.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "הורמוז",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkowt2xbxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "cairo-gaza-withdrawal-estimate",
+   "title": "לפי דיווח בישראל היום: בקהיר מעריכים שצה\"ל ייסוג מעזה עד אמצע 2028",
+   "summary": "על פי ישראל היום, גורמים בקהיר מעריכים כי נסיגת צה\"ל מעזה תושלם עד אמצע 2028. מדובר בהערכה המיוחסת למקור מצרי ולא בהחלטה או בהודעה רשמית.",
+   "why": "הערכת לוח הזמנים נוגעת לשאלת הנוכחות הישראלית בעזה במשא ומתן עם ארה\"ב ומצרים.",
+   "change": "",
+   "next": "הפגישה בין טראמפ לאיזנקוט.",
+   "status": "UNCONFIRMED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "עזה",
+    "מצרים",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  },
+  {
+   "id": "unrwa-dismantle-gift-report",
+   "title": "על פי ynet: בארה\"ב שוקלים לפרק את אונר\"א כ\"תשורה\" לאיזנקוט",
+   "summary": "על פי דיווח ב-ynet, גורמים אמריקנים שוקלים את פירוק סוכנות אונר\"א כמחווה לראש הממשלה איזנקוט לקראת פגישתו עם טראמפ. לא נמסר אישור רשמי.",
+   "why": "פירוק אונר\"א יהיה שינוי מדיניות בינלאומי רחב בנוגע לפלסטינים.",
+   "change": "",
+   "next": "הפגישה בין טראמפ לאיזנקוט.",
+   "status": "UNCONFIRMED",
+   "importance": 3,
+   "categories": [
+    "israel_world",
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "ארה\"ב",
+    "אונר\"א",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skghugxzxl",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-19"
+  }
+ ],
+ "filtered_out": 225,
+ "note": ""
+}
