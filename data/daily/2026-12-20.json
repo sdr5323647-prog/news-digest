@@ -1,0 +1,308 @@
+{
+ "schema": 2,
+ "date": "2026-12-20",
+ "type": "daily",
+ "headline": "הממשלה אישרה את עקרונות מתווה הפטור מגיוס, הפגנת הימין בתל אביב הסתיימה ב-29 שוטרים פצועים, ואיזנקוט שוחח עם נשיא האמירויות.",
+ "events": [
+  {
+   "id": "draft-exemption-framework-approved",
+   "title": "הממשלה אישרה פה אחד את עקרונות מתווה הפטור מגיוס",
+   "summary": "הממשלה אישרה פה אחד הצעת החלטה שפותחת בהליך לקביעת הסדר הפטור מגיוס. לפי ישראל היום, הנוסח המעודכן אינו כולל צעדי אכיפה נגד עריקים ומשתמטים, והיועמ\"שית תקבל סמכויות נרחבות יותר. ועדה בראשות אלוף (מיל') אליעזר שקדי, עם נציגי צה\"ל, משרד הביטחון והייעוץ המשפטי וארבעה נציגי ציבור, תגיש המלצות בתוך כחודשיים ועל בסיסן יגובש חוק הגיוס. שר הביטחון ליברמן אמר כי יפעל להארכת השירות ל-3 שנים; נפתלי בנט תקף את המתווה.",
+   "why": "זה הצעד הממשלתי הראשון להסדרת סוגיית הגיוס של החרדים, שבה תלויים גם הקואליציה וגם בג\"ץ.",
+   "change": "",
+   "next": "עבודת ועדת שקדי והחוק שייגזר ממנה; המתווה צפוי להיבחן בכנסת ובבית המשפט.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "גיוס חרדים",
+    "ליברמן",
+    "איזנקוט",
+    "בג\"ץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1vtfqrwme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22100155",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22103308",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  },
+  {
+   "id": "tel-aviv-right-wing-protest-dec19",
+   "title": "הפגנת הימין בתל אביב: 29 שוטרים נפצעו, יותר מ-20 נעצרו",
+   "summary": "אלפים הפגינו במוצאי שבת בתל אביב נגד הממשלה החדשה. לפי המשטרה, 29 שוטרים נפצעו ויותר מ-20 מפרי סדר נעצרו; מפגינים חסמו את נתיבי איילון, הציתו עצים ופגעו בניידת, והמשטרה השתמשה ברימוני הלם. נתניהו קרא למפגינים שלא להרים יד על שוטרים ותקף את השר לביטחון הפנים יאיר גולן, ואיזנקוט האשים אותו בלהט ההמון. גולן אמר כי \"אינתיפאדת נתניהו לא תקום\".",
+   "why": "זו אחת ההפגנות הגדולות והאלימות מאז הקמת הממשלה, והיא מעלה את המתח הפוליטי והאבטחתי.",
+   "change": "",
+   "next": "המשטרה תבקש להאריך את מעצרם של כ-20 נעצרים; שרת התחבורה הודיעה על תחקור כשל תגבור הרכבות.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות",
+    "נתניהו",
+    "איזנקוט",
+    "יאיר גולן",
+    "משטרה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk9khknzmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22100802",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  },
+  {
+   "id": "eisenkot-uae-president-call",
+   "title": "איזנקוט שוחח עם נשיא איחוד האמירויות בפעם הראשונה מאז כניסתו לתפקיד",
+   "summary": "ראש הממשלה איזנקוט שוחח בטלפון עם נשיא איחוד האמירויות מוחמד בן זאיד. לפי האמירויות, בן זאיד בירך אותו על כניסתו לתפקיד ודן עמו בפיתוח היחסים. איזנקוט אישר את השיחה ואמר כי הוא מחויב לחיזוק היחסים בין המדינות. השיחה התקיימה יומיים לאחר ביקורו של שר החוץ לפיד באמירויות.",
+   "why": "השיחה מאותתת על המשכיות ביחסים עם אחת ממדינות הסכמי אברהם.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "איחוד האמירויות",
+    "לפיד"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjsvude11me",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22099362",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400357",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  },
+  {
+   "id": "knesset-committees-allocation",
+   "title": "הוצעה חלוקת ועדות הכנסת: האופוזיציה תעמוד בראש חמש ועדות לפחות",
+   "summary": "יו\"ר הקואליציה רועי פולקמן הודיע על הצעה לחלוקת ועדות הכנסת. לפי ישראל היום, האופוזיציה תעמוד בראש חמש ועדות לפחות, בהן ועדה קבועה חדשה לאיכות הסביבה. יהדות התורה תקבל את ועדות הכספים והפנים, רע\"מ את הכלכלה והרשימה המשותפת את הבריאות ומעמד האישה.",
+   "why": "ועדות הכנסת קובעות את קצב החקיקה ואת הפיקוח על הממשלה, ובהן ועדת הכספים.",
+   "change": "",
+   "next": "אישור החלוקה במליאת הכנסת.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הכנסת",
+    "אופוזיציה",
+    "רע\"מ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkpemgr11mx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22101165",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  },
+  {
+   "id": "netanyahu-trial-resumed-dec20",
+   "title": "משפט נתניהו התחדש אחרי שבועיים; הדיון ביום רביעי בוטל לבקשת התביעה",
+   "summary": "משפטו של נתניהו התחדש אחרי הפסקה של שבועיים. על פי ynet ומעריב, הדיון שנקבע ליום רביעי בוטל לבקשת הפרקליטות.",
+   "why": "המשפט נמשך גם לאחר שנתניהו עבר לאופוזיציה, והלו\"ז שלו משפיע על המערכת הפוליטית.",
+   "change": "",
+   "next": "מועד הדיון הבא.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "נתניהו",
+    "משפט נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hye7kmrwqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400491",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  },
+  {
+   "id": "hezbollah-beirut-protest-dec20",
+   "title": "תומכי חיזבאללה הפגינו בביירות נגד ממשלת לבנון",
+   "summary": "תומכי חיזבאללה הפגינו בביירות נגד ממשלת לבנון, באחת ההפגנות הגדולות בשבועות האחרונים של תומכי הארגון, לפי הניו יורק טיימס. ישראל היום דיווח על דגלי הארגון ואיראן בשיירות ועל תקיפה של בנו של נסראללה את ראש הממשלה והנשיא.",
+   "why": "מתח פנימי בלבנון משפיע על הסדרי הצפון ועל נסיגת יוניפי\"ל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22101917",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "iran-scientists-car-blast-report",
+   "title": "על פי אתר איראני: שני מומחים נהרגו בפיצוץ רכב מערבית לטהרן",
+   "summary": "לפי אתר \"רג'א ניוז\" האיראני השמרני, כפי שדווח בישראל היום, שני מומחים בחברת טכנולוגיה נהרגו כשרכב שעמד לידם התפוצץ מערבית לטהרן. ynet ומעריב דיווחו על הרוגים בפיצוץ כלי רכב באזור. אתרים רשמיים באיראן לא אישרו את האירוע, והאחראים לא זוהו.",
+   "why": "אם יאושר, מדובר באירוע ביטחוני משמעותי בתוך איראן בעיצומה של המתיחות מול ארה\"ב.",
+   "change": "",
+   "next": "הודעה רשמית איראנית או הודעת אחריות.",
+   "status": "UNCONFIRMED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "טהרן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22103113",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1wfk4hwxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400562",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-20"
+  }
+ ],
+ "filtered_out": 298,
+ "note": ""
+}
