@@ -2,16 +2,6 @@
  "date": "2026-12-20",
  "articles": [
   {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-   "time": "2026-12-18T19:57:35+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "ישראל היום",
    "outlet": "ישראל היום",
    "title": "מנור סולומון נפצע והוחלף: \"זה לא נראה טוב\"",
@@ -1602,6 +1592,16 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות עם ישראל",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
+   "summary": "בכירי הדמוקרטים מבהירים כי אסור שהיקף ההרג וההרס בעזה יחזור על עצמו, ומציינים כי הם מחויבים לשלום צודק ובר-קיימא במזרח התיכון • לדבריהם, ארצות הברית נדרשת לנקוט גישה אחרת שכן אינה יכולה להמשיך לפעול באותו אופן ולצפות לתוצאות אחרות",
+   "time": "2026-12-19T23:37:49+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "יותר מ-10 שוטרים נפצעו באיילון, המשטרה: \"פורעי חוק, לחדול מהאלימות והוונדליזם\"",
@@ -1662,6 +1662,16 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "חזר ממשמרת במוקד הרפואי - והותקף על ידי מפגינים: \"אמרתי לעצמי שאני בסכנת מוות\"",
+   "url": "https://www.israelhayom.co.il/health/article/22099829",
+   "summary": "ד\"ר כפאח חואלדי, רופא ערבי באיכילוב, הותקף בדרכו ממשמרת במוקד רפואי במודיעין עילית: \"הייתי לבד, לא היה לי לאן לברוח\" • למרות הטראומה והחשש לחייו, הוא אומר: \"אם מי שתקפו אותי יגיעו אליי לטיפול רפואי, אתן להם את השירות הכי טוב\"",
+   "time": "2026-12-19T23:51:14+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "מפגינים טיפסו על מכת\"זית, פירקו גדר ענקית והציבו על איילון",
@@ -1692,12 +1702,52 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+   "time": "2026-12-20T00:00:26+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "מפרי סדר הציתו עץ באיילון",
    "url": "https://www.ynet.co.il/news/article/hyh8000n11qg",
    "summary": "",
    "time": "2026-12-20T00:01:42+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אחרי חצי שנה: חתולה מלונדון נמצאה במלון במרחק 64 קילומטרים מביתה",
+   "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
+   "summary": "בבדיקה הווטרינרית התברר כי דייזי איבדה ממשקלה אך לא נמצאו אצלה פציעות, ומאז חזרתה היא שבה לשגרת המשחקים והפינוקים • מנהלת מרפאה וטרינרית הדגישה כי המקרה ממחיש עד כמה חשוב להתקין שבב אלקטרוני בחיות מחמד",
+   "time": "2026-12-20T00:01:54+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Anti-govt protests erupt in Israel",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+   "time": "2026-12-20T00:04:24+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+   "time": "2026-12-20T00:05:33+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -1752,12 +1802,52 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Jordan executes three men for deadly church attack",
+   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+   "time": "2026-12-20T00:54:42+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "מתפרעים מציתים פחים בתל אביב: \"הלילה אנחנו שורפים את העיר\"",
    "url": "https://www.ynet.co.il/news/article/r1psokvz7e",
    "summary": "",
    "time": "2026-12-20T00:55:21+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+   "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+   "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+   "time": "2026-12-20T00:59:35+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "כוכב \"ספרות זולה\" מצטרף לעולם הפשע של \"טולסה קינג\"",
+   "url": "https://www.israelhayom.co.il/culture/tv/article/22088560",
+   "summary": "סמואל ל' ג'קסון מככב ב\"פריסקו קינג\" שכתב טיילור שרידן (\"ילוסטון\"), וסילבסטר סטאלון מגיע להופעת אורח • קומדיה רומנטית בריטית על זוג שנפרד אבל נאלץ להמשיך לגור יחד • סרט תיעודי של יעל אבקסיס על שיקומו של בנו של ליאור מילר • עונה חדשה של \"הכרישים\" ועוד תכנים שעולים היום (ראשון) בטלוויזיה בישראל",
+   "time": "2026-12-20T01:00:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Iraqi militias protest government disarmament order",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+   "time": "2026-12-20T01:00:05+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -1792,6 +1882,16 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Why are US servicemen leaving the military?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+   "time": "2026-12-20T01:12:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "שר הבריאות: \"נתניהו זורע כאוס במדינה ומשלהב את הקהל להבעיר את הרחובות\"",
@@ -1810,9 +1910,309 @@
    "time": "2026-12-20T01:33:05+02:00",
    "tier": 2,
    "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+   "time": "2026-12-20T01:41:09+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+   "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
+   "summary": "אחרי שקמארה כפה 106:106 עם שלשה בשניות הסיום של הזמן החוקי, הבלייזרס השתלטו על ההארכה וברחו לניצחון חוץ משכנע • קמארה, גיבור המשחק, סיים עם 23 נקודות • דני אבדיה הוסיף 16 נקודות ו-9 אסיסטים (כולל שלשה מכריעה בדקות הנוספות), ומנגד הצגות של קובי ווייט ונאז ריד לא הספיקו להורנטס",
+   "time": "2026-12-20T01:45:34+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+   "time": "2026-12-20T02:13:56+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
+   "url": "https://www.israelhayom.co.il/weather/article/22099417",
+   "summary": "ביום חמישי וביום שישי צפוי מזג אוויר חם ויבש מהרגיל לעונה ברוב אזורי הארץ, ובמיוחד בשפלה, בעמקים הפנימיים ובצפון הנגב • עד אז ילוו את תחילת השבוע ימים בהירים וקרים עם הקלה הדרגתית בטמפרטורות ביום שלישי",
+   "time": "2026-12-20T02:31:22+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+   "time": "2026-12-20T02:47:23+00:00",
+   "tier": 2,
+   "type": "opinion"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "מתפרעים בהפגנה נגד הממשלה הציתו ניידת משטרה בתל אביב | תיעוד",
+   "url": "https://www.ynet.co.il/news/article/s1fali4wmg",
+   "summary": "",
+   "time": "2026-12-20T02:52:44+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+   "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+   "time": "2026-12-20T03:14:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "כשיש ספק, אין ספק: הסיבה לתגובה להתרעה החריגה לפיגוע בשומרון",
+   "url": "https://www.israelhayom.co.il/news/defense/article/22099443",
+   "summary": "כשנשאל גורם ביטחוני בכיר על הכוננות החריגה בשומרון, הוא השיב בשתי מילים: 7 באוקטובר • כעת נערך איזנקוט לפגישתו עם טראמפ, כשעל הפרק האפשרות לחידוש הלחימה באיראן וקידום הנורמליזציה עם סעודיה • ובינתיים, גוברת הדרישה למעורבות השב\"כ בבלימת האלימות נגד אזרחים ערבים",
+   "time": "2026-12-20T03:18:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "5.7 magnitude earthquake hits eastern Turkiye",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+   "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye&#039;s Van province Sunday morning.",
+   "time": "2026-12-20T03:32:09+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "אחרי שש שעות: נתיבי איילון נפתחו לתנועה; 45 מפגינים נעצרו, 43 שוטרים נפצעו",
+   "url": "https://www.ynet.co.il/news/article/skq00lne11qx",
+   "summary": "",
+   "time": "2026-12-20T03:34:37+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Thief robs Brazilian reporter live on air",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+   "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+   "time": "2026-12-20T03:41:10+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "US Vice President JD Vance jeered at conservative convention",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+   "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant &#039;Never Vance&#039; and &#039;End the war&#039;.",
+   "time": "2026-12-20T03:47:48+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "המספרים נחשפים: הזינוק במספר המטופלים פסיכולוגית מאז 7 באוקטובר",
+   "url": "https://www.israelhayom.co.il/health/article/22099364",
+   "summary": "מנתונים שנמסרו מקופות החולים כללית, מכבי ומאוחדת לעמותת \"121 - מנוע לשינוי חברתי\" עולה כי בדרום זינק מספר המטופלים הפסיכיאטריים ב-58.5% והטיפולים הפסיכולוגיים עלו ב-83% • גם בצפון נרשמו עליות חדות, ובהן 74% בטיפולים פסיכולוגיים ו-43% בפסיכיאטריים",
+   "time": "2026-12-20T03:50:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "פעיל אופוזיציה איראני בעדות נדירה: \"נחושים לחדש את המחאה\"",
+   "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
+   "summary": "קריסת המטבע, זינוק מחירי המזון והעמקת המצוקה הכלכלית מגבירים את הלחץ על שלטון האייתוללות • פעיל אופוזיציה מתוך איראן מספר ל\"ישראל היום\" שהתנאים לעוד התקוממות המונית הולכים ומבשילים • עם זאת, הוא מזהיר: \"בלי הנהגה וחלופה פוליטית, המשבר לא יפיל את המשטר\"",
+   "time": "2026-12-20T03:55:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "summary": "Australia’s most powerful government department has come under cyber attack.",
+   "time": "2026-12-20T03:55:02+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "10 מנהלים מתחרים על כל משרה, עודף באקדמאים בשוק",
+   "url": "https://www.israelhayom.co.il/business/article/22099280",
+   "summary": "לפי דוח שירות התעסוקה לאוקטובר 2026, מספר דורשי העבודה ירד בניכוי עונתיות ב-2.3% • במקצועות התעשייה והבינוי יש 3.4 משרות פנויות לכל דורש עבודה, ובמקצועות הטכנולוגיים מספר דורשי העבודה זינק ב-60% מאז 2023 • ניצול ימי הזכאות לדמי אבטלה ממשיך לעלות, גם באוקטובר - בני 35-54 נותרו הקבוצה הגדולה ביותר בקר",
+   "time": "2026-12-20T03:56:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "גבר בן 33 נפצע קשה באירוע אלימות במג'ד אל כרום",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400392",
+   "summary": "",
+   "time": "2026-12-20T03:58:35+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "רוביו בראיון: הרכבת הממשלה בישראל הקשתה על קידום מהלכים באזור",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099911",
+   "summary": "בראיון לרשת פוקס הסביר מזכיר המדינה האמריקני כי אי-הוודאות סביב הרכבת הממשלה בישראל הקשתה על וושינגטון לקדם מהלכים מדיניים באזור • על הפגישה הצפויה בין רה\"מ איזנקוט לנשיא טראמפ אמר: \"לא מדובר רק באיראן. מדובר גם בעתידה של לבנון\" • לדבריו, הפעילות במצר הורמוז חזרה לכ-80% מהיקפה הרגיל, אף שאיראן עדיין",
+   "time": "2026-12-20T04:26:50+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "US strike on alleged drug boat in Caribbean kills four",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+   "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+   "time": "2026-12-20T04:32:33+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "לא רק מגירות ריקות: התקרית החריגה בחפיפה בין אנשי נתניהו לאנשי איזנקוט",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400394",
+   "summary": "",
+   "time": "2026-12-20T04:33:22+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הישראלים חוזרים לקרוואנים: זינוק בהזמנות לקיץ 2027",
+   "url": "https://www.israelhayom.co.il/travel/travel-abroad/article/22090243",
+   "summary": "החל מינואר יחויבו תיירים זרים בטיולים מאורגנים בתוספת כניסה לפארקים הלאומיים בארצות הברית • ההרשמה לחניונים בהרי הרוקי הקנדיים נפתחת בקרוב",
+   "time": "2026-12-20T04:34:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "מפגיני הימין לקחו מקפלן את מה שנתניהו הכי פחות אהב: \"העתק-הדבק\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400396",
+   "summary": "",
+   "time": "2026-12-20T04:36:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "בזמן שלפיד בירך את מקרון: צרפת פועלת בשקט נגד השותפה של ישראל",
+   "url": "https://www.maariv.co.il/breaking-news/article-1400397",
+   "summary": "",
+   "time": "2026-12-20T04:39:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ללא השתלים: כוכבת \"מכושפות\" חוגגת 54 ולא מתנצלת",
+   "url": "https://www.israelhayom.co.il/forreal/global/article/22099945",
+   "summary": "יותר משנה אחרי שהסירה את שתלי החזה שלה, אליסה מילאנו ממשיכה במסורת תמונות יום ההולדת ללא איפור ופילטרים, ומדברת על האובססיה לנעורים בתעשיית הבידור",
+   "time": "2026-12-20T04:52:03+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "יו\"ר בית הנבחרים המיועד מתנגד לעסקת הנשק עם ישראל: \"אסור שההרג בעזה יחזור\"",
+   "url": "https://www.ynet.co.il/news/article/hkktgiewqg",
+   "summary": "",
+   "time": "2026-12-20T04:56:34+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "גבר נורה במג'ד אל-כרום, מצבו קשה",
+   "url": "https://www.ynet.co.il/news/article/h1vrc64wxl",
+   "summary": "",
+   "time": "2026-12-20T05:29:20+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "ירדן: הוצאו להורג 3 מחבלים שביצעו פיגוע בכנסייה שבו נרצחו 9 בני אדם",
+   "url": "https://www.ynet.co.il/news/article/sj0oqavz7x",
+   "summary": "",
+   "time": "2026-12-20T06:03:48+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "רוביו: טראמפ שוחח פעמיים עם איזנקוט, יש פוטנציאל לשלום עם לבנון וסוריה",
+   "url": "https://www.ynet.co.il/news/article/r14q8rnbqg",
+   "summary": "",
+   "time": "2026-12-20T06:15:11+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "צבא ארה\"ב: תקפנו סירות שהבריחו סמים בקריביים ובאוקיינוס השקט, 4 נהרגו",
+   "url": "https://www.ynet.co.il/news/article/hyittce117g",
+   "summary": "",
+   "time": "2026-12-20T06:48:39+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "תחזית מזג האוויר: עלייה קלה בטמפרטורות, רוחות ערות בצפון",
+   "url": "https://www.ynet.co.il/news/article/syfdpanw7e",
+   "summary": "",
+   "time": "2026-12-20T07:01:07+02:00",
+   "tier": 2,
+   "type": "reporting"
   }
  ],
- "updated": "2026-12-19T23:54:07.972610+00:00",
+ "updated": "2026-12-20T05:11:18.743222+00:00",
  "clusters": [
   {
    "id": "f838dd84cf",
@@ -1973,47 +2373,6 @@
    ]
   },
   {
-   "id": "52bd824d3c",
-   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "sourceCount": 2,
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 3,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-18T19:57:35+00:00",
-   "lastSeen": "2026-12-19T17:20:20+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-18T19:57:35+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-19T15:45:05+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-19T17:20:20+00:00"
-    }
-   ]
-  },
-  {
    "id": "4d4879ce77",
    "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
    "sourceCount": 2,
@@ -2142,6 +2501,72 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-19T22:46:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f8c79b9a71",
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "sourceCount": 2,
+   "outlets": [
+    "Al Jazeera",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T00:59:35+00:00",
+   "lastSeen": "2026-12-20T02:13:56+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:59:35+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Thousands join Israel’s biggest protest yet against new government",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T02:13:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "99ab6cb7e3",
+   "title": "גבר בן 33 נפצע קשה באירוע אלימות במג'ד אל כרום",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:58:35+00:00",
+   "lastSeen": "2026-12-20T05:29:20+02:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "גבר בן 33 נפצע קשה באירוע אלימות במג'ד אל כרום",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400392",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:58:35+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "גבר נורה במג'ד אל-כרום, מצבו קשה",
+     "url": "https://www.ynet.co.il/news/article/h1vrc64wxl",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T05:29:20+02:00"
     }
    ]
   },
@@ -2370,6 +2795,86 @@
    ]
   },
   {
+   "id": "1dc4d45772",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 3,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-19T20:56:48+00:00",
+   "lastSeen": "2026-12-20T00:05:33+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+     "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T20:56:48+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:00:26+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:05:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "321114702a",
+   "title": "מתפרעים בהפגנה נגד הממשלה הציתו ניידת משטרה בתל אביב | תיעוד",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 3,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T00:55:21+02:00",
+   "lastSeen": "2026-12-20T02:52:44+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "מתפרעים מציתים פחים בתל אביב: \"הלילה אנחנו שורפים את העיר\"",
+     "url": "https://www.ynet.co.il/news/article/r1psokvz7e",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:55:21+02:00"
+    },
+    {
+     "source": "ynet",
+     "title": "המשטרה: מתפרעים בתל אביב גורמים נזק לניידות",
+     "url": "https://www.ynet.co.il/news/article/sk0qvcnb7x",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:33:05+02:00"
+    },
+    {
+     "source": "ynet",
+     "title": "מתפרעים בהפגנה נגד הממשלה הציתו ניידת משטרה בתל אביב | תיעוד",
+     "url": "https://www.ynet.co.il/news/article/s1fali4wmg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T02:52:44+02:00"
+    }
+   ]
+  },
+  {
    "id": "f2246d18e9",
    "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
    "sourceCount": 1,
@@ -2402,6 +2907,38 @@
    ]
   },
   {
+   "id": "2216d25cb2",
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-19T15:45:05+00:00",
+   "lastSeen": "2026-12-19T17:20:20+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T15:45:05+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T17:20:20+00:00"
+    }
+   ]
+  },
+  {
    "id": "82eec8b8e6",
    "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
    "sourceCount": 1,
@@ -2430,6 +2967,38 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-19T20:02:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5963100d9",
+   "title": "US strike on alleged drug boat in Caribbean kills four",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-19T21:10:29+00:00",
+   "lastSeen": "2026-12-20T04:32:33+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Three survivors rescued after US boat strike in Pacific",
+     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T21:10:29+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:32:33+00:00"
     }
    ]
   },
@@ -2530,8 +3099,8 @@
    ]
   },
   {
-   "id": "321114702a",
-   "title": "מתפרעים מציתים פחים בתל אביב: \"הלילה אנחנו שורפים את העיר\"",
+   "id": "afe03a2f98",
+   "title": "אחרי שש שעות: נתיבי איילון נפתחו לתנועה; 45 מפגינים נעצרו, 43 שוטרים נפצעו",
    "sourceCount": 1,
    "outlets": [
     "ynet"
@@ -2540,24 +3109,24 @@
    "hasOfficial": false,
    "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-12-20T00:55:21+02:00",
-   "lastSeen": "2026-12-20T01:33:05+02:00",
+   "firstSeen": "2026-12-20T00:34:14+02:00",
+   "lastSeen": "2026-12-20T03:34:37+02:00",
    "articles": [
     {
      "source": "ynet",
-     "title": "מתפרעים מציתים פחים בתל אביב: \"הלילה אנחנו שורפים את העיר\"",
-     "url": "https://www.ynet.co.il/news/article/r1psokvz7e",
+     "title": "המשטרה: נתיבי איילון נפתחו לתנועה במחלף משה דיין",
+     "url": "https://www.ynet.co.il/news/article/bjlpiye11mg",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-20T00:55:21+02:00"
+     "time": "2026-12-20T00:34:14+02:00"
     },
     {
      "source": "ynet",
-     "title": "המשטרה: מתפרעים בתל אביב גורמים נזק לניידות",
-     "url": "https://www.ynet.co.il/news/article/sk0qvcnb7x",
+     "title": "אחרי שש שעות: נתיבי איילון נפתחו לתנועה; 45 מפגינים נעצרו, 43 שוטרים נפצעו",
+     "url": "https://www.ynet.co.il/news/article/skq00lne11qx",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-20T01:33:05+02:00"
+     "time": "2026-12-20T03:34:37+02:00"
     }
    ]
   },
@@ -4554,30 +5123,6 @@
    ]
   },
   {
-   "id": "1dc4d45772",
-   "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-19T20:56:48+00:00",
-   "lastSeen": "2026-12-19T20:56:48+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-     "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-19T20:56:48+00:00"
-    }
-   ]
-  },
-  {
    "id": "4871343882",
    "title": "ינון מגל על סגירת ערוץ 14: \"אני חושב שזה יהיה נהדר\"",
    "sourceCount": 1,
@@ -4646,30 +5191,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-19T21:09:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b5963100d9",
-   "title": "Three survivors rescued after US boat strike in Pacific",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-19T21:10:29+00:00",
-   "lastSeen": "2026-12-19T21:10:29+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Three survivors rescued after US boat strike in Pacific",
-     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-19T21:10:29+00:00"
     }
    ]
   },
@@ -5178,6 +5699,30 @@
    ]
   },
   {
+   "id": "384d44d7ae",
+   "title": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות עם ישראל",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-19T23:37:49+00:00",
+   "lastSeen": "2026-12-19T23:37:49+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "\"מכונת המלחמה של טראמפ\": הדמוקרטים תוקפים את עסקת הפצצות עם ישראל",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T23:37:49+00:00"
+    }
+   ]
+  },
+  {
    "id": "0a44da014c",
    "title": "Iran claims the US is arming dissidents. Is it true?",
    "sourceCount": 1,
@@ -5250,6 +5795,30 @@
    ]
   },
   {
+   "id": "e621eba7fc",
+   "title": "חזר ממשמרת במוקד הרפואי - והותקף על ידי מפגינים: \"אמרתי לעצמי שאני בסכנת מוות\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-19T23:51:14+00:00",
+   "lastSeen": "2026-12-19T23:51:14+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "חזר ממשמרת במוקד הרפואי - והותקף על ידי מפגינים: \"אמרתי לעצמי שאני בסכנת מוות\"",
+     "url": "https://www.israelhayom.co.il/health/article/22099829",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-19T23:51:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "dd53035acd",
    "title": "מפגינים טיפסו על מכת\"זית, פירקו גדר ענקית והציבו על איילון",
    "sourceCount": 1,
@@ -5270,6 +5839,54 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-19T23:53:35+02:00"
+    }
+   ]
+  },
+  {
+   "id": "c847bd54d6",
+   "title": "אחרי חצי שנה: חתולה מלונדון נמצאה במלון במרחק 64 קילומטרים מביתה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T00:01:54+00:00",
+   "lastSeen": "2026-12-20T00:01:54+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "אחרי חצי שנה: חתולה מלונדון נמצאה במלון במרחק 64 קילומטרים מביתה",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:01:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0730e3cb5d",
+   "title": "Anti-govt protests erupt in Israel",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T00:04:24+00:00",
+   "lastSeen": "2026-12-20T00:04:24+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Anti-govt protests erupt in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T00:04:24+00:00"
     }
    ]
   },
@@ -5298,26 +5915,74 @@
    ]
   },
   {
-   "id": "afe03a2f98",
-   "title": "המשטרה: נתיבי איילון נפתחו לתנועה במחלף משה דיין",
+   "id": "deb6eab462",
+   "title": "Jordan executes three men for deadly church attack",
    "sourceCount": 1,
    "outlets": [
-    "ynet"
+    "Al Jazeera"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 1,
    "opinionOnly": false,
-   "firstSeen": "2026-12-20T00:34:14+02:00",
-   "lastSeen": "2026-12-20T00:34:14+02:00",
+   "firstSeen": "2026-12-20T00:54:42+00:00",
+   "lastSeen": "2026-12-20T00:54:42+00:00",
    "articles": [
     {
-     "source": "ynet",
-     "title": "המשטרה: נתיבי איילון נפתחו לתנועה במחלף משה דיין",
-     "url": "https://www.ynet.co.il/news/article/bjlpiye11mg",
+     "source": "Al Jazeera",
+     "title": "Jordan executes three men for deadly church attack",
+     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-20T00:34:14+02:00"
+     "time": "2026-12-20T00:54:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a21c29349e",
+   "title": "כוכב \"ספרות זולה\" מצטרף לעולם הפשע של \"טולסה קינג\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T01:00:00+00:00",
+   "lastSeen": "2026-12-20T01:00:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "כוכב \"ספרות זולה\" מצטרף לעולם הפשע של \"טולסה קינג\"",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/22088560",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36b9dab00f",
+   "title": "Iraqi militias protest government disarmament order",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T01:00:05+00:00",
+   "lastSeen": "2026-12-20T01:00:05+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Iraqi militias protest government disarmament order",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:00:05+00:00"
     }
    ]
   },
@@ -5370,6 +6035,30 @@
    ]
   },
   {
+   "id": "a3d901e6b0",
+   "title": "Why are US servicemen leaving the military?",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T01:12:41+00:00",
+   "lastSeen": "2026-12-20T01:12:41+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Why are US servicemen leaving the military?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:12:41+00:00"
+    }
+   ]
+  },
+  {
    "id": "735bfc518b",
    "title": "שר הבריאות: \"נתניהו זורע כאוס במדינה ומשלהב את הקהל להבעיר את הרחובות\"",
    "sourceCount": 1,
@@ -5390,6 +6079,558 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-20T01:30:50+02:00"
+    }
+   ]
+  },
+  {
+   "id": "5ade198b30",
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T01:41:09+00:00",
+   "lastSeen": "2026-12-20T01:41:09+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "13 year old Iranian girl invades pitch to hug favourite player",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:41:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c3dc42e58",
+   "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T01:45:34+00:00",
+   "lastSeen": "2026-12-20T01:45:34+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ועל העוקץ: פורטלנד ודני אבדיה ניצחו את שארלוט בתום דרמת ענק",
+     "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T01:45:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad02e0b252",
+   "title": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T02:31:22+00:00",
+   "lastSeen": "2026-12-20T02:31:22+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "השמש חוזרת - עם התחממות חריגה בהמשך השבוע: התחזית המלאה",
+     "url": "https://www.israelhayom.co.il/weather/article/22099417",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T02:31:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6cc5dfe8f6",
+   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:14:20+00:00",
+   "lastSeen": "2026-12-20T03:14:20+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+     "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:14:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2df820078d",
+   "title": "כשיש ספק, אין ספק: הסיבה לתגובה להתרעה החריגה לפיגוע בשומרון",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:18:00+00:00",
+   "lastSeen": "2026-12-20T03:18:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "כשיש ספק, אין ספק: הסיבה לתגובה להתרעה החריגה לפיגוע בשומרון",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22099443",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:18:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c15a53a02",
+   "title": "5.7 magnitude earthquake hits eastern Turkiye",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:32:09+00:00",
+   "lastSeen": "2026-12-20T03:32:09+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "5.7 magnitude earthquake hits eastern Turkiye",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:32:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f46abcc0f2",
+   "title": "Thief robs Brazilian reporter live on air",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:41:10+00:00",
+   "lastSeen": "2026-12-20T03:41:10+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Thief robs Brazilian reporter live on air",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:41:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "366fe76bde",
+   "title": "US Vice President JD Vance jeered at conservative convention",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:47:48+00:00",
+   "lastSeen": "2026-12-20T03:47:48+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "US Vice President JD Vance jeered at conservative convention",
+     "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:47:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f5b28be993",
+   "title": "המספרים נחשפים: הזינוק במספר המטופלים פסיכולוגית מאז 7 באוקטובר",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:50:00+00:00",
+   "lastSeen": "2026-12-20T03:50:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "המספרים נחשפים: הזינוק במספר המטופלים פסיכולוגית מאז 7 באוקטובר",
+     "url": "https://www.israelhayom.co.il/health/article/22099364",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "003fa21226",
+   "title": "פעיל אופוזיציה איראני בעדות נדירה: \"נחושים לחדש את המחאה\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:55:00+00:00",
+   "lastSeen": "2026-12-20T03:55:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "פעיל אופוזיציה איראני בעדות נדירה: \"נחושים לחדש את המחאה\"",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b7d67774d7",
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:55:02+00:00",
+   "lastSeen": "2026-12-20T03:55:02+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:55:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "862a833268",
+   "title": "10 מנהלים מתחרים על כל משרה, עודף באקדמאים בשוק",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T03:56:00+00:00",
+   "lastSeen": "2026-12-20T03:56:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "10 מנהלים מתחרים על כל משרה, עודף באקדמאים בשוק",
+     "url": "https://www.israelhayom.co.il/business/article/22099280",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T03:56:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12811a63f6",
+   "title": "רוביו בראיון: הרכבת הממשלה בישראל הקשתה על קידום מהלכים באזור",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:26:50+00:00",
+   "lastSeen": "2026-12-20T04:26:50+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "רוביו בראיון: הרכבת הממשלה בישראל הקשתה על קידום מהלכים באזור",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22099911",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:26:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a189f3334f",
+   "title": "לא רק מגירות ריקות: התקרית החריגה בחפיפה בין אנשי נתניהו לאנשי איזנקוט",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:33:22+00:00",
+   "lastSeen": "2026-12-20T04:33:22+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "לא רק מגירות ריקות: התקרית החריגה בחפיפה בין אנשי נתניהו לאנשי איזנקוט",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400394",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:33:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "699669db21",
+   "title": "הישראלים חוזרים לקרוואנים: זינוק בהזמנות לקיץ 2027",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:34:00+00:00",
+   "lastSeen": "2026-12-20T04:34:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הישראלים חוזרים לקרוואנים: זינוק בהזמנות לקיץ 2027",
+     "url": "https://www.israelhayom.co.il/travel/travel-abroad/article/22090243",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:34:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d953cede95",
+   "title": "מפגיני הימין לקחו מקפלן את מה שנתניהו הכי פחות אהב: \"העתק-הדבק\"",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:36:32+00:00",
+   "lastSeen": "2026-12-20T04:36:32+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "מפגיני הימין לקחו מקפלן את מה שנתניהו הכי פחות אהב: \"העתק-הדבק\"",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400396",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:36:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2db2a9f536",
+   "title": "בזמן שלפיד בירך את מקרון: צרפת פועלת בשקט נגד השותפה של ישראל",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:39:53+00:00",
+   "lastSeen": "2026-12-20T04:39:53+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "בזמן שלפיד בירך את מקרון: צרפת פועלת בשקט נגד השותפה של ישראל",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400397",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:39:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96c7720544",
+   "title": "ללא השתלים: כוכבת \"מכושפות\" חוגגת 54 ולא מתנצלת",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:52:03+00:00",
+   "lastSeen": "2026-12-20T04:52:03+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ללא השתלים: כוכבת \"מכושפות\" חוגגת 54 ולא מתנצלת",
+     "url": "https://www.israelhayom.co.il/forreal/global/article/22099945",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:52:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a105a49874",
+   "title": "יו\"ר בית הנבחרים המיועד מתנגד לעסקת הנשק עם ישראל: \"אסור שההרג בעזה יחזור\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T04:56:34+02:00",
+   "lastSeen": "2026-12-20T04:56:34+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "יו\"ר בית הנבחרים המיועד מתנגד לעסקת הנשק עם ישראל: \"אסור שההרג בעזה יחזור\"",
+     "url": "https://www.ynet.co.il/news/article/hkktgiewqg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T04:56:34+02:00"
+    }
+   ]
+  },
+  {
+   "id": "8e1bf574d8",
+   "title": "ירדן: הוצאו להורג 3 מחבלים שביצעו פיגוע בכנסייה שבו נרצחו 9 בני אדם",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T06:03:48+02:00",
+   "lastSeen": "2026-12-20T06:03:48+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "ירדן: הוצאו להורג 3 מחבלים שביצעו פיגוע בכנסייה שבו נרצחו 9 בני אדם",
+     "url": "https://www.ynet.co.il/news/article/sj0oqavz7x",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T06:03:48+02:00"
+    }
+   ]
+  },
+  {
+   "id": "51957444ba",
+   "title": "רוביו: טראמפ שוחח פעמיים עם איזנקוט, יש פוטנציאל לשלום עם לבנון וסוריה",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T06:15:11+02:00",
+   "lastSeen": "2026-12-20T06:15:11+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "רוביו: טראמפ שוחח פעמיים עם איזנקוט, יש פוטנציאל לשלום עם לבנון וסוריה",
+     "url": "https://www.ynet.co.il/news/article/r14q8rnbqg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T06:15:11+02:00"
+    }
+   ]
+  },
+  {
+   "id": "9da7322610",
+   "title": "צבא ארה\"ב: תקפנו סירות שהבריחו סמים בקריביים ובאוקיינוס השקט, 4 נהרגו",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T06:48:39+02:00",
+   "lastSeen": "2026-12-20T06:48:39+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "צבא ארה\"ב: תקפנו סירות שהבריחו סמים בקריביים ובאוקיינוס השקט, 4 נהרגו",
+     "url": "https://www.ynet.co.il/news/article/hyittce117g",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T06:48:39+02:00"
+    }
+   ]
+  },
+  {
+   "id": "ca915023a1",
+   "title": "תחזית מזג האוויר: עלייה קלה בטמפרטורות, רוחות ערות בצפון",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-20T07:01:07+02:00",
+   "lastSeen": "2026-12-20T07:01:07+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "תחזית מזג האוויר: עלייה קלה בטמפרטורות, רוחות ערות בצפון",
+     "url": "https://www.ynet.co.il/news/article/syfdpanw7e",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-20T07:01:07+02:00"
     }
    ]
   },
@@ -5464,11 +6705,35 @@
      "time": "2026-12-19T22:42:09+00:00"
     }
    ]
+  },
+  {
+   "id": "644b809a54",
+   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 0,
+   "opinionOnly": true,
+   "firstSeen": "2026-12-20T02:47:23+00:00",
+   "lastSeen": "2026-12-20T02:47:23+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+     "tier": 2,
+     "type": "opinion",
+     "time": "2026-12-20T02:47:23+00:00"
+    }
+   ]
   }
  ],
  "stats": {
-  "articles": 181,
-  "clusters": 138,
-  "multiSource": 8
+  "articles": 221,
+  "clusters": 172,
+  "multiSource": 9
  }
 }
