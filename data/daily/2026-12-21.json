@@ -1,0 +1,598 @@
+{
+  "schema": 2,
+  "date": "2026-12-21",
+  "type": "daily",
+  "headline": "הפגנת תומכי חיזבאללה בביירות הסתיימה בהרוג, ליברמן הציב תנאי לפירוק חמאס, והאלימות בהפגנות הימין עלתה ל-43 שוטרים פצועים.",
+  "events": [
+    {
+      "id": "liberman-blair-hamas-disarmament",
+      "title": "ליברמן לבלייר: פירוק חמאס מנשק תוך שלושה חודשים הוא תנאי לתוכנית",
+      "summary": "שר הביטחון ליברמן נפגש עם טוני בלייר ממועצת השלום ואמר, לפי ynet ומעריב, כי פירוז עזה ופירוק חמאס מנשקו הם תנאי לתוכנית טראמפ. לפי ynet הוא הוסיף כי אם חמאס לא יפורק מנשק בתוך שלושה חודשים, ישראל תפעל בכל האמצעים. ישראל היום מדווח כי לאחר חזרת ראש הממשלה איזנקוט מארה\"ב ישראל תקדם ארבעה שלבים בתוכנית מועצת השלום.",
+      "why": "זו הצבת תנאי וקו אדום ישראלי להמשך תוכנית עזה, בימים שבהם מתעצבת מדיניות הממשלה החדשה בנושא.",
+      "change": "",
+      "next": "פגישת איזנקוט וטראמפ והקידום בפועל של שלבי התוכנית.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "politics",
+        "israel_world"
+      ],
+      "kind": "statement",
+      "entities": [
+        "עזה",
+        "חמאס",
+        "ליברמן",
+        "מועצת השלום"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107064",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rkoNnoHWme",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400870",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hksfslib7x",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "hezbollah-beirut-protest-dec20",
+      "title": "הפגנת תומכי חיזבאללה בביירות: אדם אחד נהרג, נעים קאסם: \"לא ניכנע\"",
+      "summary": "עשרות אלפי תומכי חיזבאללה הפגינו במרכז ביירות נגד ממשלת לבנון. לפי אל-ג'זירה ו-Guardian, אדם אחד נהרג בירי לאחר העצרת. מנהיג חיזבאללה נעים קאסם הצהיר, לפי Guardian וישראל היום, כי הארגון לא יכנע ו\"אין גבולות\". ישראל היום מדווח על הסלמה בלבנון ועל מפגינים שנורו למוות.",
+      "why": "העימות בין חיזבאללה לממשלת לבנון משפיע על היציבות בגבול הצפון ועל עתיד הפירוק מנשק של הארגון.",
+      "change": "אדם אחד נהרג בירי לאחר העצרת, וקאסם הצהיר כי הארגון לא יכנע. מספר ההרוגים אינו אחיד בין הדיווחים.",
+      "next": "תגובת ממשלת לבנון והמשך המתיחות הפנימית.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "חיזבאללה",
+        "לבנון",
+        "ביירות"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22104948",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 5,
+      "firstSeen": "2026-12-20",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "tel-aviv-right-wing-protest-dec19",
+      "title": "הפגנות הימין: לפי Guardian, 43 שוטרים נפצעו; מעצרים ושחרורים בתל אביב",
+      "summary": "לפי Guardian, 43 שוטרים נפצעו באלימות בהפגנות הימין, וראש הממשלה איזנקוט גינה את האלימות ואמר ל-NYT כי לא ייכנע. לפי השר לביטחון הפנים יאיר גולן, נתניהו מסית נגד המשטרה. ynet וישראל היום מדווחים כי חשוד בן 18 בהצתת ניידת שוחרר, כמו 11 מפגינים שנעצרו, וכי נער בן 15 נעצר גם הוא.",
+      "why": "ההפגנות האלימות נגד הממשלה החדשה בוחנות את יחסי המשטרה, הממשלה והאופוזיציה ואת היציבות הפוליטית.",
+      "change": "מספר השוטרים הפצועים עודכן ל-43 לפי Guardian (קודם דווח על 29), ושניים מהחשודים בהצתת ניידת וכן 11 מפגינים שוחררו.",
+      "next": "המשך החקירות והאם ההפגנות יימשכו.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "society",
+        "law"
+      ],
+      "kind": "event",
+      "entities": [
+        "הפגנות הימין",
+        "איזנקוט",
+        "נתניהו",
+        "יאיר גולן",
+        "משטרת ישראל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/video/2026/dec/20/protesters-take-to-streets-of-tel-aviv-against-new-israeli-government-video",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400641",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/crime/article/22105347",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400690",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bjwmiph11mg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rjtctdr11xl",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 6,
+      "firstSeen": "2026-12-20",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "golan-home-protest-threats",
+      "title": "הפגנה מול ביתו של השר יאיר גולן: עץ הוצת, שלושה נעצרו והאבטחה הועלתה",
+      "summary": "מפגינים מהימין התקבצו מול ביתו של השר לביטחון הפנים יאיר גולן, ועץ הוצת בסמוך. לפי ynet וישראל היום, שני קטינים ובגיר נעצרו. בעקבות איומים ברצח, גולן יאובטח ברמת האבטחה הגבוהה ביותר.",
+      "why": "איומים על שר בכיר ומחאה מול בית פרטי הם שינוי ברף ההתנהלות הציבורית ויש להם השלכה על ביטחון נבחרי ציבור.",
+      "change": "",
+      "next": "החקירה נגד העצורים.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "society",
+        "law"
+      ],
+      "kind": "event",
+      "entities": [
+        "יאיר גולן",
+        "הפגנות הימין",
+        "משטרת ישראל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400752",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/local/article/22107143",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hy1181jbwxl",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107819",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hyxghrsbxl",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22108752",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400855",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hjyjsiuz7g",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "eisenkot-incitement-arabs-violence",
+      "title": "גולן מציע ועדת שרים בראשות איזנקוט נגד האלימות כלפי אזרחים ערבים",
+      "summary": "השר לביטחון הפנים יאיר גולן הציע, לפי מעריב ו-ynet, להקים ועדת שרים בראשות ראש הממשלה לטיפול באלימות נגד אזרחים ערבים ולמלחמה בפשיעה בחברה הערבית. שרת הבריאות גינזבורג אמרה בנפרד, לפי ynet, כי תגן על עובדי מערכת הבריאות הערבים מפני אלימות וגזענות.",
+      "why": "הצעה לכלי ממשלתי קבוע בנושא שמעלה גם ביקורת על אכיפה וגם חשש מהסלמה בין קהילות.",
+      "change": "גולן הציע להקים ועדת שרים בראשות איזנקוט; ההצעה טרם אושרה.",
+      "next": "אישור הממשלה או דחייה של ההצעה.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "society"
+      ],
+      "kind": "decision",
+      "entities": [
+        "אלימות נגד ערבים",
+        "יאיר גולן",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sjmi11kbz7l",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400735",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hjmpxnr117g",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-19",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "nitzan-alon-nsc-head",
+      "title": "הממשלה תאשר בזום את מינוי ניצן אלון לראש המל\"ל ומנכ\"לי משרדים",
+      "summary": "לפי ישראל היום ו-ynet, הממשלה תתכנס לאישור מינוי ניצן אלון לראש המל\"ל ולאישור מינויי מנכ\"לי משרדים, לקראת המפגש עם טראמפ. ראש הממשלה איזנקוט השלים את הכוורת שלו: רונן מנליס ימונה לראש הסגל, ולפי ישראל היום גופמן נשאר ויורם כהן יפקח על זיני.",
+      "why": "המל\"ל וראש הסגל הם עמדות מפתח בקבלת ההחלטות במדיניות החוץ והביטחון.",
+      "change": "הממשלה צפויה לאשר את המינוי רשמית, ונוספו מינויי הסגל של איזנקוט.",
+      "next": "אישור הממשלה לפני הפגישה עם טראמפ.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "security"
+      ],
+      "kind": "decision",
+      "entities": [
+        "ניצן אלון",
+        "איזנקוט",
+        "המל\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22108224",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syza6hibxl",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22109927",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22106536",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/b1xtgfr117g",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-14",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "eisenkot-sisi-call",
+      "title": "איזנקוט שוחח עם נשיא מצרים א-סיסי: פירוז עזה הוא אינטרס משותף",
+      "summary": "ראש הממשלה איזנקוט שוחח עם נשיא מצרים א-סיסי ואמר, לפי ynet ומעריב, כי פירוז רצועת עזה הוא אינטרס משותף. נשיאות מצרים מסרה שהשיחה עסקה בפעולה למען שלום ויציבות במזרח התיכון.",
+      "why": "מצרים היא שחקן מרכזי בהסדר בעזה, ובשיחה אחת מהראשונות של איזנקוט עימה.",
+      "change": "",
+      "next": "המשך המגעים סביב התוכנית לעזה.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "israel_world",
+        "politics"
+      ],
+      "kind": "negotiation",
+      "entities": [
+        "מצרים",
+        "עזה",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400919",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22109832",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hyw4vu8117x",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/r1yw9di11ql",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "meir-cohen-morocco-ambassador",
+      "title": "לפיד מינה את מאיר כהן לשגריר ישראל הראשון במרוקו",
+      "summary": "שר החוץ לפיד קבע, לפי מעריב, ynet וישראל היום, כי מאיר כהן ימונה לשגריר ישראל במרוקו. לפי מעריב מדובר בשגריר הראשון של ישראל במדינה.",
+      "why": "המינוי מעמיק את היחסים הדיפלומטיים עם מרוקו, ובא אחרי הודעת המלך על שגרירה במרוקו בישראל.",
+      "change": "",
+      "next": "אישור מרוקו וכניסה לתפקיד.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "מרוקו",
+        "לפיד",
+        "יחסי חוץ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400934",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22110117",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/r1lg2u811xe",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "gur-hasidic-center-closure",
+      "title": "צו הפסקה מנהלי למרכז העולמי של חסידות גור בירושלים בשל ליקויי בטיחות אש",
+      "summary": "מפקד מחוז ירושלים חתם, לפי מעריב, ynet וישראל היום, על צו הפסקה מנהלי למרכז העולמי של חסידות גור בירושלים בגלל ליקויי בטיחות אש. ישראל היום מצטט את הנימוק \"סיכון חיי אדם\".",
+      "why": "סגירת מוסד חרדי מרכזי בעקבות ליקויי בטיחות, אחרי שריפת מגדל בירושלים, מעלה את סוגיית האכיפה.",
+      "change": "",
+      "next": "תיקון הליקויים או פנייה לערכאות.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "society",
+        "law"
+      ],
+      "kind": "decision",
+      "entities": [
+        "חסידות גור",
+        "ירושלים",
+        "בטיחות אש"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1400699",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/local/article/22106705",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/skm9nfbwqx",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "id": "syria-arms-smuggling-raids",
+      "title": "שבעה חשודים נוספים יואשמו בפרשת הברחות הנשק מסוריה",
+      "summary": "לפי ynet וישראל היום, שבעה חשודים נוספים יואשמו בפרשת הברחות הנשק מסוריה, בהם כאלה שרכשו נשק מחיילים.",
+      "why": "הפרשה נוגעת להברחת נשק בהיקף רחב ולמעורבות חיילי צה\"ל.",
+      "change": "שבעה חשודים נוספים יואשמו.",
+      "next": "הגשת כתבי אישום.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "law"
+      ],
+      "kind": "legal",
+      "entities": [
+        "הברחות נשק",
+        "סוריה",
+        "צה\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22109577",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bytcdpl11qg",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-14",
+      "lastUpdated": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "houthi-jazan-port-report",
+      "title": "על פי ynet: החות'ים תקפו את נמל ג'יזאן בסעודיה",
+      "summary": "על פי דיווח של ynet, החות'ים תקפו את נמל העיר ג'יזאן בדרום-מערב סעודיה. הדיווח מבוסס על כלי תקשורת אחד ולא אומת ממקור עצמאי או רשמי.",
+      "why": "תקיפה בסעודיה עשויה להעיד על הרחבת הלחימה האזורית.",
+      "change": "",
+      "next": "",
+      "status": "REPORTED",
+      "importance": 3,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "החות'ים",
+        "סעודיה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rklwtxi11me",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 1,
+      "firstSeen": "2026-12-21",
+      "lastUpdated": "2026-12-21"
+    }
+  ],
+  "filtered_out": 258,
+  "note": ""
+}
