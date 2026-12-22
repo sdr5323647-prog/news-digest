@@ -1,0 +1,593 @@
+{
+ "schema": 2,
+ "date": "2026-12-22",
+ "type": "daily",
+ "headline": "איזנקוט בדרך לטראמפ, תקיפות בעיראק ובכווית מעמיקות את העימות עם איראן, ושביתה בבתי המשפט.",
+ "events": [
+  {
+   "id": "kuwait-iran-attack-dec22",
+   "title": "משמרות המהפכה: תקפנו בסיס ועמדות פטריוט אמריקניות בכווית",
+   "summary": "אזעקות נשמעו בכווית בעקבות מתקפת טילים וכטב\"מים. לפי דיווחי וואלה וynet, משמרות המהפכה של איראן הודיעו כי כיוונו את התקיפה לעבר בסיס ועמדות פטריוט אמריקניות. הדיווחים שפורסמו עד כה אינם כוללים נתונים מאומתים על נזק או נפגעים.",
+   "why": "תקיפה איראנית על יעד שבו מוצבים כוחות אמריקניים מרחיבה את מעגל הלחימה האזורי.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "כווית",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401163",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967128",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967135",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skq5qvvbxg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "us-strike-iraq-iranians",
+   "title": "בכיר אמריקאי: ארה\"ב עומדת מאחורי התקיפה בעיראק שבה נהרגו גורמים איראנים",
+   "summary": "תקיפה ברכב בכביש בעיראק הרגה, לפי דיווחי ישראל היום ומעריב, בכיר בגדודי חיזבאללה ושני איראנים; אל-ג'זירה מדווחת על ארבעה הרוגים. בכיר אמריקאי אמר כי ארה\"ב עומדת מאחורי התקיפה. לפי אל-ג'זירה, עיראק הורתה לחקור את האירוע וכינתה אותו הפרה בוטה.",
+   "why": "תקיפה אמריקאית גלויה בעיראק נגד גורמים איראניים מעידה על החרפת העימות עם איראן וסיעותיה.",
+   "change": "",
+   "next": "תגובה עיראקית ואיראנית אפשרית.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "עיראק",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113325",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401086",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401110",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "trump-eisenkot-meeting",
+   "title": "ראש הממשלה איזנקוט יצא לארה\"ב לפגישה עם טראמפ",
+   "summary": "איזנקוט המריא לביקור מדיני בארה\"ב ואמר לפני ההמראה, לפי וואלה, ישראל היום וynet, כי ידון עם טראמפ בהיבטי ביטחון וביחסים האזוריים. הפגישה צפויה במאר א-לאגו.",
+   "why": "הפגישה הראשונה של איזנקוט עם הנשיא האמריקאי כראש ממשלה תשפיע על מדיניות ישראל כלפי איראן ועזה.",
+   "change": "איזנקוט המריא לארה\"ב; הפגישה עם טראמפ מתקיימת במסגרת הביקור.",
+   "next": "פגישה עם טראמפ והודעות אחריה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967133",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22114994",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjyetmvz7l",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-14",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "peace-council-lapid-hamas-disarmament",
+   "title": "לפיד נפגש עם בכירי מועצת השלום; המועצה: לפירוז חמאס בדרכי שלום יינתן זמן מוגבל",
+   "summary": "שר החוץ לפיד נפגש עם בכירי מועצת השלום ואמר, לפי וואלה, שיש לפעול לפירוק חמאס מנשקו בהקדם. לפי ישראל היום ווואלה, המועצה מסרה כי לפירוז עזה באמצעים דיפלומטיים תינתן הזדמנות מוגבלת בזמן.",
+   "why": "התנאי לפירוק חמאס מנשקו הוא חלק מרכזי בתוכנית לעזה.",
+   "change": "",
+   "next": "המשך הדיון בלוח זמנים לפירוק.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "מועצת השלום"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967058",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22112650",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967081",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "knesset-committees-allocation",
+   "title": "חלוקת ועדות הכנסת נסגרה סופית",
+   "summary": "לפי מעריב וישראל היום, חלוקת הוועדות הסופית בכנסת נקבעה. יועמ\"שית הכנסת מסרה כי החלוקה מאוזנת, ויו\"ר הכנסת פולקמן אמר כי המשותפת ורע\"מ הם גוש שלישי. ynet מדווח כי הקואליציה צפויה שלא לשבץ את בנט בוועדות.",
+   "why": "החלוקה קובעת מי ישלוט בוועדות הכנסת ובהליכי החקיקה בהן.",
+   "change": "החלוקה הסופית נקבעה היום, לאחר ההצעה שפורסמה אתמול.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הכנסת",
+    "האופוזיציה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401148",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22114801",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b18og11w11xx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "jerusalem-entrance-protest-dec22",
+   "title": "מחאה בכניסה לירושלים: צירי תנועה נחסמו, בקבוק תבערה הושלך לעבר שוטרים וארבעה נעצרו",
+   "summary": "כ-200 מפגינים חסמו את הכניסה לירושלים, והמשטרה פעלה לפתיחת הצירים. לפי ישראל היום ומעריב, בקבוק תבערה הושלך לעבר שוטרים וארבעה חשודים נעצרו.",
+   "why": "המשך גל המחאות והאלימות בהפגנות מדגיש את המתיחות הפנימית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות הימין",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967101",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401103",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1yzukd11qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22114184",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401153",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry11yygwwqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "courts-workers-strike",
+   "title": "ועד עובדי הנהלת בתי המשפט הכריז על שביתה החל ממחר",
+   "summary": "לפי ynet ומעריב, ועד העובדים של הנהלת בתי המשפט הכריז על שביתה מחר. הרשות השופטת מסרה כי תפעל לקיים דיונים, ומתקיימות שיחות עם ההסתדרות.",
+   "why": "שביתה עלולה לעכב דיונים בבתי המשפט ברחבי הארץ.",
+   "change": "",
+   "next": "תוצאות השיחות עם ההסתדרות.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "בתי המשפט",
+    "ההסתדרות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjpfmzvbxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401206",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1nahqvwqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "sapir-nachum-supreme-court",
+   "title": "העליון דחה את ערר המדינה: הנאשם ברצח ספיר נחום יועבר ממעצר למוסד בפיקוח",
+   "summary": "בית המשפט העליון דחה את ערר המדינה בעניין וולא חלאלילה, הנאשם ברצח ספיר נחום. לפי הכותרות בישראל היום, מעריב וynet, הוא ישוחרר מהכלא ויועבר למוסד בפיקוח, בתנאי מעצר בית או פיקוח אלקטרוני.",
+   "why": "ההחלטה על תנאי מעצר של נאשם ברצח עוררה מחלוקת ציבורית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "society"
+   ],
+   "kind": "legal",
+   "entities": [
+    "בית המשפט העליון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22115384",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401215",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkba00fd11xe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "rabid-cow-lower-galilee",
+   "title": "פרה נגועה בכלבת אותרה בגליל התחתון; שבעה אנשים נחשפו",
+   "summary": "פרה נגועה בכלבת אותרה ברפת בגליל התחתון ושבעה אנשים נחשפו אליה. לפי ישראל היום, משרד הבריאות קורא לציבור לפנות בדחיפות לבדיקה.",
+   "why": "חשיפה לכלבת מחייבת טיפול מונע מיידי.",
+   "change": "",
+   "next": "בדיקות לחשופים נוספים.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "משרד הבריאות",
+    "כלבת"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967102",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/health/article/22114058",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401119",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "bedouin-councils-400m",
+   "title": "רע\"מ דרשה והממשלה תעביר כ-400 מיליון שקל לרשויות הבדואיות",
+   "summary": "לפי ישראל היום, כ-400 מיליון שקל יועברו מתקציב המאבק בפשיעה לרשויות הבדואיות לדרישת רע\"מ. מזכיר הממשלה מסר לשרים כי 402 המיליונים לא יפגעו בתוכניות שב\"כ.",
+   "why": "העברה כזו משקפת את מחירי התיאום הקואליציוני ומשפיעה על תקציב המאבק בפשיעה.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "decision",
+   "entities": [
+    "רע\"מ",
+    "הממשלה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22113453",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22114422",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "netanyahu-liberman-iran-strike-order",
+   "title": "על פי דיווחים: ליברמן ונתניהו חלוקים בנוגע לפקודה על תקיפה באיראן",
+   "summary": "ליברמן טען, לפי ישראל היום, כי נתניהו נתן פקודה בלתי חוקית כדי להציל את עצמו ולמנוע ממשלת שינוי. לשכת נתניהו טענה כי ליברמן ביטל בפקודה כתובה את התקיפה המתוכננת, ולשכת איזנקוט דחתה את הטענה כי עצרו היערכות לתקיפה. הצדדים סותרים זה את זה.",
+   "why": "מחלוקת על החלטות ביטחוניות בעבר, ללא החלטה או הליך בפועל.",
+   "change": "",
+   "next": "",
+   "status": "CONFLICTING",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "נתניהו",
+    "ליברמן",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22113765",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967108",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22114563",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "western-galilee-sirens-dec22",
+   "title": "לדברי צה\"ל: שוגר מיירט לעבר מטרת שווא בגליל המערבי",
+   "summary": "על פי ynet, אזעקות נשמעו בגליל המערבי. צה\"ל מסר, לפי הדיווח, כי שוגר מיירט לעבר מטרת שווא והאירוע מתוחקר.",
+   "why": "אזעקות בצפון נוגעות לביטחון התושבים.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "צה\"ל",
+    "גליל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rJicf00wZXl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkpiyudw7e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-22"
+  },
+  {
+   "id": "iran-scientists-car-blast-report",
+   "title": "על פי דיווח: המדען שחוסל ליד טהרן הוביל את פרויקט הנשק הכימי של איראן",
+   "summary": "ynet וישראל היום מדווחים כי המדען האיראני שנהרג בפיצוץ רכב ליד טהרן הוביל את פרויקט הנשק הכימי של איראן. הדיווח לא אומת ממקור רשמי עצמאי.",
+   "why": "אם יאומת, מדובר בפגיעה בתוכנית נשק איראנית.",
+   "change": "על פי דיווח, הנהרג הוביל את פרויקט הנשק הכימי.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111719",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22115881",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h100yyspzxl",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-22"
+  }
+ ],
+ "filtered_out": 255,
+ "note": ""
+}
