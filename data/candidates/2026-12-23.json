@@ -4,76 +4,6 @@
   {
    "source": "BBC",
    "outlet": "BBC",
-   "title": "Iran wakes up to third national shutdown in a month",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss",
-   "summary": "It comes as Iran suffers one of its most severe gas shortages in recent memory.",
-   "time": "2026-12-22T04:24:02+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-   "time": "2026-12-22T06:00:17+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-   "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-   "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”. The 11",
-   "time": "2026-12-22T06:00:55+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-   "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-   "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man proposed by the US to b",
-   "time": "2026-12-22T08:00:03+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-   "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-   "time": "2026-12-22T08:46:11+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "What We Know About Iran’s Military Budget",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-   "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-   "time": "2026-12-22T08:46:47+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-   "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-   "time": "2026-12-22T10:40:42+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
    "title": "Iran blames US for deadly drone strike in Iraq",
    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
@@ -3262,7 +3192,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-23T10:15:24.743838+00:00",
+ "updated": "2026-12-23T17:05:58.589657+00:00",
  "clusters": [
   {
    "id": "225f94c1da",
@@ -4581,174 +4511,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-23T09:59:44+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8730094a06",
-   "title": "Iran wakes up to third national shutdown in a month",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T04:24:02+00:00",
-   "lastSeen": "2026-12-22T04:24:02+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Iran wakes up to third national shutdown in a month",
-     "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T04:24:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e798ff8162",
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T06:00:17+00:00",
-   "lastSeen": "2026-12-22T06:00:17+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T06:00:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c0e23e57bf",
-   "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T06:00:55+00:00",
-   "lastSeen": "2026-12-22T06:00:55+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-     "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T06:00:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "967aa6455f",
-   "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T08:00:03+00:00",
-   "lastSeen": "2026-12-22T08:00:03+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-     "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T08:00:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c9512424b1",
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T08:46:11+00:00",
-   "lastSeen": "2026-12-22T08:46:11+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T08:46:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f5430df02f",
-   "title": "What We Know About Iran’s Military Budget",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T08:46:47+00:00",
-   "lastSeen": "2026-12-22T08:46:47+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "What We Know About Iran’s Military Budget",
-     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T08:46:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8706cff1ba",
-   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-22T10:40:42+00:00",
-   "lastSeen": "2026-12-22T10:40:42+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-22T10:40:42+00:00"
     }
    ]
   },
@@ -9698,8 +9460,8 @@
   }
  ],
  "stats": {
-  "articles": 326,
-  "clusters": 243,
+  "articles": 319,
+  "clusters": 236,
   "multiSource": 20
  }
 }

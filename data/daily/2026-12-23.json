@@ -1,0 +1,362 @@
+{
+ "schema": 2,
+ "date": "2026-12-23",
+ "type": "daily",
+ "headline": "איזנקוט נפגש עם טראמפ, שאמר כי אין תוכנית מיידית באיראן; איראן מאיימת בנקמה על תקיפה בעיראק, והמחאות בארץ נמשכות.",
+ "events": [
+  {
+   "id": "trump-eisenkot-meeting",
+   "title": "טראמפ לאחר הפגישה עם איזנקוט: אין תוכנית מיידית לפעולה באיראן",
+   "summary": "ראש הממשלה איזנקוט נפגש עם הנשיא טראמפ במאר-א-לאגו, בפגישתם הראשונה. לפי Guardian, BBC ואל-ג'זירה, טראמפ אמר כי אין כרגע תוכנית מיידית לפעולה נגד איראן. ישראל היום מצטט את טראמפ באומרו כי סעודיה קרובה להסכמי אברהם וכי סוריה רוצה נסיגה ישראלית.",
+   "why": "הפגישה קובעת את הטון ליחסי ישראל וארה\"ב בממשלה החדשה ולמדיניות כלפי איראן.",
+   "change": "הפגישה התקיימה; טראמפ מסר כי אין תוכנית מיידית לפעולה באיראן.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "איראן",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22122108",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-14",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "us-strike-iraq-iranians",
+   "title": "איראן מאשימה את ארה\"ב בתקיפה בעיראק ומאיימת בנקמה",
+   "summary": "איראן הטילה על ארה\"ב את האחריות לתקיפת כטב\"ם בעיראק. לפי Guardian נהרגו שלושה איראנים, ולפי משמרות המהפכה, כפי שדווח באל-ג'זירה, נהרגו ארבעה. טהרן הבטיחה תגובה.",
+   "why": "הסלמה בין איראן לארה\"ב מגדילה את הסיכון להרחבת הלחימה האזורית.",
+   "change": "איראן האשימה רשמית את ארה\"ב והבטיחה נקמה; מספר ההרוגים שהוצג שונה בין הדיווחים.",
+   "next": "תגובה איראנית צפויה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "עיראק",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "eu-gestures-israel",
+   "title": "האיחוד האירופי הודיע על שורת מחוות לישראל",
+   "summary": "לפי ynet וישראל היום, האיחוד האירופי הודיע על שורת מחוות כלפי ישראל, בהן חידוש פרויקטים ושיתוף פעולה. הדיווחים מצטטים את הגדרתן כ\"הזדמנות לאתחול היחסים\".",
+   "why": "שינוי בגישת האיחוד כלפי הממשלה החדשה עשוי להשפיע על יחסי החוץ והכלכלה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "האיחוד האירופי",
+    "יחסי חוץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryro3jkb7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22123628",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "idf-lebanon-strikes-dec23",
+   "title": "על פי דיווחים: חיל האוויר תקף יעדים של חיזבאללה בלבנון",
+   "summary": "ynet ומעריב דיווחו על תקיפות חיל האוויר במזרח לבנון, באזור אל-שעירה. לפי ynet, היעדים היו מחסני אמל\"ח של חיזבאללה. בישראל היום נמסר על סערה בלבנון בעקבות הצתת עץ חג מולד ועל דיווחים על תקיפת צה\"ל.",
+   "why": "המשך הפעילות הצבאית בלבנון משפיע על הביטחון בצפון.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה",
+    "חיל האוויר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjxfsgfbxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjkhzmfbmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401667",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "ההפגנות נגד הממשלה נמשכות: מעצרי קטינים באשדוד ומחאה מול ביתה של ח\"כ אוחנה",
+   "summary": "לפי ynet, 12 קטינים נעצרו בחשד לוונדליזם בהפגנות נגד הממשלה באשדוד. מאות מפגינים הגיעו לביתה של ח\"כ טל אוחנה בירוחם, כך לפי ynet וישראל היום. NYT ואל-ג'זירה סקרו את גל המחאות. רכבת ישראל הודיעה על תגבור והקדמת הפעילות לקראת הפגנת מוצאי שבת.",
+   "why": "מחאה מתמשכת משפיעה על הסדר הציבורי ועל התחבורה הציבורית.",
+   "change": "מעצרים באשדוד, מחאה מול בית ח\"כ והכרזת רכבת ישראל על היערכות להפגנת מוצ\"ש.",
+   "next": "הפגנה צפויה במוצאי שבת.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות הימין",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sky4fxd117l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22120560",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "haifa-bus-driver-attack",
+   "title": "נהג אוטובוס דרוזי הותקף בחיפה; המפכ\"ל: נפעל נגד תוקפי ערבים, עיתונאים ושוטרים",
+   "summary": "לפי ynet וישראל היום, נהג אוטובוס דרוזי הותקף בידי נערים בחיפה ופונה לבית חולים, ובעקבות זאת הושבתו קווים בבת גלים. בנפרד, המפכ\"ל אמר לראשי הרשויות הערביות כי המשטרה תפעל בכל האמצעים נגד מי שיפגע בערבים, בעיתונאים או בשוטרים.",
+   "why": "גל אלימות כלפי אזרחים ערבים הוא נושא בוער על סדר היום הציבורי.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "אלימות כלפי ערבים",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hkf47400zql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h16iomub7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/22121429",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22120363",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-23"
+  },
+  {
+   "id": "haredi-route4-deserter-protest",
+   "title": "מפגינים חרדים חסמו את כביש 4 במחאה על מעצר עריק",
+   "summary": "לפי ynet וישראל היום, מפגינים חרדים חסמו את כביש 4 והציתו עץ במחאה על מעצר עריק מהצבא.",
+   "why": "הסוגיה קשורה לוויכוח על גיוס חרדים ולשמירה על הסדר הציבורי.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "גיוס חרדים",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/byhogfo11ml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22122040",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-23"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "nvidia-chips-iran-drones",
+   "title": "על פי דיווח אמריקני: שבבים של אנבידיה נמצאו בכטב\"מים איראניים",
+   "summary": "לפי דיווח אמריקני שצוטט ב-ynet ובישראל היום, שבבים של אנבידיה התגלו בכטב\"מים איראניים ששימשו לתקיפת כוחות אמריקניים. הדיווח לא אומת באופן עצמאי.",
+   "why": "אם יאומת, הדבר מעלה שאלות על אכיפת מגבלות היצוא.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "tech",
+    "world"
+   ],
+   "kind": "data",
+   "entities": [
+    "איראן",
+    "אנבידיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy70lquz7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22121786",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-23"
+  }
+ ],
+ "filtered_out": 14,
+ "note": ""
+}
