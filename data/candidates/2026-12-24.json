@@ -4,26 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "Cold weather inflicts more misery on Gaza - in pictures",
-   "url": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
-   "summary": "Palestinians are facing harsh winter conditions on top of their routine struggle to secure basic necessities such as shelter materials and heating fuel. Shortages of spare parts are also making it difficult for engineers to carry out essential work on water and sanitation systems 12-day-old boy dies",
-   "time": "2026-12-23T09:00:27+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-   "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
-   "time": "2026-12-23T10:19:19+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
    "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
    "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great ",
@@ -3492,7 +3472,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-24T10:31:36.522779+00:00",
+ "updated": "2026-12-24T17:06:10.071236+00:00",
  "clusters": [
   {
    "id": "4314e09f14",
@@ -4917,54 +4897,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-24T09:50:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "98ef468824",
-   "title": "Cold weather inflicts more misery on Gaza - in pictures",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-23T09:00:27+00:00",
-   "lastSeen": "2026-12-23T09:00:27+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Cold weather inflicts more misery on Gaza - in pictures",
-     "url": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-23T09:00:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a492525d7e",
-   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-23T10:19:19+00:00",
-   "lastSeen": "2026-12-23T10:19:19+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-23T10:19:19+00:00"
     }
    ]
   },
@@ -10634,8 +10566,8 @@
   }
  ],
  "stats": {
-  "articles": 349,
-  "clusters": 271,
+  "articles": 347,
+  "clusters": 269,
   "multiSource": 20
  }
 }

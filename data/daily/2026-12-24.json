@@ -1,0 +1,494 @@
+{
+ "schema": 2,
+ "date": "2026-12-24",
+ "type": "daily",
+ "headline": "איזנקוט חזר מהפגישה עם טראמפ עם קווים אדומים מול איראן, ההפגנות נגד הממשלה נמשכות ובלבנון ובעיראק מתחדדת המתיחות.",
+ "events": [
+  {
+   "id": "trump-eisenkot-meeting",
+   "title": "אחרי הפגישה עם טראמפ: איזנקוט נחת בישראל, הקבינט יתכנס מחר",
+   "summary": "לפי ynet וישראל היום, איזנקוט וטראמפ סיכמו קווים אדומים לפעולה באיראן: נשק גרעיני וכימי. ראש הממשלה נחת בישראל ועדכן את ראשי מפלגות הקואליציה בתוצאות הפגישה, והקבינט צפוי להתכנס מחר כדי לדון בה.",
+   "why": "הקווים האדומים שסוכמו עם וושינגטון יעצבו את מדיניות ישראל מול איראן.",
+   "change": "סוכמו קווים אדומים לפעולה באיראן (נשק גרעיני וכימי), ראש הממשלה חזר ארצה, והקבינט יתכנס מחר.",
+   "next": "דיון בקבינט מחר על תוצאות הפסגה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "איראן",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1gmg5yzqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22128156",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyswhofzqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-14",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "us-china-trade-truce",
+   "title": "לדברי טראמפ: ארה\"ב וסין יאריכו את הפסקת האש במלחמת הסחר בחצי שנה",
+   "summary": "הנשיא טראמפ הודיע, לפי מעריב וynet, כי ארה\"ב וסין יאריכו ב-6 חודשים את הפסקת האש במלחמת הסחר ביניהן.",
+   "why": "הארכת ההפסקה מקטינה את הסיכון להסלמה במכסים שמשפיעה על הכלכלה העולמית ועל הסחר של ישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "economy",
+    "world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ארה\"ב",
+    "סין",
+    "מלחמת סחר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjxv6nyb7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401865",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "jw-division-commander-hcj",
+   "title": "מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\"",
+   "summary": "בדיון בבג\"ץ על החזרת משפחת טובאסי לביתה אמר מפקד אוגדת איו\"ש, לפי ynet וישראל היום, כי הצבא נכשל בטיפול בפשיעה הלאומנית ביו\"ש, ו\"מתבייש\" בכך.",
+   "why": "זו הודאה פומבית של בכיר בצבא בכשל אכיפה ביו\"ש, במסגרת הליך משפטי.",
+   "change": "",
+   "next": "החלטת בג\"ץ בעניין משפחת טובאסי.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "יהודה ושומרון",
+    "בג\"ץ",
+    "פשיעה לאומנית",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1xrducb7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22132307",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "violence-against-arabs-supreme-court",
+   "title": "נשיא העליון: \"יש למגר את האלימות נגד ערבים\"; מזכ\"ל האו\"ם הביע דאגה",
+   "summary": "נשיא בית המשפט העליון אמר, לפי ישראל היום וynet, כי זכות המחאה היא זכות יסוד אך אלימות נגד עוברי אורח אינה חלק ממנה ויש למגרה. לפי ynet, מזכ\"ל האו\"ם הביע \"דאגה עמוקה\" מהאלימות נגד אזרחים ערבים בהפגנות.",
+   "why": "הדברים משקפים את הגדרת הגבול בין מחאה לאלימות ואת הפיקוח הבינלאומי על המתרחש.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "society",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "אלימות כלפי ערבים",
+    "בית המשפט העליון",
+    "הפגנות הימין",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22129815",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy48nctw7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bytp00hkzml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "ההפגנות נגד הממשלה נמשכות: 14 נעצרו באופקים, חסימות כבישים במספר מקומות",
+   "summary": "לפי ynet, ישראל היום ומעריב, 14 בני אדם נעצרו בהפגנה באופקים, חלקם קטינים, בחשד להצתת פחים וידוי אבנים; שוטרת נפצעה קל. לפי ynet, מפגינים חסמו גם את צומת רגר בבאר שבע ואת צומת נהריה, ובירושלים את הכניסה לעיר.",
+   "why": "המחאה נמשכת ומלווה באלימות ובהפרעות לתנועה, והמשטרה מתמודדת עם הפרות סדר בכמה ערים.",
+   "change": "באופקים נעצרו 14 מפגינים ושוטרת נפצעה קל; נחסמו כבישים בבאר שבע, בנהריה ובכניסה לירושלים.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות הימין",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkzeijtwqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22130233",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401854",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "basra-tankers-drone-attack",
+   "title": "דיווח: כטב\"מים תקפו שלוש מכליות נפט ליד בצרה, עיראק עצרה יצוא נפט",
+   "summary": "לפי אל-ג'זירה, כטב\"מים תקפו שלוש מכליות נפט ליד בצרה שבעיראק, ועיראק עצרה את יצוא הנפט. הדיווח הוא ממקור אחד ולא ידוע מי אחראי למתקפה.",
+   "why": "עצירת יצוא נפט עיראקי עלולה להשפיע על מחירי האנרגיה ועל המתיחות במפרץ.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "economy",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "עיראק",
+    "מפרץ",
+    "נפט",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "idf-hamas-commander-abductors",
+   "title": "צה\"ל: חוסל מפקד בחמאס שלקח חלק בחטיפת שלושה חיילים ב-7 באוקטובר",
+   "summary": "לפי הודעת צה\"ל כפי שדווחה בynet, מעריב וישראל היום, חוסל מחבל שלקח חלק בחטיפת רון שרמן, ניק בייזר ותמיר נמרוד ממת\"ק עזה ב-7 באוקטובר.",
+   "why": "חיסולים של מעורבים בטבח מצביעים על המשך פעילות צה\"ל מול חמאס.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "7 באוקטובר",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sy7o4bc11xg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401921",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22131479",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "title": "הפסקת האש לחג המולד בין רוסיה לאוקראינה נכנסה לתוקף",
+   "summary": "טראמפ הודיע, לפי מעריב וישראל היום, כי הפסקת האש בחג המולד נכנסה לתוקף ותימשך עד 26 בדצמבר. לפי אל-ג'זירה, ההפסקה החלה אחרי יום של תקיפות רוסיות קטלניות באוקראינה, שבהן נהרגו לפחות 20 בני אדם.",
+   "why": "בניגוד לדיווח הקודם, שהיה הצהרה אמריקנית בלבד, ההפסקה פועלת כעת, לפחות לשלושה ימים.",
+   "change": "ההפסקה נכנסה לתוקף ותימשך עד 26 בדצמבר, לאחר תקיפות רוסיות קטלניות ערב כניסתה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401870",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/article/22130874",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-12",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "tibi-health-committee-chair",
+   "title": "אחמד טיבי נבחר ליו\"ר ועדת הבריאות בהצבעה חוזרת",
+   "summary": "לפי ישראל היום, מעריב וynet, טיבי נבחר ליו\"ר ועדת הבריאות של הכנסת לאחר מהומה והצבעה חוזרת. טיבי אמר בתגובה לטענות נגדו כי הן \"מופרכות\".",
+   "why": "זו אחת ההחלטות בחלוקת תפקידי הכנסת בקדנציה החדשה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הכנסת",
+    "טיבי",
+    "ועדת הבריאות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjvcptf11me",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22128620",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401795",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "beirut-hezbollah-protests",
+   "title": "הפגנות תומכי חיזבאללה משבשות את בירות, כולל הגישה לשדה התעופה",
+   "summary": "לפי BBC ו-NYT, תומכי חיזבאללה חסמו צירים בבירות והפריעו לגישה לשדה התעופה, והמחאות החריפו מול הממשלה בלבנון.",
+   "why": "חוסר היציבות בלבנון משפיע על הגבול הצפוני ועל המגעים בין הממשלה לחיזבאללה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "gaza-intl-force-february",
+   "title": "לדברי גורם במועצת השלום: כוח בינלאומי ייפרס בעזה עד פברואר",
+   "summary": "על פי דיווח של אל-ג'זירה, גורם במועצת השלום טען כי כוח בינלאומי ייפרס ברצועת עזה עד פברואר. זו הצהרה של גורם מעורב, ולא נמצא אישור ממקור עצמאי.",
+   "why": "פריסת כוח כזה היא רכיב מרכזי בתוכנית לעזה ובשאלת פירוק חמאס.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "עזה",
+    "מועצת השלום"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  },
+  {
+   "id": "gaza-aid-withheld-data",
+   "title": "על פי דיווח של Guardian: נתוני צבא ישראל מראים שהוחזקה סיוע חיוני לעזה",
+   "summary": "ה-Guardian מדווח, על סמך נתונים של הצבא הישראלי, כי ישראל הגבילה כניסת סיוע חיוני לעזה (מחסה, מים, בריאות ומזון) בניגוד לתוכנית טראמפ. הדיווח ממקור אחד; לא נמצאה תגובה ישראלית רשמית.",
+   "why": "אם יאושר, הדבר עלול להשפיע על הלחץ הבינלאומי על ישראל ועל יישום תוכנית טראמפ.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "israel_world",
+    "security"
+   ],
+   "kind": "data",
+   "entities": [
+    "עזה",
+    "סיוע הומניטרי",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-24"
+  }
+ ],
+ "filtered_out": 257,
+ "note": ""
+}
