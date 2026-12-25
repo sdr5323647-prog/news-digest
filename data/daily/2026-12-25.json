@@ -1,0 +1,456 @@
+{
+ "schema": 2,
+ "date": "2026-12-25",
+ "type": "daily",
+ "headline": "צה\"ל השלים תחקיר על מות החייל החטוף תמיר נמרודי, ההפגנות נגד הממשלה נמשכות והשב\"כ מזהיר מהשפעה איראנית.",
+ "events": [
+  {
+   "id": "nimrodi-death-investigation",
+   "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה מתקיפה אווירית של צה\"ל",
+   "summary": "לפי ynet, וואלה וישראל היום, צה\"ל השלים תחקיר על מות הלוחם תמיר נמרודי, שנחטף. מסקנת התחקיר היא שבסבירות גבוהה הוא נהרג מתקיפה אווירית של צה\"ל, כיומיים לאחר החטיפה.",
+   "why": "הממצא נוגע לגורל חטוף ולתחקור כוחות צה\"ל, ועשוי להשפיע על הדיון הציבורי בנוהלי הלחימה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "צה\"ל",
+    "חטופים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syfvcuswmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967738",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22138887",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "ההפגנות נגד הממשלה חוזרות: אלפי מפגינים ברחבי הארץ וכבישים חסומים",
+   "summary": "לפי ynet, ישראל היום ומעריב, אלפי מפגינים יצאו להפגנות בכמה מקומות בארץ וכבישים נחסמו; נתיבי ישראל פרסמו רשימה של הכבישים החסומים. לפי וואלה וישראל היום, המפכ\"ל הנחה לקדם אכיפה פלילית נגד מפגינים רעולי פנים, כבר בהפגנה הקרובה.",
+   "why": "המחאה נמשכת ומשבשת תנועה, והמשטרה משנה את מדיניות האכיפה.",
+   "change": "הפגנות נוספות ברחבי הארץ וחסימות כבישים; המפכ\"ל הנחה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים.",
+   "next": "ההפגנה הבאה תהיה הראשונה תחת מדיניות האכיפה החדשה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות הימין",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjyiolowxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22135352",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402213",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967750",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "shabak-iran-protests-polarization",
+   "title": "השב\"כ בודק מעורבות איראנית בקריאה ליהודים להפגין בטייבה; ליברמן תקף את נתניהו",
+   "summary": "לפי ynet וישראל היום, השב\"כ פרסם הודעה חריגה לפיה איראן פועלת להגברת הקיטוב סביב המחאות, ובודק מעורבות איראנית בקריאה ליהודים להפגין בטייבה. בעקבות ההודעה טען ח\"כ אביגדור ליברמן כי \"למשמרות המהפכה ולנתניהו אותה מטרה\"; בליכוד השיבו כי \"עדיף שישתוק\".",
+   "why": "הודעה פומבית של השב\"כ על ניסיון השפעה איראני על המחאות היא מהלך חריג, והיא כבר הפכה לעניין במחלוקת פוליטית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "שב\"כ",
+    "הפגנות הימין",
+    "ליברמן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjdh3ysb7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22135813",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402255",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "eisenkot-us-democrats-call",
+   "title": "איזנקוט שוחח עם מנהיג הדמוקרטים בבית הנבחרים ועם ראש המוסד",
+   "summary": "לפי מעריב, ישראל היום ווואלה, ראש הממשלה איזנקוט שוחח עם מנהיג המפלגה הדמוקרטית בבית הנבחרים האמריקאי; על פי וואלה דנו בפירוק חמאס. ישראל היום מציין שהשיחה באה אחרי ביקורת על עסקת הנשק. לפי מעריב, איזנקוט קיים גם סדרת דיונים עם ראש המוסד ואמר ש\"השגת ניצחון עדיין נמצאת לפנינו\".",
+   "why": "שמירה על תמיכה דו-מפלגתית בארה\"ב חשובה לביטחון ישראל ולמדיניות כלפי עזה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "ארה\"ב",
+    "חמאס",
+    "המוסד"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402257",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22137538",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967705",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "shechem-area-settler-violence-dec25",
+   "title": "תקיפות של פורעים יהודים בפלסטינים באזור שכם, שעות אחרי הדיון בבג\"ץ",
+   "summary": "לפי ישראל היום, שעות לאחר הדיון בבג\"ץ בנושא אלימות לאומנית פלשו פורעים יהודים לבית משפחה פלסטינית וניסו להציתו. ynet מביא טענה של פלסטינים כי פורעים הציתו רכבים וריססו כתובות גזעניות באזור שכם. הטענות הן של הצד הפלסטיני ושל כלי התקשורת, ולא נמסר כאן אישור של המשטרה.",
+   "why": "הדיווח מגיע על רקע הדיון בבג\"ץ בנושא הטיפול בפשיעה לאומנית ביהודה ושומרון.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "law"
+   ],
+   "kind": "event",
+   "entities": [
+    "יהודה ושומרון",
+    "פשיעה לאומנית",
+    "בג\"ץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22136311",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjoqt5jzqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "idf-gaza-three-hamas-be-eri",
+   "title": "צה\"ל חיסל בעזה שלושה מחבלי חמאס, בהם ראש חוליה שפשט על בארי ב-7 באוקטובר",
+   "summary": "לפי ynet, וואלה וישראל היום, צה\"ל חיסל בעזה שלושה מחבלים. לפי הדיווחים שניים מהם השתתפו בטבח ב-7 באוקטובר, ואחד מהם, ראש חוליה, פשט על קיבוץ בארי.",
+   "why": "המשך הפעילות הצבאית בעזה גם בזמן המגעים על פירוק חמאס.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "7 באוקטובר",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkv1hcj117g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967745",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22139202",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "iraq-kataib-hezbollah-strike-dec24",
+   "title": "חמישה נהרגו בתקיפה במעוז של מיליציה פרו-איראנית בעיראק",
+   "summary": "לפי וואלה וישראל היום, חמישה בני אדם נהרגו בתקיפה במעוז של כתאיב חיזבאללה, מיליציה פרו-איראנית בעיראק. הכותרות אינן מציינות מי ביצע את התקיפה.",
+   "why": "המשך ההסלמה בעיראק נגד מיליציות הנתמכות בידי איראן, בדגש על האיום האזורי על ישראל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "עיראק",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967701",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "ebola-suspicion-ruled-out",
+   "title": "משרד הבריאות: נשלל החשד לאבולה אצל אדם ששב מהגבול בין אוגנדה לקונגו",
+   "summary": "לפי ynet ווואלה, משרד הבריאות הודיע שבדיקות האבולה של אדם ששב מאזור הגבול בין אוגנדה לקונגו יצאו שליליות, ולכן נשלל החשד להידבקות.",
+   "why": "סיום חשד לנגיף מסוכן שהגיע לישראל מרגיע את הציבור.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society"
+   ],
+   "kind": "data",
+   "entities": [
+    "משרד הבריאות",
+    "אבולה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1vykcizmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967747",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "title": "לפני הפסקת האש בחג המולד: רוסיה תקפה את אוקראינה, וטראמפ בירך על ההסכמה",
+   "summary": "לפי אל-ג'זירה, רוסיה ביצעה מתקפה רחבה על אוקראינה ערב כניסת הפסקת האש לחג המולד לתוקף, והדגישה שהיא מנצחת. נשיא ארה\"ב טראמפ בירך על הפסקת האש.",
+   "why": "הפסקת אש, גם זמנית, משפיעה על הסיכוי להידברות בין רוסיה לאוקראינה.",
+   "change": "רוסיה תקפה בהיקף רחב ערב כניסת ההפסקה לתוקף; טראמפ בירך עליה.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-12",
+   "lastUpdated": "2026-12-25"
+  },
+  {
+   "id": "ai-chip-export-bill",
+   "title": "טראמפ עומד לחתום על חוק להגבלת ייצוא שבבי בינה מלאכותית לסין; סין: \"שימוש בסחר כנשק\"",
+   "summary": "לפי אל-ג'זירה, טראמפ צפוי לחתום על חוק שמטרתו להגביל ייצוא שבבי בינה מלאכותית לסין. סין האשימה את ארה\"ב ב\"הפיכת הסחר לנשק\".",
+   "why": "החוק מצטרף למתיחות הסחר בין שתי המעצמות ומשפיע על שוק הטכנולוגיה העולמי.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "tech",
+    "world",
+    "economy"
+   ],
+   "kind": "decision",
+   "entities": [
+    "סין",
+    "ארה\"ב",
+    "מלחמת סחר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "turkey-s400-indonesia-report",
+   "title": "על פי דיווח: טורקיה תעביר את מערכות ה-S-400 לאינדונזיה לקראת רכישת F-35",
+   "summary": "ynet, וואלה וישראל היום מביאים דיווח לפיו טורקיה תעביר את מערכות ההגנה האווירית הרוסיות S-400 לאינדונזיה, לקראת רכישת מטוסי F-35. הכותרות מציגות זאת כדיווח; לא ברור מהן מקורו, ולא נמצא אישור רשמי.",
+   "why": "אם יאושר, מדובר בשינוי בהרכב הנשק האזורי ובמעמד טורקיה מול ארה\"ב.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "טורקיה",
+    "אינדונזיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkfwebizme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967709",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22138132",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-25"
+  }
+ ],
+ "filtered_out": 213,
+ "note": ""
+}

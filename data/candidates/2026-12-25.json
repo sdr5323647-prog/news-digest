@@ -2,36 +2,6 @@
  "date": "2026-12-25",
  "articles": [
   {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
-   "time": "2026-12-24T06:01:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
-   "summary": "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum. My ragged, bruised, 59-year-old heart yearns for such a chance It is February 1959 in Cairo. A year that might have linked my family to an icon of Egyptian history and legend, if only a conversation between my father and",
-   "time": "2026-12-24T07:00:58+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-   "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
-   "summary": "Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US presiden",
-   "time": "2026-12-24T10:28:57+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "Guardian",
    "outlet": "Guardian",
    "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
@@ -3052,7 +3022,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-25T10:42:29.742694+00:00",
+ "updated": "2026-12-25T17:06:05.289958+00:00",
  "clusters": [
   {
    "id": "e28d65d97f",
@@ -4193,78 +4163,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-25T08:54:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "795020433a",
-   "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-24T06:01:20+00:00",
-   "lastSeen": "2026-12-24T06:01:20+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-     "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-24T06:01:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ffe89ff412",
-   "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-24T07:00:58+00:00",
-   "lastSeen": "2026-12-24T07:00:58+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-24T07:00:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "377166b030",
-   "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-24T10:28:57+00:00",
-   "lastSeen": "2026-12-24T10:28:57+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-     "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-24T10:28:57+00:00"
     }
    ]
   },
@@ -9094,8 +8992,8 @@
   }
  ],
  "stats": {
-  "articles": 305,
-  "clusters": 229,
+  "articles": 302,
+  "clusters": 226,
   "multiSource": 18
  }
 }
