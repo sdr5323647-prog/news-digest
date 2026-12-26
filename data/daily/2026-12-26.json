@@ -1,0 +1,599 @@
+{
+ "schema": 2,
+ "date": "2026-12-26",
+ "type": "daily",
+ "headline": "כווית מאשימה מיליציות בעיראק בהתקפת כטב\"מים, פינלנד מדווחת על טיל שיוט רוסי, ורוסיה תקפה את קייב עם תום הפסקת האש.",
+ "events": [
+  {
+   "id": "kuwait-drones-from-iraq",
+   "title": "כווית: הכטב\"מים שתקפו אותנו שוגרו משטח עיראק; מיליציה פרו-איראנית נטלה אחריות",
+   "summary": "לפי ynet, וואלה וישראל היום, כווית הודיעה שמתקפות הכטב\"מים נגדה שוגרו משטח עיראק, והאשימה מיליציות חמושות שם. לפי ynet, וואלה ומעריב, המיליציה הפרו-איראנית \"כתאיב חיזבאללה\" טענה כי תקפה בסיס אמריקני בכווית.",
+   "why": "המתקפות מעיראק על כווית מרחיבות את מעגל העימות האזורי סביב איראן וארה\"ב.",
+   "change": "",
+   "next": "תגובת ארה\"ב וכווית מול עיראק והמיליציות.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "כווית",
+    "עיראק"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rylfje3wxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967787",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141960",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402472",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "finland-russian-missile",
+   "title": "פינלנד: עצם שיורט בשטחה היה ככל הנראה טיל שיוט רוסי חמוש",
+   "summary": "לפי ישראל היום, ynet ו-Al Jazeera, פינלנד מסרה כי עצם שיורט במרחב האווירי שלה ביום רביעי היה ככל הנראה טיל שיוט רוסי חמוש. לפי מעריב ו-וואלה, דווח גם על חשד לחדירה רוסית נוספת למרחב האווירי הפיני, בפעם השנייה בתוך שלושה ימים.",
+   "why": "חדירה רוסית חשודה למרחב האווירי של מדינת נאט\"ו מעלה חשש להסלמה בין רוסיה לברית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "פינלנד",
+    "נאט\"ו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22140907",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syusfy211mx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967798",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402488",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "title": "רוסיה תקפה את קייב זמן קצר אחרי תום הפסקת האש לחג המולד: הרוג ו-13 פצועים",
+   "summary": "לפי ynet ומעריב, רוסיה תקפה את קייב לאחר שהסתיימה הפסקת האש לחג המולד. לפי הדיווחים נהרג אדם אחד ו-13 נפצעו; Al Jazeera דיווחה על התקפת טילים על העיר.",
+   "why": "תום הפסקת האש החגיגית מחזיר את הלחימה באוקראינה לקדמת הבמה.",
+   "change": "הפסקת האש לחג המולד הסתיימה, ורוסיה תקפה את קייב: הרוג ו-13 פצועים.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by50jya11qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402540",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-12",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "political-violence-dec26",
+   "title": "מעצרים בחשד לאיומים ולפגיעה בנבחרי ציבור; המל\"ל יקיים דיון על אלימות והסתה",
+   "summary": "לפי ynet, וואלה וישראל היום, השב\"כ עצר צעיר בן 20 מיו\"ש בחשד לכוונה לפגוע באישיות ציבורית; חל צו איסור פרסום על פרטי החקירה. נעצרו גם תושב באקה אל-גרבייה בחשד לאיומים על חברת כנסת, וחשוד בתקיפת ח\"כ יונתן שלו, שטען כי הותקף ביישוב אזור. לפי ynet, איזנקוט אמר שהמל\"ל יעסוק באלימות ובהסתה, והשר גולן הודיע על דיון חירום.",
+   "why": "גל האיומים והתקיפות נגד נבחרי ציבור הוביל להתערבות של גופי הביטחון והמל\"ל.",
+   "change": "",
+   "next": "דיון החירום במל\"ל.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "אלימות פוליטית",
+    "השב\"כ",
+    "המל\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjewu1hbqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967779",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22141254",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjbit1abmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967785",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "eisenkot-netanyahu-briefing",
+   "title": "איזנקוט ונתניהו נפגשו לפגישת עדכון בת שעה וחצי; איזנקוט יחדש תדריכים סדירים לראש האופוזיציה",
+   "summary": "לפי ynet, איזנקוט ונתניהו נפגשו לפגישת עדכון שנמשכה שעה וחצי. לפי Al Jazeera, איזנקוט יחדש תדריכים סדירים לנתניהו כראש האופוזיציה.",
+   "why": "העברת מידע סדירה לראש האופוזיציה בעת מתיחות ביטחונית ופוליטית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy7o6hoz7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "hezbollah-tunnels-destroyed-dec26",
+   "title": "צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון",
+   "summary": "לפי ynet וישראל היום, צה\"ל השמיד חמישה תוואים תת-קרקעיים של חיזבאללה בדרום לבנון. לפי ישראל היום נמצאו בהם חדרי שינה, עמדות ומטענים.",
+   "why": "פעילות צה\"ל נגד תשתיות חיזבאללה בדרום לבנון נמשכת.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "לבנון",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1clxrjbxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22140832",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "egypt-gaza-smuggling-balloons",
+   "title": "בלונים שחצו ממצרים לישראל בניסיון הברחה לעזה נוטרלו",
+   "summary": "לפי ynet, וואלה, מעריב וישראל היום, צה\"ל מסר כי בלונים חצו ממצרים לישראל כחלק מניסיון הברחה לעזה, וכוחות ניטרלו אותם. לפי ישראל היום הם נחתו באזור נחל עוז.",
+   "why": "שיטת הברחה חדשה לעבר עזה מעלה שאלות על הפיקוח בגבול.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "עזה",
+    "מצרים",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syk3zgpwxe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967813",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402521",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22142659",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "electric-workers-attack-arrest",
+   "title": "נעצרו חשודים בתקיפת עובדי חברת החשמל ביו\"ש על רקע לאומני",
+   "summary": "לפי ynet וישראל היום, כחודש אחרי תקיפת עובדי חברת החשמל ביו\"ש נעצרו חשודים. לפי ynet, המעשה היה על רקע לאומני ובמהלכו נעשה גם ניסיון לגניבת בעלי חיים.",
+   "why": "המעצר הוא התקדמות באכיפה נגד פשיעה לאומנית ביו\"ש, נושא שעלה גם בבג\"ץ בימים האחרונים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "פשיעה לאומנית",
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjjhpro117e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/crime/article/22140809",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "chad-boko-haram-attack",
+   "title": "צ'אד: 56 חיילים נהרגו במתקפה של בוקו חראם",
+   "summary": "לפי וואלה, ישראל היום ו-Al Jazeera, צ'אד מסרה כי 56 חיילים נהרגו במתקפה של ארגון בוקו חראם.",
+   "why": "אחת ההתקפות הקשות על צבא צ'אד, ומעידה על החמרה בטרור הג'יהאדיסטי באפריקה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "בוקו חראם",
+    "צ'אד"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967807",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/other/article/22142599",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "us-warship-cuba",
+   "title": "דיווח: ספינת מלחמה אמריקנית נצפתה מול חופי קובה לאחר איום חדש של טראמפ",
+   "summary": "לפי ynet, ישראל היום ו-Al Jazeera, ספינת מלחמה אמריקנית נצפתה מול חופי קובה. Al Jazeera קושרת זאת לאיום האחרון של טראמפ; לא פורסמה הודעה רשמית על מטרת הנוכחות.",
+   "why": "מתיחות גוברת בין ארה\"ב לקובה.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ארה\"ב",
+    "קובה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkuco92zmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22142498",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "peace-council-kushner-hayya-meeting",
+   "title": "סתירה: דיווח על פגישה בין קושנר לבכיר חמאס אל-חיה, ומועצת השלום מכחישה",
+   "summary": "על פי ישראל היום, התקיימה באיסטנבול פגישה חשאית שבה אל-חיה דרש מקושנר להכיר בחמאס כמפלגה פוליטית. בכיר במועצת השלום מסר לוואלה כי קושנר לא נפגש עם אל-חיה, ולפי ynet המועצה הגדירה את הדיווח \"שקרי לחלוטין\".",
+   "why": "מגעים בין ארה\"ב לחמאס יהיו משמעותיים למשא ומתן על עזה, אך כרגע העובדות שנויות במחלוקת.",
+   "change": "",
+   "next": "",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "security"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "מועצת השלום"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142174",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967799",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjitmynwqe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "gulf-tanker-incidents-dec26",
+   "title": "סתירה: פגיעות במכליות נפט באזור הורמוז והמפרץ; משמרות המהפכה טוענים לתקיפה וצבא איראן מדבר על מוקש",
+   "summary": "על פי ynet, משמרות המהפכה טענו שתקפו שתי מכליות נפט באזור מצר הורמוז. במקביל, לפי ynet, צבא איראן מסר שמכלית שעברה באזור אסור מזרחית להורמוז פגעה במוקש ועלתה באש. דיווחים נוספים בוואלה וב-ynet מדברים על מכלית שנפגעה משיגור או מקליע מול חופי סעודיה והמפרץ. לא ברור אם מדובר באותו אירוע.",
+   "why": "פגיעה בתנועת המכליות בהורמוז משפיעה על שוק האנרגיה העולמי ועל האיום האזורי.",
+   "change": "",
+   "next": "",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "security",
+    "economy",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "הורמוז",
+    "מכליות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sytj7p2b7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy4xpza117e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967784",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sky15z3bml",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "turkey-s400-indonesia-report",
+   "title": "סתירה: אינדונזיה מכחישה כוונה לרכוש מערכות S-400 מטורקיה",
+   "summary": "על פי דיווחים שפורסמו אתמול בישראל, טורקיה תעביר את מערכות ה-S-400 לאינדונזיה לקראת רכישת F-35. לפי מעריב, אינדונזיה הכחישה כי בכוונתה לרכוש את המערכות מטורקיה.",
+   "why": "הדיווח הקודם נשען על מקור לא ברור, וההכחשה הרשמית מחלישה אותו.",
+   "change": "אינדונזיה הכחישה את הדיווח.",
+   "next": "",
+   "status": "CONFLICTING",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "טורקיה",
+    "S-400"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402516",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkfwebizme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967709",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-26"
+  }
+ ],
+ "filtered_out": 170,
+ "note": ""
+}

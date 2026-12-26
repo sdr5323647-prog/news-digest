@@ -1,0 +1,738 @@
+{
+ "schema": 2,
+ "date": "2026-12-26",
+ "type": "weekly",
+ "headline": "השבוע: עקרונות מתווה הגיוס אושרו, פעילות מדינית של איזנקוט, אלימות והסתה במחאות והתרחבות העימות האזורי בכווית ובעיראק.",
+ "events": [
+  {
+   "id": "draft-exemption-framework-approved",
+   "title": "הממשלה אישרה פה אחד את עקרונות מתווה הפטור מגיוס",
+   "summary": "הממשלה אישרה פה אחד הצעת החלטה שפותחת בהליך לקביעת הסדר הפטור מגיוס. לפי ישראל היום, הנוסח המעודכן אינו כולל צעדי אכיפה נגד עריקים ומשתמטים, והיועמ\"שית תקבל סמכויות נרחבות יותר. ועדה בראשות אלוף (מיל') אליעזר שקדי, עם נציגי צה\"ל, משרד הביטחון והייעוץ המשפטי וארבעה נציגי ציבור, תגיש המלצות בתוך כחודשיים ועל בסיסן יגובש חוק הגיוס. שר הביטחון ליברמן אמר כי יפעל להארכת השירות ל-3 שנים; נפתלי בנט תקף את המתווה.",
+   "why": "זה הצעד הממשלתי הראשון להסדרת סוגיית הגיוס של החרדים, שבה תלויים גם הקואליציה וגם בג\"ץ.",
+   "change": "אישור עקרונות מתווה הפטור מגיוס בממשלה.",
+   "next": "עבודת ועדת שקדי והחוק שייגזר ממנה; המתווה צפוי להיבחן בכנסת ובבית המשפט.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "גיוס חרדים",
+    "ליברמן",
+    "איזנקוט",
+    "בג\"ץ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1vtfqrwme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22100155",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22103308",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "trump-eisenkot-meeting",
+   "title": "איזנקוט נפגש עם טראמפ, שוחח עם מנהיגי האזור וארה\"ב, ויחדש תדריכים סדירים לנתניהו",
+   "summary": "ראש הממשלה איזנקוט נפגש עם טראמפ ונחת בישראל, ובהמשך השבוע שוחח לראשונה עם נשיא איחוד האמירויות, עם נשיא מצרים א-סיסי ועם מנהיג הדמוקרטים בבית הנבחרים ועם ראש המוסד. במהלך השבוע נפגש עם נתניהו לפגישת עדכון בת שעה וחצי, ולפי Al Jazeera יחדש תדריכים סדירים לראש האופוזיציה.",
+   "why": "הצעדים הראשונים של הממשלה החדשה בזירה המדינית והביטחונית.",
+   "change": "השבוע הציג איזנקוט פעילות מדינית אינטנסיבית ויצר ערוץ מידע לראש האופוזיציה.",
+   "next": "דיון בקבינט מחר על תוצאות הפסגה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "politics",
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איזנקוט",
+    "טראמפ",
+    "איראן",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1gmg5yzqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22127948",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22128156",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyswhofzqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400919",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22109832",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyw4vu8117x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1yw9di11ql",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-14",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "right-wing-protests-violence-north",
+   "title": "גל ההפגנות נגד הממשלה: חסימות כבישים, שוטרים פצועים ושינוי מדיניות האכיפה",
+   "summary": "במהלך השבוע נמשכו הפגנות נגד הממשלה ברחבי הארץ, עם חסימות כבישים, מעצרים ושחרורים בתל אביב ובקשת תבערה בכניסה לירושלים. לפי Guardian נפצעו 43 שוטרים בהפגנה אחת. הפגנה מול ביתו של השר גולן הסתיימה בהצתת עץ ובשלושה עצורים, והמפכ\"ל הנחה לקדם אכיפה פלילית נגד רעולי פנים.",
+   "why": "המחאה נמשכת ומשבשת תנועה, והמשטרה משנה את מדיניות האכיפה.",
+   "change": "ההפגנות נמשכות ומלוות באלימות, ואכיפת המשטרה מתהדקת.",
+   "next": "ההפגנה הבאה תהיה הראשונה תחת מדיניות האכיפה החדשה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "event",
+   "entities": [
+    "הפגנות הימין",
+    "משטרת ישראל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjyiolowxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22135352",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402213",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967750",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk9khknzmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22100802",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 6,
+   "firstSeen": "2026-12-17",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "political-violence-dec26",
+   "title": "אלימות פוליטית: מעצרים בחשד לאיומים על נבחרים, אזהרת שב\"כ מהשפעה איראנית ודיון חירום במל\"ל",
+   "summary": "בסוף השבוע נעצרו חשודים באיומים ובתקיפה של חברי כנסת ובחשד לכוונה לפגוע באישיות ציבורית. השב\"כ פרסם הודעה חריגה לפיה איראן פועלת להגברת הקיטוב סביב המחאות, ונהג אוטובוס דרוזי הותקף בחיפה. איזנקוט והשר גולן הודיעו שהמל\"ל יקיים דיון על האלימות וההסתה.",
+   "why": "גל האיומים והתקיפות נגד נבחרי ציבור הוביל להתערבות של גופי הביטחון והמל\"ל.",
+   "change": "המדינה מגיבה לגל האלימות וההסתה בדיון חירום במל\"ל.",
+   "next": "דיון החירום במל\"ל.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "security",
+    "politics",
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "אלימות פוליטית",
+    "השב\"כ",
+    "המל\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjewu1hbqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967779",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22141254",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hjbit1abmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967785",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjdh3ysb7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22135813",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402255",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-23",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "violence-against-arabs-supreme-court",
+   "title": "אלימות כלפי ערבים ופשיעה לאומנית ביו\"ש: בג\"ץ, צה\"ל והמשטרה",
+   "summary": "נשיא העליון אמר כי יש למגר את האלימות נגד ערבים, ומפקד אוגדת איו\"ש מסר בבג\"ץ כי \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\". בסוף השבוע נעצרו חשודים בתקיפת עובדי חברת החשמל ביו\"ש על רקע לאומני. השר גולן הציע ועדת שרים בראשות איזנקוט נגד האלימות.",
+   "why": "הדברים משקפים את הגדרת הגבול בין מחאה לאלימות ואת הפיקוח הבינלאומי על המתרחש.",
+   "change": "השבוע התחזקה הביקורת הרשמית על אכיפה לקויה נגד אלימות לאומנית.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "society",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "אלימות כלפי ערבים",
+    "בית המשפט העליון",
+    "הפגנות הימין",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22129815",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy48nctw7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bytp00hkzml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1xrducb7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22132307",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22136311",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjoqt5jzqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjjhpro117e",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "nimrodi-death-investigation",
+   "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה מתקיפה אווירית של צה\"ל",
+   "summary": "לפי ynet, וואלה וישראל היום, צה\"ל השלים תחקיר על מות הלוחם תמיר נמרודי, שנחטף. מסקנת התחקיר היא שבסבירות גבוהה הוא נהרג מתקיפה אווירית של צה\"ל, כיומיים לאחר החטיפה.",
+   "why": "הממצא נוגע לגורל חטוף ולתחקור כוחות צה\"ל, ועשוי להשפיע על הדיון הציבורי בנוהלי הלחימה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "צה\"ל",
+    "חטופים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syfvcuswmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967738",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22138887",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-25",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "kuwait-iran-attack-dec22",
+   "title": "עימות אזורי: מתקפות על כווית, תקיפה בעיראק ופגיעות במכליות",
+   "summary": "משמרות המהפכה טענו שתקפו בסיס אמריקני בכווית, ואיראן האשימה את ארה\"ב בתקיפה בעיראק ואיימה בנקמה. בתקיפה במעוז של מיליציה פרו-איראנית בעיראק נהרגו חמישה, דווח על כטב\"מים נגד מכליות ליד בצרה, ובסוף השבוע כווית מסרה כי הכטב\"מים נגדה שוגרו משטח עיראק.",
+   "why": "תקיפה איראנית על יעד שבו מוצבים כוחות אמריקניים מרחיבה את מעגל הלחימה האזורי.",
+   "change": "העימות בין איראן לארה\"ב והמיליציות נמשך ומתרחב למפרץ.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "כווית",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401163",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967128",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967135",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skq5qvvbxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113325",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401086",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401110",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-22",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "peace-council-lapid-hamas-disarmament",
+   "title": "פירוק חמאס מנשק: לפיד וליברמן מציגים עמדות, ומועצת השלום מציעה זמן מוגבל",
+   "summary": "ליברמן אמר לבלייר כי פירוק חמאס מנשק תוך שלושה חודשים הוא תנאי לתוכנית, ובכירי מועצת השלום מסרו ללפיד כי לפירוז בדרכי שלום יינתן זמן מוגבל. במקביל צה\"ל חיסל בעזה מפקד בחמאס שהשתתף בחטיפת שלושה חיילים ב-7 באוקטובר.",
+   "why": "התנאי לפירוק חמאס מנשקו הוא חלק מרכזי בתוכנית לעזה.",
+   "change": "הדיון על פירוק חמאס ממשיך להתמקד בלוח זמנים ובמחיר אי-ציות.",
+   "next": "המשך הדיון בלוח זמנים לפירוק.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "politics"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "עזה",
+    "חמאס",
+    "מועצת השלום"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967058",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22112650",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967081",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22107064",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rkoNnoHWme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1400870",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hksfslib7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sy7o4bc11xg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-21",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "beirut-hezbollah-protests",
+   "title": "לבנון: הפגנות תומכי חיזבאללה בביירות ושיבוש הגישה לשדה התעופה; צה\"ל השמיד תוואים תת-קרקעיים",
+   "summary": "בהפגנת תומכי חיזבאללה בביירות נהרג אדם, ובהמשך השבוע שובשה הגישה לשדה התעופה. נעים קאסם הצהיר \"לא ניכנע\". בדרום לבנון צה\"ל השמיד חמישה תוואים תת-קרקעיים של הארגון.",
+   "why": "חוסר היציבות בלבנון משפיע על הגבול הצפוני ועל המגעים בין הממשלה לחיזבאללה.",
+   "change": "המתיחות הפנימית בלבנון סביב חיזבאללה גוברת במקביל לפעילות צה\"ל.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22101917",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 6,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "us-china-trade-truce",
+   "title": "ארה\"ב וסין: הארכת הפסקת האש במלחמת הסחר, וחוק להגבלת ייצוא שבבים",
+   "summary": "לדברי טראמפ, ארה\"ב וסין יאריכו את הפסקת האש במלחמת הסחר בחצי שנה. לפי Al Jazeera, טראמפ צפוי לחתום על חוק להגבלת ייצוא שבבי בינה מלאכותית לסין, וסין האשימה בהפיכת הסחר לנשק.",
+   "why": "הארכת ההפסקה מקטינה את הסיכון להסלמה במכסים שמשפיעה על הכלכלה העולמית ועל הסחר של ישראל.",
+   "change": "ההסכמה על הארכה מתנגשת עם צעד נוסף של הגבלות טכנולוגיות.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "economy",
+    "world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ארה\"ב",
+    "סין",
+    "מלחמת סחר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjxv6nyb7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1401865",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-26"
+  },
+  {
+   "id": "ukraine-holiday-ceasefire",
+   "title": "אוקראינה ונאט\"ו: הפסקת האש לחג המולד הסתיימה, וטיל רוסי חמוש יורט בפינלנד",
+   "summary": "הפסקת האש לחג המולד באוקראינה הסתיימה, ורוסיה תקפה את קייב: הרוג ו-13 פצועים. בנפרד, פינלנד מסרה כי עצם שיורט בשטחה היה ככל הנראה טיל שיוט רוסי חמוש, וכי יש חשד לחדירה נוספת.",
+   "why": "תום הפסקת האש החגיגית מחזיר את הלחימה באוקראינה לקדמת הבמה.",
+   "change": "סיום הפסקת האש והאירועים בפינלנד מעלים את החשש להסלמה בין רוסיה לנאט\"ו.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "רוסיה",
+    "אוקראינה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/by50jya11qe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402540",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22140907",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syusfy211mx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967798",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402488",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 5,
+   "firstSeen": "2026-12-12",
+   "lastUpdated": "2026-12-26"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 0,
+ "note": ""
+}
