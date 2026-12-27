@@ -4,16 +4,6 @@
   {
    "source": "NYT",
    "outlet": "NYT",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-   "time": "2026-12-26T08:04:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
    "title": "What to Know About the Anti-Government Protests in Israel",
    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
    "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
@@ -4252,7 +4242,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-27T13:28:09.090311+00:00",
+ "updated": "2026-12-27T17:06:02.477882+00:00",
  "clusters": [
   {
    "id": "458298506e",
@@ -5833,30 +5823,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-27T12:00:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "23549bd184",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-26T08:04:20+00:00",
-   "lastSeen": "2026-12-26T08:04:20+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Photos: Christmas Celebrations Around the World",
-     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-26T08:04:20+00:00"
     }
    ]
   },
@@ -11966,8 +11932,8 @@
   }
  ],
  "stats": {
-  "articles": 425,
-  "clusters": 285,
+  "articles": 424,
+  "clusters": 284,
   "multiSource": 22
  }
 }

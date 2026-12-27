@@ -1,0 +1,431 @@
+{
+ "schema": 2,
+ "date": "2026-12-27",
+ "type": "daily",
+ "headline": "התפטרות נגיד בנק ישראל, מהומות במחאת הימין באיילון, וחיסול ראש המטה של חיזבאללה סמוך לבירות.",
+ "events": [
+  {
+   "id": "boi-governor-resigns",
+   "title": "נגיד בנק ישראל אמיר ירון הודיע על התפטרותו, שנתיים לפני תום כהונתו",
+   "summary": "נגיד בנק ישראל, פרופ' אמיר ירון, הודיע במכתב לראש הממשלה גדי איזנקוט על התפטרותו. לפי ישראל היום, הוא ימשיך בתפקידו במידת הצורך עד סוף מרץ 2027. במכתב התייחס ירון ללחצים שהופעלו עליו מצד הממשלה והכנסת והזהיר מפני אתגרים כלכליים העומדים בפני המשק.",
+   "why": "הנגיד אחראי על הריבית ועל היציבות הפיננסית, והחלפתו משפיעה על אמון השווקים ועל מדיניות המשק.",
+   "change": "",
+   "next": "מינוי יורש והצגת מועמדים על ידי הממשלה.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "economy",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "בנק ישראל",
+    "אמיר ירון",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968007",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22150725",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/SyyGtY0WXg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402918",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "ayalon-right-wing-protest-dec27",
+   "title": "מחאת הימין בתל אביב הידרדרה להתפרעויות: נחסמו נתיבי איילון ועשרות נפצעו",
+   "summary": "במחאת הימין בקפלן ובתל אביב נחסמו צירים מרכזיים, בהם נתיבי איילון, והמשטרה הכריזה על הפגנה לא חוקית והפעילה מכת\"זית. לפי ynet וישראל היום נפצעו 31 שוטרים ו-29 מפגינים נעצרו; מד\"א דיווח על עשרות מטופלים נוספים, בהם שוטרים. המפכ\"ל דני לוי פנה לציבור \"להרגיע את הרוחות\". נתניהו קרא להימנע מפגיעה בשוטרים וגם האשים את השמאל, בן גביר תקף את המשטרה, ואיזנקוט וחברי ממשלה אחרים קשרו בין ההסתה להתפרעויות.",
+   "why": "אלימות בהפגנות ומתיחות בין הממשלה, המשטרה ומחנות פוליטיים משפיעות על היציבות הציבורית.",
+   "change": "במוצאי שבת התפתחה מחאה לאירוע אלים בנתיבי איילון, עם עשרות פצועים ומעצרים.",
+   "next": "דיון בשימוש ברימוני הלם והמשך החקירות והמעצרים.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "society",
+    "politics",
+    "law"
+   ],
+   "kind": "event",
+   "entities": [
+    "אלימות פוליטית",
+    "מחאה",
+    "משטרת ישראל",
+    "איילון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkdcut6zml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22144653",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402704",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967886",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "hezbollah-chief-of-staff-strike",
+   "title": "צה\"ל תקף ליד בירות את ראש המטה של חיזבאללה; הארגון מאשר שבכיר צבאי נהרג",
+   "summary": "צה\"ל הודיע כי תקף בדרום בירות את ראש המטה של חיזבאללה, בילאל אבו עיסא, כדי \"להסיר איום מיידי\". לפי הגרדיאן, חיזבאללה עצמו אישר שמפקד צבאי בכיר שלו נהרג. זו לפי הדיווחים התקיפה הראשונה על בכיר בארגון תחת ההנהגה החדשה בישראל, והיא נחשבת להפרה חמורה של הפסקת האש מיוני.",
+   "why": "תקיפה בבירה על בכיר בארגון עלולה להסלים את החזית בצפון ולהחמיר את המשבר הפנימי בלבנון.",
+   "change": "",
+   "next": "תגובת חיזבאללה ומצב הפסקת האש.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "לבנון",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "beirut-hezbollah-protests",
+   "title": "שדה התעופה בבירות הושבת: תומכי חיזבאללה חוסמים את הגישה בהפגנה הארוכה ביותר עד כה",
+   "summary": "מפגינים תומכי חיזבאללה חסמו שוב את הכבישים לשדה התעופה בבירות, ולפי BBC ואל-ג'זירה הטיסות הושעו. לפי אל-ג'זירה ביטלה חברת התעופה הלאומית 36 טיסות. BBC תיארה זאת כעימות החריף ביותר בין חיזבאללה לממשלה בשנים האחרונות.",
+   "why": "שיבוש שדה התעופה הראשי של לבנון מעיד על החרפת המשבר בין חיזבאללה לממשלה בגבול הצפוני של ישראל.",
+   "change": "לאחר הפסקת חג המולד חודשו החסימות, והפעם כל טיסות שדה התעופה הושעו.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "לבנון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-24",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "gaza-hamas-west-bank-chief-killed",
+   "title": "צה\"ל ושב\"כ חיסלו בעזה את ראש מטה הגדה של חמאס, שכיב עויוי",
+   "summary": "צה\"ל ושב\"כ הודיעו כי חיסלו ברצועת עזה את שכיב עויוי, ראש מטה הגדה בחמאס. לפי הודעת הכוחות הוא היה אחראי להוצאת פיגועים ביהודה ושומרון, שבהם נרצחו שבעה אזרחים ישראלים.",
+   "why": "פגיעה במי שמכוון פעילות טרור מעזה לגדה משפיעה על איומים מיידיים ועל המצב בהסכם הפסקת האש בעזה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "יהודה ושומרון",
+    "שב\"כ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22144487",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1402715",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967861",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "south-syria-outpost-shooting",
+   "title": "מחבל ירה לעבר מוצב צה\"ל בדרום סוריה וחוסל מהאוויר; סוריה: ירי ארטילרי פגע בתחנת מים",
+   "summary": "צה\"ל הודיע כי מחבל ירה לעבר מוצב בדרום סוריה וכלי טיס של חיל האוויר חיסל אותו. כוחות אוגדה 210 המשיכו בסריקות ולא היה שינוי בהנחיות פיקוד העורף. משרד האנרגיה הסורי טען, לפי רויטרס, כי ירי ארטילרי של צה\"ל פגע בתחנת שאיבת מים במחוז קוניטרה; לא ברור אם קיים קשר בין האירועים.",
+   "why": "פעילות מיליציות בדרום סוריה, סמוך לגבול הגולן, היא איום ביטחוני מתמשך.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "רמת הגולן",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22146165",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967928",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skkmikcbxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967974",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "cost-of-living-ministerial-committee",
+   "title": "הממשלה אישרה הקמת ועדת שרים למאבק ביוקר המחיה בראשות שר הכלכלה מרידור",
+   "summary": "הממשלה אישרה את הצעת ראש הממשלה גדי איזנקוט להקמת ועדת שרים למאבק ביוקר המחיה. בראש הוועדה יעמוד שר הכלכלה והתעשייה שאול מרידור, והיא תכלול עשרה שרים נוספים.",
+   "why": "יוקר המחיה הוא נושא מרכזי למשק הבית; הוועדה היא מסגרת לקבלת החלטות, אך טרם נקבעו צעדים בפועל.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "economy",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "יוקר המחיה",
+    "איזנקוט",
+    "ממשלה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967960",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjut4iawxg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "ataalla-prison-guards-sentence",
+   "title": "8 שנות מאסר לאסיר הביטחוני מחמוד עטאללה בפרשת הפגיעה המינית בסוהרות בגלבוע",
+   "summary": "בית המשפט גזר 8 שנות מאסר על האסיר הביטחוני מחמוד עטאללה, שהורשע בהסדר טיעון בעבירות מעשה מגונה בכוח. העונש ירוצה במצטבר למאסר העולם שהוא מרצה. נקבע כי ניצל את מעמדו כדובר האגף ואת קשריו עם גורמי הפיקוד.",
+   "why": "הפרשה העלתה שאלות על פיקוח בבתי הסוהר.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "security"
+   ],
+   "kind": "legal",
+   "entities": [
+    "שב\"ס",
+    "אסירים ביטחוניים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22150225",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hy2hhpaw7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383967998",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "israel-syria-talks-us-france",
+   "title": "על פי ישראל היום: ארה\"ב וצרפת פועלות לחידוש המגעים בין ישראל לסוריה",
+   "summary": "לפי ישראל היום, ארה\"ב וצרפת פועלות לחידוש המגעים בין ישראל לסוריה. הכתבה מציינת כי בדמשק מעוניינים בהסדר ביטחוני הכולל נסיגה ישראלית מדורגת, ולא בנורמליזציה, וגורם ביטחוני ישראלי הזהיר מפני נסיגה לנוכח פעילות מיליציות בדרום סוריה.",
+   "why": "הסדר עם סוריה עשוי לשנות את המצב הביטחוני בגולן.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "סוריה",
+    "רמת הגולן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22145830",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  },
+  {
+   "id": "iraq-kataib-embassy-threat",
+   "title": "עיראק בכוננות לאחר אזהרת כתאב חיזבאללה לתושבים להתרחק מהשגרירות האמריקנית",
+   "summary": "לפי אל-ג'זירה, עיראק פרסה כוחות ביטחון לאחר שמיליציית כתאב חיזבאללה הזהירה תושבים להימנע מהשגרירות האמריקנית ומבנקים הקשורים לראש הממשלה. אל-ג'זירה מתארת עימות מחריף בין הממשלה למיליציה על פירוקה מנשק.",
+   "why": "מיליציות פרו-איראניות בעיראק מאיימות על אינטרסים אמריקניים ועל יציבות האזור.",
+   "change": "חידוש האיום: אזהרה מפורשת נגד השגרירות האמריקנית ופריסת כוחות עיראקיים.",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "עיראק",
+    "איראן",
+    "כתאב חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 1,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-27"
+  }
+ ],
+ "unverified": [],
+ "filtered_out": 270,
+ "note": ""
+}
