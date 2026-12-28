@@ -2,36 +2,6 @@
  "date": "2026-12-28",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-   "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-   "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restra",
-   "time": "2026-12-27T06:00:43+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-   "time": "2026-12-27T07:17:21+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "BBC",
-   "outlet": "BBC",
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "time": "2026-12-27T09:18:03+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "NYT",
    "outlet": "NYT",
    "title": "In Yemen, an Ancient Port City Girds for War",
@@ -4022,7 +3992,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-28T11:41:46.257854+00:00",
+ "updated": "2026-12-28T17:06:05.772713+00:00",
  "clusters": [
   {
    "id": "dc3eb56d01",
@@ -5659,38 +5629,6 @@
    ]
   },
   {
-   "id": "7945a44772",
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-27T07:17:21+00:00",
-   "lastSeen": "2026-12-27T20:48:54+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-27T07:17:21+00:00"
-    },
-    {
-     "source": "NYT",
-     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-27T20:48:54+00:00"
-    }
-   ]
-  },
-  {
    "id": "71e72a4b8d",
    "title": "עד 100 מ\"מ גשם וחצי מטר שלג: אלו האזורים שבהם תכה הסערה",
    "sourceCount": 1,
@@ -5911,54 +5849,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-28T13:19:41+02:00"
-    }
-   ]
-  },
-  {
-   "id": "1fefefc8fd",
-   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-27T06:00:43+00:00",
-   "lastSeen": "2026-12-27T06:00:43+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-     "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-27T06:00:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "836ed3c6ec",
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "sourceCount": 1,
-   "outlets": [
-    "BBC"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-27T09:18:03+00:00",
-   "lastSeen": "2026-12-27T09:18:03+00:00",
-   "articles": [
-    {
-     "source": "BBC",
-     "title": "Beirut flights to resume after street protests stopped air travel",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-27T09:18:03+00:00"
     }
    ]
   },
@@ -8023,6 +7913,30 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-27T20:47:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "54e7fa4358",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2026-12-27T20:48:54+00:00",
+   "lastSeen": "2026-12-27T20:48:54+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2026-12-27T20:48:54+00:00"
     }
    ]
   },
@@ -11916,8 +11830,8 @@
   }
  ],
  "stats": {
-  "articles": 402,
-  "clusters": 290,
+  "articles": 399,
+  "clusters": 288,
   "multiSource": 29
  }
 }

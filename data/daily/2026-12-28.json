@@ -1,0 +1,587 @@
+{
+ "schema": 2,
+ "date": "2026-12-28",
+ "type": "daily",
+ "headline": "ארה\"ב תקפה בקובה, נגיד בנק ישראל התפטר והשווקים הגיבו בירידות, והאוצר מקדם תקציב דו-שנתי.",
+ "events": [
+  {
+   "id": "us-warship-cuba",
+   "title": "טראמפ הודיע על תקיפה אמריקנית בנמל הוואנה; קובה: \"הכוחות מוכנים להדוף תוקפנות\"",
+   "summary": "לפי Al Jazeera, טראמפ הודיע כי ארה\"ב תקפה בקובה, ובדיווחים נמסר על תקיפות בנמל הוואנה ועל עשן שעלה מעל העיר. לפי ynet, נשיא קובה מסר כי הכוחות מוכנים ללחימה ולהדוף תוקפנות. לפי ynet וישראל היום, הקרמלין ואיראן גינו את התקיפה, וקריקום (CARICOM) הציעה לתווך בין הצדדים.",
+   "why": "תקיפה אמריקנית ישירה בקובה היא הסלמה חריפה באזור, וגוררת תגובות מדיניות מרוסיה ומאיראן.",
+   "change": "בעקבות הדיווח מאתמול על ספינת מלחמה אמריקנית מול קובה, טראמפ הודיע היום על תקיפה בפועל ותגובות בינלאומיות החלו להגיע.",
+   "next": "תגובת קובה והאם ההצעה לתיווך תתקבל.",
+   "status": "VERIFIED",
+   "importance": 5,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ארה\"ב",
+    "קובה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1kmeqkmxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/other/article/22157105",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1jhusjf7x",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "boi-governor-resigns",
+   "title": "התפטרות נגיד בנק ישראל: ירידות בבורסה, והשקל נחלש",
+   "summary": "לפי ynet, מעריב וישראל היום, המסחר בבורסה בתל אביב נפתח בירידות בכל המדדים אחרי הודעת הנגיד אמיר ירון על התפטרותו, והשקל נחלש מול הדולר. ישראל היום פרסם גם סקירה של המועמדים האפשריים להחליפו.",
+   "why": "תגובת השווקים ומינוי היורש ישפיעו על הריבית ועל האמון במשק.",
+   "change": "תגובת השוק: ירידות שערים בבורסה והיחלשות השקל, והמרוץ לתפקיד הנגיד נפתח.",
+   "next": "הצגת מועמד לנגיד.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "economy",
+    "politics"
+   ],
+   "kind": "data",
+   "entities": [
+    "בנק ישראל",
+    "אמיר ירון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skbta91fqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403156",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22155824",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22151979",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "biennial-budget-plan",
+   "title": "שרת האוצר הודיעה כי תקדם תקציב דו-שנתי; לפי ישראל היום, באוצר בוחנים העלאת מסים",
+   "summary": "שרת האוצר לירן אבישר בן חורין הודיעה כי בכוונתה להביא לאישור הממשלה תקציב מדינה דו-שנתי, שיכלול רפורמות להורדת יוקר המחיה, כך לפי ynet, וואלה, מעריב וישראל היום. לפי ישראל היום, במשרד האוצר בוחנים העלאת מסים, בהם המע\"מ.",
+   "why": "התקציב קובע את רמת המסים והשירותים, ובלי תקציב עד מאי הכנסת תתפזר לפי החוק.",
+   "change": "",
+   "next": "הבאת התקציב לאישור הממשלה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "economy",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "תקציב המדינה",
+    "משרד האוצר",
+    "יוקר המחיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/SkK00u2yG7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968169",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403208",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22155417",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22157067",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "trump-syria-normalization-request",
+   "title": "טראמפ: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה; אישרתי את החיסול בלבנון",
+   "summary": "בראיון ל\"פוקס ניוז\" אמר טראמפ, לפי ynet, וואלה, מעריב וישראל היום, כי ביקש מראש הממשלה איזנקוט לקדם נרמול יחסים עם סוריה. לפי מעריב, הוא אמר גם כי אישר את החיסול בלבנון. לפי ישראל היום, כינה את איזנקוט \"כמו תאום של נתניהו\".",
+   "why": "לחץ אמריקני גלוי לנרמל עם סוריה משפיע על המדיניות הישראלית בגבול הצפוני.",
+   "change": "",
+   "next": "תגובה ישראלית ומגעים ישראליים-סוריים.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "טראמפ",
+    "איזנקוט",
+    "סוריה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sk8byl1gmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968093",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403067",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22154222",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "elovitch-bezeq-yes-partial-acquittal",
+   "title": "משפט בזק: שאול אלוביץ' זוכה בשניים משלושת האישומים נגדו",
+   "summary": "לפי ynet, וואלה, מעריב וישראל היום, שאול אלוביץ' זוכה בשניים מתוך שלושת האישומים נגדו בפרשת בזק-יס. לפי ישראל היום, הוא יישאר להתגונן בפרשת ההדלפה.",
+   "why": "פסיקה בפרשה ציבורית מרכזית, בעלת השלכות על ההליכים בפרשיות הקשורות.",
+   "change": "",
+   "next": "המשך ההליך באישום שנותר.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "אלוביץ'",
+    "פרשת בזק"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skxe112ygml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968164",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403196",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22156862",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "ayalon-right-wing-protest-dec27",
+   "title": "הממשלה מקדמת שילוב השב\"כ בהתמודדות עם אלימות בהפגנות; 149 שוטרים נפצעו",
+   "summary": "לפי ישראל היום, הממשלה מקדמת צעדים נגד ההתפרעויות בהפגנות, בהם הקמת צוות מיוחד, וגורם בממשלה העריך כי השב\"כ ייכנס בקרוב למעורבות. לפי ynet, המשטרה מסרה לכנסת כי 149 שוטרים נפצעו בהפגנות. לפי מעריב וישראל היום, חלק מהחשודים שוחררו למעצר בית.",
+   "why": "אלימות בהפגנות ושימוש בשב\"כ בהקשר אזרחי הם נושא מרכזי בשיח הציבורי.",
+   "change": "נתוני המשטרה לכנסת על 149 שוטרים פצועים, והממשלה מקדמת צוות מיוחד ושילוב השב\"כ.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "society",
+    "security"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הפגנות",
+    "המשטרה",
+    "שב\"כ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22154409",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1dl6qjzxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403038",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22157098",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-27",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "hagari-national-spokesperson",
+   "title": "דניאל הגרי מונה לדובר הלאומי וראש מערך ההסברה",
+   "summary": "לפי ynet, וואלה, מעריב וישראל היום, ראש הממשלה איזנקוט החליט למנות את תת-אלוף (במיל') דניאל הגרי, דובר צה\"ל לשעבר, לדובר הלאומי של ישראל ולראש מערך ההסברה.",
+   "why": "מינוי בכיר בתחום ההסברה הישראלית מול העולם.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "דניאל הגרי",
+    "איזנקוט"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/SyeuQTC11Xx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968058",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403002",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22153272",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "yoram-cohen-knesset-resignation",
+   "title": "יורם כהן מתפטר מהכנסת במסגרת החוק הנורווגי; שי פישר תיכנס במקומו",
+   "summary": "לפי ynet, וואלה, מעריב וישראל היום, יורם כהן ממפלגת ישר מתפטר מהכנסת במסגרת החוק הנורווגי, ובמקומו תיכנס שי פישר, שתהיה לפי הדיווחים חברת הכנסת הצעירה ביותר בתולדות ישראל.",
+   "why": "שינוי בהרכב הכנסת בעקבות מינוי חברי כנסת לתפקידי שרים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הכנסת",
+    "החוק הנורווגי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryjyv3kgml",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968171",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403218",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22157341",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "ariel-daycare-indictment",
+   "title": "כתב אישום נגד מטפלת נוספת במעון באריאל; נחשפו מאות מקרים נוספים",
+   "summary": "לפי ynet, וואלה, מעריב וישראל היום, הוגש כתב אישום נגד מטפלת רביעית בפרשת ההתעללות בפעוטות במעון באריאל. לפי ישראל היום נחשפו מאות מקרי פגיעה נוספים, ולפי וואלה מיוחסים לה חסימת נשימה של פעוט בעזרת בובה והתעללות בילד נוסף.",
+   "why": "פרשה ציבורית רחבה בנושא בטיחות ילדים במעונות.",
+   "change": "כתב אישום נגד מטפלת רביעית; לפי ישראל היום נחשפו מאות מקרים נוספים.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "law"
+   ],
+   "kind": "legal",
+   "entities": [
+    "מעון באריאל",
+    "התעללות בפעוטות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjoy2qjf7l",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968157",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403159",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22154054",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-11-08",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "public-transport-strike-threat",
+   "title": "ההסתדרות הלאומית מאיימת להשבית את התחבורה הציבורית ב-10 בינואר",
+   "summary": "לפי ynet, ההסתדרות הלאומית מאיימת להשבית את התחבורה הציבורית ב-10 בינואר. לפי ישראל היום, שרת התחבורה פועלת לבלום העלאת מחירי התחבורה הציבורית, שעלולה להגיע ל-10 שקלים.",
+   "why": "שביתה והעלאת מחירים ישפיעו על מיליוני נוסעים.",
+   "change": "",
+   "next": "משא ומתן לפני מועד השביתה המאוים.",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "economy",
+    "society"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "תחבורה ציבורית",
+    "ההסתדרות הלאומית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/b1sm3crbqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/transportation/article/22156065",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "dahiyeh-strikes-report-dec28",
+   "title": "על פי דיווחים בלבנון: שלוש תקיפות ישראליות בדאחייה; צה\"ל: \"לא מכירים\"",
+   "summary": "לפי דיווחים בלבנון שצוטטו בוואלה, מעריב, ישראל היום ו-ynet, בוצעו שלוש תקיפות ישראליות בדאחייה שבביירות, ותושבים פונו. לפי ynet, צה\"ל מסר שאינו מכיר את הדיווח.",
+   "why": "תקיפה בבירת לבנון תהווה הסלמה מול חיזבאללה.",
+   "change": "",
+   "next": "",
+   "status": "UNCONFIRMED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לבנון",
+    "חיזבאללה",
+    "דאחייה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r157bmkfqe",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968104",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403079",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22154508",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  },
+  {
+   "id": "kurdish-iranian-camp-drone-iraq",
+   "title": "על פי דיווח: רחפן נפץ תקף מחנה של ארגון אופוזיציה כורדי-איראני בעיראק",
+   "summary": "על פי דיווח שפורסם בוואלה וב-ynet, רחפן נפץ תקף מחנה של ארגון אופוזיציה כורדי-איראני בעיראק. לא פורסמו פרטים על התוקף או על נפגעים.",
+   "why": "חלק מהסלמה אזורית בעיראק מול איראן.",
+   "change": "",
+   "next": "",
+   "status": "UNCONFIRMED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "עיראק",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1lll60bql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968056",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-28",
+   "lastUpdated": "2026-12-28"
+  }
+ ],
+ "filtered_out": 274,
+ "note": ""
+}
