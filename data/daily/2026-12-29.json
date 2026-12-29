@@ -1,0 +1,495 @@
+{
+ "schema": 2,
+ "date": "2026-12-29",
+ "type": "daily",
+ "headline": "המשך התגובות העולמיות לתקיפה האמריקנית בקובה, הגשה מחודשת של כתב אישום נגד ח\"כ גוטליב, ומקרה כלבת חריג בהוד השרון.",
+ "events": [
+  {
+   "id": "us-warship-cuba",
+   "title": "תגובות בעולם לתקיפה האמריקנית בקובה; מועצת הביטחון תדון בנושא מחר",
+   "summary": "לפי וואלה, מזכ\"ל האו\"ם גינה את התקיפה האמריקנית בקובה וקבע כי היא הפרה של החוק הבינלאומי. לפי ynet, מועצת הביטחון תדון בתקיפה מחר. לפי ynet וישראל היום, סין, אוסטרליה וברזיל הביעו התנגדות, וטראמפ אמר כי אינו חושב שתקיפה נוספת בקובה נחוצה ואינו קובע דדליין.",
+   "why": "תקיפה אמריקנית ישירה בקובה מעוררת ויכוח בינלאומי ומשפיעה על מערך הלחצים האמריקני גם מול איראן.",
+   "change": "מאז אתמול: גינוי של מזכ\"ל האו\"ם, ביקורת ממדינות נוספות ובארה\"ב, וטראמפ אמר כי אין צורך בתקיפה נוספת.",
+   "next": "דיון במועצת הביטחון של האו\"ם מחר.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ארה\"ב",
+    "קובה",
+    "טראמפ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968263",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syas004gz7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22160333",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1nnkcefqx",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "gottlieb-indictment-refiled",
+   "title": "היועמ\"שית הגישה מחדש כתב אישום נגד ח\"כ טלי גוטליב",
+   "summary": "לפי וואלה, מעריב, ynet וישראל היום, היועצת המשפטית לממשלה הודיעה כי יוגש כתב אישום נגד ח\"כ טלי גוטליב, והוא הוגש מחדש. גוטליב הגיבה בחריפות נגד היועמ\"שית.",
+   "why": "הליך משפטי נגד חברת כנסת מכהנת, בין היועמ\"שית לבין הקואליציה.",
+   "change": "",
+   "next": "המשך ההליך בכנסת ובבית המשפט.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "politics"
+   ],
+   "kind": "legal",
+   "entities": [
+    "טלי גוטליב",
+    "היועמ\"שית"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968269",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403359",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/SJ6HQzxGmx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22161697",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "hasmonean-haredi-recruitment-peak",
+   "title": "צפי לשיא גיוס חרדים לחטיבת החשמונאים",
+   "summary": "לפי פרסום ראשון בישראל היום ובוואלה, חטיבת החשמונאים נערכת למחזור הגיוס הגדול בתולדותיה, וכל המפקדים (מ\"כים) במחזור יהיו חרדים. הנתונים לא אומתו בהודעה רשמית של צה\"ל בדיווחים שנבדקו.",
+   "why": "גיוס חרדים הוא נושא מרכזי בדיון הציבורי והביטחוני.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "society"
+   ],
+   "kind": "data",
+   "entities": [
+    "גיוס חרדים",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22160452",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22163380",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968346",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "knesset-deputy-speakers-fadc-expansion",
+   "title": "הכנסת אישרה סגני יו\"ר והגדלת ועדת החוץ והביטחון ל-19 חברים",
+   "summary": "לפי ynet, וואלה ומעריב, מליאת הכנסת אישרה את מינוי סגני יו\"ר הכנסת, בהם מירי רגב, יעקב ברדוגו ולימור סון הר מלך. בנפרד אושר להגדיל את ועדת החוץ והביטחון מ-17 ל-19 חברים.",
+   "why": "קביעת הרכבי מוסדות הכנסת בראשית הקדנציה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "הכנסת",
+    "ועדת החוץ והביטחון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1hlruez7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bk11uxdgfqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403437",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968315",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "ben-gvir-child-rights-committee",
+   "title": "בן גביר ימונה ליו\"ר הוועדה לזכויות הילד בכנסת",
+   "summary": "לפי וואלה וynet, איתמר בן גביר ימונה ליו\"ר הוועדה לזכויות הילד בכנסת. לפי ynet, אמר כי הוועדה תדון באלימות בהפגנות.",
+   "why": "מינוי יו\"ר ועדה בכנסת וקביעת סדר היום שלה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איתמר בן גביר",
+    "הכנסת"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968272",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkoh6wxzmg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "rabies-puppy-hod-hasharon",
+   "title": "גור כלבים נגוע בכלבת אותר בהוד השרון; 24 בני אדם נחשפו",
+   "summary": "לפי משרד הבריאות, כפי שדווח ב-ynet, גור נגוע בכלבת הובא מהשומרון ואומץ בהוד השרון. 24 בני אדם נחשפו אליו והופנו לטיפול רפואי. מעריב מגדיר זאת מקרה חריג.",
+   "why": "כלבת היא מחלה מסכנת חיים, ונחשפים לה נדרשים לטיפול מונע מיידי.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society"
+   ],
+   "kind": "event",
+   "entities": [
+    "כלבת",
+    "משרד הבריאות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/h1zrglxzme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968311",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/health/article/22162860",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403433",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "idf-underground-space-samaria",
+   "title": "צה\"ל חוקר חלל תת-קרקעי שנמצא בכפר פלסטיני בשומרון",
+   "summary": "לפי וואלה, מעריב, ynet וישראל היום, צה\"ל חוקר חלל תת-קרקעי שאותר בשטח בית מגורים בכפר פלסטיני בשומרון. לפי מעריב, יש חשד להימצאות תחמושת בחלל.",
+   "why": "ממצא ביטחוני ביהודה ושומרון שעשוי להעיד על הסתרת אמל\"ח.",
+   "change": "",
+   "next": "תוצאות החקירה של צה\"ל.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "צה\"ל",
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bj0977ef7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968285",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403380",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22162188",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "lapid-huckabee-meeting",
+   "title": "שר החוץ לפיד נפגש עם שגריר ארה\"ב האקבי לקראת ביקורו בוושינגטון",
+   "summary": "לפי וואלה ומעריב, שר החוץ יאיר לפיד נפגש עם שגריר ארה\"ב מייק האקבי, לראשונה מאז כניסתו לתפקיד, לקראת ביקור שר החוץ בארה\"ב.",
+   "why": "הכנה לביקור ראשון של שר החוץ בארה\"ב, על רקע המשבר מול איראן.",
+   "change": "",
+   "next": "ביקור שר החוץ בארה\"ב.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "לפיד",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968259",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403352",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "hormuz-unmanned-boat-centcom-dec29",
+   "title": "לטענת סנטקום: הושמד כלי שיט איראני בלתי מאויש במצר הורמוז",
+   "summary": "על פי הודעת פיקוד המרכז האמריקני (סנטקום), כפי שדווח בוואלה, מעריב וynet, כוחות ארה\"ב השמידו כלי שיט איראני בלתי מאויש שנחשד כי ניסה להניח מוקשים במצר הורמוז. הטענה היא של צד מעוניין, ולא התקבלה גרסה איראנית.",
+   "why": "ההתנהלות הימית במצר הורמוז משפיעה על אספקת האנרגיה העולמית.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "איראן",
+    "מצר הורמוז",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hyvfmdggxg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968316",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403441",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "hezbollah-assad-chemical-experts-nyt",
+   "title": "על פי ה\"ניו יורק טיימס\": חיזבאללה גייס מומחי נשק כימי של משטר אסד",
+   "summary": "על פי דיווח של ה\"ניו יורק טיימס\", כפי שצוטט בynet, בוואלה ובישראל היום, חיזבאללה גייס בסוריה מומחים לשעבר במערך הנשק הכימי של משטר אסד. לא נמצא אישור רשמי או מקור עצמאי נוסף.",
+   "why": "גיוס מומחי נשק כימי בידי חיזבאללה יהיה איום ביטחוני חמור על ישראל.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "נשק כימי",
+    "סוריה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1qe20xmqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968348",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22164061",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  },
+  {
+   "id": "qatari-gas-tanker-hormuz-dec29",
+   "title": "על פי דיווחים: מכלית גז קטארית נפגעה במצר הורמוז מגורם לא מזוהה",
+   "summary": "על פי דיווח בוואלה ובמעריב, מכלית להובלת גז קטארית נפגעה במצר הורמוז מטיל או מקליע של גורמים לא מזוהים. לא פורסמו פרטים על נפגעים, ואין הודעה רשמית על זהות התוקף.",
+   "why": "פגיעות בספנות באזור משפיעות על אספקת האנרגיה ועל המתיחות מול איראן.",
+   "change": "",
+   "next": "",
+   "status": "REPORTED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "economy"
+   ],
+   "kind": "event",
+   "entities": [
+    "מצר הורמוז",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968313",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403458",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-29",
+   "lastUpdated": "2026-12-29"
+  }
+ ],
+ "filtered_out": 49,
+ "note": ""
+}

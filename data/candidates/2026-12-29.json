@@ -2,26 +2,6 @@
  "date": "2026-12-29",
  "articles": [
   {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-   "time": "2026-12-28T01:58:20+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-   "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-   "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing ",
-   "time": "2026-12-28T06:40:12+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "מעריב",
    "outlet": "מעריב",
    "title": "צעיר בן כ-20 נפצע בינוני בתאונת דרכים בערערה",
@@ -3132,7 +3112,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-29T07:16:45.756823+00:00",
+ "updated": "2026-12-29T17:06:06.960117+00:00",
  "clusters": [
   {
    "id": "df02d490bd",
@@ -4589,54 +4569,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-29T00:11:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "54e7fa4358",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-28T01:58:20+00:00",
-   "lastSeen": "2026-12-28T01:58:20+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-     "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-28T01:58:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "621fe59684",
-   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-28T06:40:12+00:00",
-   "lastSeen": "2026-12-28T06:40:12+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-     "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-28T06:40:12+00:00"
     }
    ]
   },
@@ -9130,8 +9062,8 @@
   }
  ],
  "stats": {
-  "articles": 313,
-  "clusters": 220,
+  "articles": 311,
+  "clusters": 218,
   "multiSource": 24
  }
 }
