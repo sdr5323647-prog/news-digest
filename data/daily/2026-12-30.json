@@ -1,0 +1,574 @@
+{
+ "schema": 2,
+ "date": "2026-12-30",
+ "type": "daily",
+ "headline": "ראש המל\"ל נפגש עם ואנס על איראן, התפתחויות בפרשת קובה, והשבת שגריר ישראל באמירויות.",
+ "events": [
+  {
+   "id": "vance-alon-meeting-iran",
+   "title": "ראש המל\"ל ניצן אלון נפגש עם סגן הנשיא ואנס; לפי דיווחים טראמפ עדיין שוקל לתקוף באיראן",
+   "summary": "לפי מעריב, ראש המל\"ל ניצן אלון הגיע לארה\"ב, ולפי ישראל היום נפגש עם סגן הנשיא ואנס כשלוש שעות. לפי ynet וישראל היום, טראמפ עדיין שוקל לחדש את הלחימה באיראן. וואלה מצטט את טראמפ באומרו שאיראן \"נואשת להגיע להסכם\" ושהדמוקרטים מונעים אותו.",
+   "why": "תיאום בין ישראל לארה\"ב לפני החלטה אפשרית על חידוש הלחימה באיראן.",
+   "change": "",
+   "next": "החלטה אמריקנית אפשרית על חידוש התקיפות או על הסכם.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איראן",
+    "ארה\"ב",
+    "טראמפ",
+    "ניצן אלון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968483",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403696",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bk4wewzf7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171993",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "us-warship-cuba",
+   "title": "טראמפ: בוחנים אם הנשק שהושמד בקובה הגיע מאיראן; רוביו מנהל שיחות יומיות עם קובה",
+   "summary": "לפי וואלה ו-ynet, טראמפ אמר שבוחנים אם הנשק שהיה ברשות קובה הגיע מאיראן. לפי אל-ג'זירה, טראמפ אמר שהמזכיר רוביו מנהל שיחות יומיות עם גורמים בקובה אחרי התקיפות, וגרמניה הטילה ספק בחוקיות התקיפה.",
+   "why": "תקיפה אמריקנית בקובה מעוררת ויכוח בינלאומי ונקשרת למערך הלחצים מול איראן.",
+   "change": "מאז אתמול: טראמפ אמר שבוחנים קשר איראני לנשק בקובה ושרוביו בשיחות יומיות עם קובה; גרמניה הטילה ספק בחוקיות התקיפה.",
+   "next": "המשך הדיפלומטיה בין וושינגטון להוואנה.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "world",
+    "israel_world"
+   ],
+   "kind": "event",
+   "entities": [
+    "ארה\"ב",
+    "קובה",
+    "טראמפ",
+    "איראן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968523",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rk3cc6bgqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "lapid-recall-ambassador-uae",
+   "title": "בהוראת שר החוץ לפיד: שגריר ישראל באמירויות יוסי שלי יוחזר ארצה",
+   "summary": "לפי ynet וישראל היום, שר החוץ יאיר לפיד הורה להחזיר ארצה את שגריר ישראל באמירויות, יוסי שלי. וואלה מדווח שכהונתו תיבחן.",
+   "why": "שינוי בצמרת הדיפלומטית מול מדינת מפרץ מרכזית.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "politics",
+    "israel_world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "לפיד",
+    "האמירויות"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjkvadmzme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22176126",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968651",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "vat-no-increase",
+   "title": "שרת האוצר: העלאת המע\"מ לא על הפרק",
+   "summary": "לפי ynet, מעריב, וואלה וישראל היום, שרת האוצר לירן אבישר בן חורין החליטה שלא תהיה העלאת מע\"מ.",
+   "why": "משפיע על מחירים ועל תכנון תקציבי של משקי בית ועסקים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "economy",
+    "politics"
+   ],
+   "kind": "decision",
+   "entities": [
+    "משרד האוצר",
+    "תקציב המדינה",
+    "יוקר המחיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkuofrwg7g",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403668",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22169147",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "idf-gaza-five-hamas-dec30",
+   "title": "צה\"ל: חמישה מחבלי חמאס חוסלו בעזה בשבועות האחרונים, בהם אחד שפשט על ניר יצחק",
+   "summary": "לפי הודעת צה\"ל כפי שדווחה ב-ynet, וואלה ומעריב, חמישה פעילי חמאס חוסלו בשבועות האחרונים, בהם מחבל שהשתתף בפשיטה על ניר יצחק ב-7 באוקטובר. בנפרד, צה\"ל מסר שחוסל מחבל שחצה את הקו הצהוב והתקרב ללוחמים בצפון הרצועה.",
+   "why": "המשך הפעילות הצבאית בעזה למרות הפסקת האש.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חמאס",
+    "עזה",
+    "צה\"ל",
+    "7 באוקטובר"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry0ywlzm7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403688",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968484",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/syvva9wzqg",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "eisenkot-zini-meeting",
+   "title": "רה\"מ איזנקוט נפגש עם ראש השב\"כ זיני: \"יש לי אמון בראש השב\"כ\"",
+   "summary": "לפי ynet, מעריב, וואלה וישראל היום, ראש הממשלה איזנקוט ביקר במטה השב\"כ ואמר לראש השב\"כ זיני שיש לו אמון בו ושהציפייה מהארגון היא לממלכתיות.",
+   "why": "יחסי ראש הממשלה והשב\"כ משפיעים על הטיפול באלימות פוליטית ובביטחון.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "security"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "שב\"כ"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjwtuwbmqx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1403712",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968497",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "police-knesset-protests-hearing",
+   "title": "דיון חסוי בכנסת: המשטרה ביקשה לחקור 132 חשודים בהסתה במחאות הימין",
+   "summary": "לפי ynet וואלה, במשטרה ביקשו לפתוח 132 חקירות הסתה בעקבות ההפגנות. לפי ישראל היום, בדיון חסוי בכנסת מסרה המשטרה שלא זוהתה אלימות מאורגנת בהפגנות הימין. הפרטים מבוססים על דיווחי התקשורת מהדיון.",
+   "why": "קשור לוויכוח הציבורי על אלימות במחאות ועל אכיפה.",
+   "change": "מאז הדיווחים הקודמים: נתוני המשטרה על בקשות לחקירות הסתה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "law",
+    "society"
+   ],
+   "kind": "data",
+   "entities": [
+    "הפגנות",
+    "משטרת ישראל",
+    "אלימות פוליטית",
+    "הכנסת"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/hybokszzqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968687",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/local/article/22177426",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "barkat-judges-committee-candidacy",
+   "title": "ניר ברקת הגיש מועמדות לוועדה לבחירת שופטים",
+   "summary": "לפי ynet, וואלה וישראל היום, ח\"כ ניר ברקת הגיש מועמדות לוועדה לבחירת שופטים. לפי ישראל היום, זה קורה על רקע לחץ להדחתו מהליכוד.",
+   "why": "הרכב הוועדה משפיע על מינוי שופטים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "law"
+   ],
+   "kind": "decision",
+   "entities": [
+    "ועדה לבחירת שופטים",
+    "הליכוד",
+    "ניר ברקת"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/sjaaq2mgql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968694",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22178036",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "fuel-price-jan1",
+   "title": "מחיר הדלק יעלה בחצות ל-7.77 שקלים לליטר",
+   "summary": "לפי ynet וואלה, מחיר ליטר בנזין יעלה בחצות (ליל חמישי) ל-7.77 שקלים.",
+   "why": "משפיע ישירות על יוקר המחיה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "economy"
+   ],
+   "kind": "data",
+   "entities": [
+    "יוקר המחיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rybewwmzqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968628",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "eisenkot-national-security-concept",
+   "title": "איזנקוט: אציג תוך 140 יום תפיסת ביטחון לאומי חדשה; מטרות המלחמה טרם נסגרו",
+   "summary": "לפי ynet וואלה, ראש הממשלה איזנקוט אמר שיציג בעוד 140 יום תפיסת ביטחון לאומי חדשה, ושמטרות המלחמה טרם נסגרו.",
+   "why": "קובע כיוון לתפיסת הביטחון ולמדיניות הלחימה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איזנקוט",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/r1rxshggme",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968697",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "lebanon-bus-strike-dec30",
+   "title": "צה\"ל טוען: תקף משלוח אמל\"ח של חיזבאללה בצפון לבנון; על פי דיווחים הוא נשא לוחית רישוי סורית",
+   "summary": "על פי הודעת צה\"ל, כפי שדווח ב-ynet, בוואלה ובישראל היום, תקף צה\"ל משלוח אמצעי לחימה של חיזבאללה בצפון לבנון. על פי דיווחים, כטב\"ם תקף אוטובוס, ולפי ynet הוא נשא לוחית רישוי סורית. אין אישור עצמאי לתוכן המשלוח.",
+   "why": "הרחבת התקיפות בלבנון.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "חיזבאללה",
+    "לבנון",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skqoo9zgql",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22176946",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968677",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "iran-scientists-car-blast-report",
+   "title": "איראן מאשימה: ישראל עומדת מאחורי חיסול מדען ליד טהרן",
+   "summary": "לטענת איראן, כפי שדווח בוואלה, ynet וישראל היום, ישראל התנקשה במדען הפרויקט הכימי בפיצוץ רכב ליד טהרן. לא פורסם אישור ישראלי או ראיה עצמאית.",
+   "why": "האשמה איראנית עלולה להצדיק תגובה.",
+   "change": "האשמה איראנית רשמית נגד ישראל.",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world"
+   ],
+   "kind": "statement",
+   "entities": [
+    "איראן",
+    "נשק כימי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968640",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryiatwfmmg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22175447",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-20",
+   "lastUpdated": "2026-12-30"
+  },
+  {
+   "id": "houthi-saudi-mokha-dec29",
+   "title": "לפי החות'ים: עשרות נהרגו בתקיפות סעודיות בנמל מוקה; החות'ים טוענים לתקיפת אתרי אנרגיה סעודיים",
+   "summary": "על פי דיווח של ה-NYT, החות'ים טוענים שעשרות נהרגו בתקיפות סעודיות בעיר הנמל מוקה. על פי אל-ג'זירה, החות'ים טענו לתקיפת אתרי אנרגיה סעודיים והזהירו נמלים בים האדום. הטענות לא אומתו באופן עצמאי.",
+   "why": "הסלמה בין סעודיה לחות'ים משפיעה על הים האדום.",
+   "change": "",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "החות'ים",
+    "סעודיה",
+    "תימן"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-30"
+  }
+ ],
+ "filtered_out": 30,
+ "note": ""
+}
