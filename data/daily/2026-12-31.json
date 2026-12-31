@@ -1,0 +1,429 @@
+{
+ "schema": 2,
+ "date": "2026-12-31",
+ "type": "daily",
+ "headline": "טראמפ דן בתקיפה באיראן, מנדט יוניפי\"ל בלבנון מסתיים וקבינט הפשיעה יוקם ביום ראשון.",
+ "events": [
+  {
+   "id": "trump-iran-strike-deliberation-dec31",
+   "title": "טראמפ כינס דיון בכיר על איראן; על פי דיווחים נבחנת תקיפה, ובהם באתר \"הר המכוש\"",
+   "summary": "על פי דיווח של CBS, כפי שהובא בכלי התקשורת בישראל, כינס הנשיא טראמפ דיון ביטחוני בדרג הבכיר ביותר בנושא איראן. על פי דיווחים בישראל היום וב-ynet, נבחנות \"פעולות לחימה נרחבות\" והר המכוש הוזכר כיעד אפשרי לתקיפה. הדיון הסתיים, ולא פורסמה החלטה. מחירי הנפט זינקו בעקבות הדיווחים.",
+   "why": "תקיפה אמריקנית באיראן עלולה להצית מחדש את המערכה האזורית ולהשפיע ישירות על ישראל ועל שווקי האנרגיה.",
+   "change": "אחרי פגישת ואנס–אלון אתמול, הנשיא כינס דיון בכיר; הדיון הסתיים ללא החלטה שפורסמה.",
+   "next": "מעקב אחר החלטה אמריקנית ותגובה איראנית.",
+   "status": "REPORTED",
+   "importance": 5,
+   "categories": [
+    "security",
+    "israel_world",
+    "economy"
+   ],
+   "kind": "negotiation",
+   "entities": [
+    "איראן",
+    "טראמפ",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bjfk11ymgxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22180486",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968736",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404114",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "south-syria-shooting-dec31",
+   "title": "ירי חמושים לעבר כוחות צה\"ל בדרום סוריה; אין נפגעים, הכוחות חידשו סריקות",
+   "summary": "צה\"ל אישר שחמושים ירו לעבר לוחמים במרחב האבטחה בדרום סוריה, וחילופי אש התפתחו ללא נפגעים בכוחות. על פי הדיווחים זו הפעם השנייה השבוע שנורה ירי לעבר הכוחות, מסוקי קרב הוקפצו וצה\"ל התגבר בכוחות וחידש סריקות באזור.",
+   "why": "ירי חוזר על כוחות בסוריה מעיד על חיכוך ביטחוני מתמשך ברמת הגולן ובדרום סוריה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "security"
+   ],
+   "kind": "event",
+   "entities": [
+    "סוריה",
+    "צה\"ל"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rk0h1jxf7x",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22179752",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404104",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968747",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 4,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "unifil-withdrawal-approved",
+   "title": "מנדט יוניפי\"ל בלבנון מסתיים הלילה; הכוח יפורק עד סוף 2027",
+   "summary": "על פי ישראל היום ומעריב, המנדט של כוח האו\"ם בדרום לבנון מסתיים הלילה. מזכ\"ל האו\"ם מסר שיוניפי\"ל מסיימת את תפקידה ותפורק עד סוף 2027.",
+   "why": "סיום נוכחות כוח האו\"ם בדרום לבנון משנה את המסגרת הביטחונית לאורך הגבול הצפוני.",
+   "change": "המנדט מסתיים בפועל הלילה, לאחר שהאישור לפירוק פורסם ב-19 בדצמבר.",
+   "next": "פירוק הכוח לאורך 2027.",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "security",
+    "israel_world",
+    "world"
+   ],
+   "kind": "decision",
+   "entities": [
+    "לבנון",
+    "יוניפי\"ל",
+    "האו\"ם"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22179553",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404145",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-19",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "flydubai-copilot-trial",
+   "title": "טייס משנה של פליידובאי יועמד לדין באמירויות באשמת חטיפה וטרור",
+   "summary": "על פי BBC ו-NYT, טייס המשנה החשוד בתקיפה בטיסה לתל אביב יועמד לדין באיחוד האמירויות באישומי חטיפה וטרור.",
+   "why": "ההליך המשפטי נוגע לפרשה שהחריפה את היחסים בין ישראל לאמירויות.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 4,
+   "categories": [
+    "law",
+    "israel_world",
+    "security"
+   ],
+   "kind": "legal",
+   "entities": [
+    "איחוד האמירויות",
+    "פליידובאי"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "NYT",
+     "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "amit-jewish-terror-detention-call",
+   "title": "נשיא העליון עמית לשב\"כ: להפעיל חוק המאבק בטרור ומעצרים מנהליים נגד טרור יהודי ביו\"ש",
+   "summary": "נשיא בית המשפט העליון יצחק עמית קרא לשב\"כ להשתמש בחוק המאבק בטרור ובמעצרים מנהליים נגד פורעים יהודים ביהודה ושומרון, ואמר שהתנכלות לפלסטינים היא טרור.",
+   "why": "פנייה בלתי רגילה של נשיא העליון בנושא אכיפה נגד אלימות מתנחלים.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "law",
+    "security",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "הטרור היהודי",
+    "השב\"כ",
+    "יהודה ושומרון"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ry3po6gmxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/law/article/22179315",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404099",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "crime-cabinet-launch",
+   "title": "קבינט הפשיעה בראשות איזנקוט יוקם ביום ראשון",
+   "summary": "על פי הודעת יאיר גולן, כפי שדווח ב-ynet, בוואלה ובישראל היום, קבינט הפשיעה יוקם ביום ראשון בראשות ראש הממשלה איזנקוט.",
+   "why": "צעד ממשלתי בנושא הפשיעה, שהיה בין נושאי המחאה הציבורית.",
+   "change": "",
+   "next": "הקבינט אמור להתכנס לראשונה ביום ראשון.",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "politics",
+    "society"
+   ],
+   "kind": "decision",
+   "entities": [
+    "איזנקוט",
+    "קבינט הפשיעה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/s1kv00pxg7e",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22180611",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968748",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "us-warship-cuba",
+   "title": "ארה\"ב קראה לאזרחיה בקובה לשקול לעזוב",
+   "summary": "שגרירות ארה\"ב בהוואנה קראה לאמריקנים השוהים בקובה לשקול לעזוב אותה, כך דווח במעריב וב-ynet.",
+   "why": "אזהרה חריגה על רקע המתיחות בין וושינגטון להוואנה.",
+   "change": "הוצאה אזהרת נסיעה חריגה לאזרחים אמריקנים בקובה.",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "world",
+    "security"
+   ],
+   "kind": "statement",
+   "entities": [
+    "קובה",
+    "ארה\"ב"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjn11ciqfqg",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "מעריב",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404168",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-26",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "israeli-arab-racism-beitar-herzog",
+   "title": "הנשיא הרצוג גינה גזענות כלפי אזרחים ערבים; ח\"כים ערבים התלוננו לפיפ\"א על קריאות גזעניות בבית\"ר",
+   "summary": "על פי Al Jazeera ו-Guardian, נשיא המדינה גינה התקפות גזעניות על אזרחים ערבים, וחברי כנסת ערבים הגישו תלונה לפיפ\"א על קריאות גזעניות במשחק של בית\"ר ירושלים.",
+   "why": "נוגע לחברה הישראלית ולמעמדה הבינלאומי של הליגה.",
+   "change": "",
+   "next": "",
+   "status": "VERIFIED",
+   "importance": 3,
+   "categories": [
+    "society",
+    "politics"
+   ],
+   "kind": "statement",
+   "entities": [
+    "גזענות",
+    "האזרחים הערבים"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-31",
+   "lastUpdated": "2026-12-31"
+  }
+ ],
+ "unverified": [
+  {
+   "id": "lebanon-bus-strike-dec30",
+   "title": "צבא לבנון סותר את צה\"ל: לא היו אמצעי לחימה באוטובוס שהותקף בטריפולי",
+   "summary": "צה\"ל טען שתקף משלוח אמצעי לחימה של חיזבאללה בצפון לבנון. על פי ynet ווואלה, צבא לבנון מסר שלא נמצא נשק באוטובוס שהותקף באזור טריפולי. על פי דיווח בלבנון, שני סורים שנמלטו מהאוטובוס נעצרו. אין אישור עצמאי לאף גרסה.",
+   "why": "סתירה בין הצבא לצד הלבנוני בנוגע לתקיפה בעומק לבנון.",
+   "change": "צבא לבנון מכחיש את טענת צה\"ל על נשק באוטובוס.",
+   "next": "",
+   "status": "CONFLICTING",
+   "importance": 4,
+   "categories": [
+    "security"
+   ],
+   "kind": "dispute",
+   "entities": [
+    "לבנון",
+    "חיזבאללה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/bkjbvaffxl",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "וואלה",
+     "url": "https://www.walla.co.il/news/breaking-news/383968714",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/skqoo9zgql",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 3,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-31"
+  },
+  {
+   "id": "houthi-saudi-mokha-dec29",
+   "title": "על פי סעודיה: יורט טיל בליסטי של החות'ים לעבר ריאד",
+   "summary": "על פי דיווח ב-ynet, סעודיה מסרה שיירטה טיל בליסטי ששיגרו החות'ים לעבר ריאד, ובעיר נשמעו הדי פיצוצים לאחר שהחות'ים פרסמו \"התרעת פינוי\". הדיווח מתבסס על הודעות הצדדים ולא אומת באופן עצמאי.",
+   "why": "הסלמה בין החות'ים לסעודיה, ממשיכה מגמת ימים אחרונים.",
+   "change": "טיל נוסף לעבר ריאד יורט, לפי סעודיה.",
+   "next": "",
+   "status": "CLAIM",
+   "importance": 4,
+   "categories": [
+    "security",
+    "world"
+   ],
+   "kind": "event",
+   "entities": [
+    "החות'ים",
+    "סעודיה"
+   ],
+   "noise": [],
+   "sources": [
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/ryr7hxmzxx",
+     "tier": 2,
+     "type": "reporting"
+    },
+    {
+     "name": "ynet",
+     "url": "https://www.ynet.co.il/news/article/rjyiggqgxe",
+     "tier": 2,
+     "type": "reporting"
+    }
+   ],
+   "sourceCount": 2,
+   "firstSeen": "2026-12-30",
+   "lastUpdated": "2026-12-31"
+  }
+ ],
+ "filtered_out": 200,
+ "note": ""
+}

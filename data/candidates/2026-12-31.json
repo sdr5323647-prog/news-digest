@@ -2,26 +2,6 @@
  "date": "2026-12-31",
  "articles": [
   {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Lebanon’s video game developers on a quest to remake their country",
-   "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-   "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in th",
-   "time": "2026-12-30T05:00:11+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
-   "summary": "It spelled disaster for the rich and powerful – but for peasant farmers, traders and artisans, the bronze age collapse offered a new beginning In the eighth year of his reign, dated by the best scholarly guess to 1177BCE, the Egyptian pharaoh Ramesses III repelled coordinated attacks on his kingdom ",
-   "time": "2026-12-30T06:00:14+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "BBC",
    "outlet": "BBC",
    "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
@@ -3052,7 +3032,7 @@
    "type": "reporting"
   }
  ],
- "updated": "2026-12-31T06:35:25.770254+00:00",
+ "updated": "2026-12-31T17:06:05.017195+00:00",
  "clusters": [
   {
    "id": "e61b564ccf",
@@ -4448,54 +4428,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2026-12-31T05:52:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "386320aef8",
-   "title": "Lebanon’s video game developers on a quest to remake their country",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-30T05:00:11+00:00",
-   "lastSeen": "2026-12-30T05:00:11+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Lebanon’s video game developers on a quest to remake their country",
-     "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-30T05:00:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "56ac321370",
-   "title": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-30T06:00:14+00:00",
-   "lastSeen": "2026-12-30T06:00:14+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-30T06:00:14+00:00"
     }
    ]
   },
@@ -9037,8 +8969,8 @@
   }
  ],
  "stats": {
-  "articles": 305,
-  "clusters": 221,
+  "articles": 303,
+  "clusters": 219,
   "multiSource": 25
  }
 }
