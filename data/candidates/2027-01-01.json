@@ -4,46 +4,6 @@
   {
    "source": "Guardian",
    "outlet": "Guardian",
-   "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-   "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antag",
-   "time": "2026-12-31T05:00:40+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-   "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-   "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsio",
-   "time": "2026-12-31T05:00:42+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
-   "summary": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too late Foolish Donald Trump is belatedly learning the perils of presidential overreach. Desperate attempts by the US leader and h",
-   "time": "2026-12-31T07:00:43+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
-   "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-   "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
-   "summary": "Pegah Ahangarani marks the failed uprisings since 1979 with five poignant moments from her own life and family – up to the anticlimactic ‘freedom’ of her current life in the UK UK-based Iranian actor turned film-maker Pegah Ahangarani has directed a poignant, personal documentary; it is accompanied ",
-   "time": "2026-12-31T07:00:46+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "Guardian",
-   "outlet": "Guardian",
    "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
    "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
    "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acce",
@@ -2912,10 +2872,10 @@
    "type": "reporting"
   }
  ],
- "updated": "2027-01-01T07:04:03.843078+00:00",
+ "updated": "2027-01-01T17:06:07.072782+00:00",
  "clusters": [
   {
-   "id": "be472458df",
+   "id": "422bd13d4d",
    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
    "sourceCount": 4,
    "outlets": [
@@ -2926,19 +2886,11 @@
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 8,
+   "reportingCount": 7,
    "opinionOnly": false,
-   "firstSeen": "2026-12-31T05:00:40+00:00",
+   "firstSeen": "2026-12-31T11:43:09+00:00",
    "lastSeen": "2027-01-01T00:16:17+00:00",
    "articles": [
-    {
-     "source": "Guardian",
-     "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-31T05:00:40+00:00"
-    },
     {
      "source": "Guardian",
      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
@@ -4409,78 +4361,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T05:59:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7205cbc5c8",
-   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-31T05:00:42+00:00",
-   "lastSeen": "2026-12-31T05:00:42+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-     "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-31T05:00:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "80cd919421",
-   "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-31T07:00:43+00:00",
-   "lastSeen": "2026-12-31T07:00:43+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-31T07:00:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "49ccf107e0",
-   "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-   "sourceCount": 1,
-   "outlets": [
-    "Guardian"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2026-12-31T07:00:46+00:00",
-   "lastSeen": "2026-12-31T07:00:46+00:00",
-   "articles": [
-    {
-     "source": "Guardian",
-     "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-     "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2026-12-31T07:00:46+00:00"
     }
    ]
   },
@@ -8598,8 +8478,8 @@
   }
  ],
  "stats": {
-  "articles": 291,
-  "clusters": 209,
+  "articles": 287,
+  "clusters": 206,
   "multiSource": 28
  }
 }
