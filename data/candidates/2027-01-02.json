@@ -2,36 +2,6 @@
  "date": "2027-01-02",
  "articles": [
   {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-   "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-   "time": "2026-12-31T18:14:49+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-   "time": "2026-12-31T20:51:03+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
-   "source": "NYT",
-   "outlet": "NYT",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-   "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-   "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-   "time": "2026-12-31T21:06:10+00:00",
-   "tier": 2,
-   "type": "reporting"
-  },
-  {
    "source": "וואלה",
    "outlet": "וואלה",
    "title": "צה\"ל עצר חשודים בפעילות טרור במספר מוקדים ביהודה ושומרון",
@@ -1942,6 +1912,16 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+   "time": "2027-01-01T23:32:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "NYT",
    "outlet": "NYT",
    "title": "Trump officials wrote to Iran in December seeking direct talks.",
@@ -1968,6 +1948,16 @@
    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
    "summary": "",
    "time": "2027-01-01T23:37:23+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+   "time": "2027-01-01T23:37:25+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2012,6 +2002,16 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "אין לימודים, אין התקהלויות: הנחיות פיקוד העורף המלאות בעקבות המתקפה באיראן",
+   "url": "https://www.israelhayom.co.il/news/defense/article/22192262",
+   "summary": "כל הארץ עברה למדרג פעילות הכרחית לפחות עד יום ראשון ב-20:00, ורק מקומות עבודה המשתייכים למשק החיוני יוכלו לפעול • תשע תחנות של הרכבת הקלה בגוש דן נפתחו לשימוש כמרחבים מוגנים • אין לצאת מהמרחב המוגן ללא הנחיה מפורשת, גם בחלוף עשר דקות מקבלת ההתרעה",
+   "time": "2027-01-01T23:39:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "דיווח בלבנון על תקיפות בדרום המדינה",
@@ -2028,6 +2028,16 @@
    "url": "https://www.maariv.co.il/breaking-news/article-1404765",
    "summary": "",
    "time": "2027-01-01T23:41:34+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "time": "2027-01-01T23:42:40+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2062,12 +2072,42 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "טראמפ: \"אם איראן תתקוף תשתיות אנרגיה - כלכלתה תושמד\"",
+   "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192264",
+   "summary": "נשיא ארצות הברית התייחס לפתיחת מבצע \"ברית אמת\" באיראן והזהיר את טהרן מפני הרחבת מעגל האש • \"איראן התנהלה בעזות מצח - חמינאי החמיץ הזדמנו תלהסכם הוגן ושוויוני\", אמר הנשיא",
+   "time": "2027-01-01T23:46:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "בלומברג: אחרי פינוי שגרירות בריטניה בטהרן, ברנהאם כינס בכירים בממשלתו",
    "url": "https://www.ynet.co.il/news/article/b115c9smql",
    "summary": "",
    "time": "2027-01-01T23:52:07+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Video shows the aftermath of blasts in Mashhad.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+   "summary": "",
+   "time": "2027-01-01T23:52:30+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "השמיים נסגרו: המטוסים מפונים מישראל, הטיסות מבוטלות",
+   "url": "https://www.israelhayom.co.il/travel/aviation/article/22192307",
+   "summary": "רשות שדות התעופה הודיעה על הקפאת הפעילות האזרחית בכל נמלי התעופה בישראל • חברות התעופה נערכות להוצאת המטוסים מהארץ ללא נוסעים • משרד התיירות הפעיל שני חמ\"לים וארקיע הודיעה על ביטול טיסותיה עד שעות הערב",
+   "time": "2027-01-01T23:53:53+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2082,12 +2122,72 @@
    "type": "reporting"
   },
   {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+   "summary": "",
+   "time": "2027-01-01T23:56:29+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+   "summary": "The president noted “increasingly brazen conduct” by Tehran in explaining the U.S. initiative.",
+   "time": "2027-01-01T23:59:17+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "summary": "The US and Israel have launched air attacks on Iran, prompting Iranian retaliation against targets across region.",
+   "time": "2027-01-02T00:00:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "גבר נפצע קשה בתאונה ליד חורה, 3 נוספים במצב בינוני-קל",
    "url": "https://www.ynet.co.il/news/article/hyv0xsrfmg",
    "summary": "",
    "time": "2027-01-02T00:00:13+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+   "summary": "",
+   "time": "2027-01-02T00:04:17+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הרבה מעבר לגרעין: המטרות שמאחורי המתקפה באיראן",
+   "url": "https://www.israelhayom.co.il/news/geopolitics/article/22192339",
+   "summary": "גורמים דיפלומטיים: המבצע נועד להחליש משמעותית את המשטר ולשנות את תמונת המצב בתוך איראן • המידע המודיעיני שהתקבל בשבועות האחרונים הצביע על הצורך במניעת מתקפה איראנית • טראמפ החליט לצאת למבצע בהסכמת איזנקוט, למרות התנגדותם של ואנס וחלק מיועציו",
+   "time": "2027-01-02T00:10:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+   "summary": "",
+   "time": "2027-01-02T00:17:37+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2102,6 +2202,76 @@
    "type": "reporting"
   },
   {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "time": "2027-01-02T00:24:43+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
+   "url": "https://www.israelhayom.co.il/news/geopolitics/article/22192396",
+   "summary": "ראש הממשלה אמר כי איראן האיצה בחודשים האחרונים את מאמציה להתחמש ביכולות גרעיניות וביכולות להשמדה המונית, וכי הדרך הדיפלומטית מוצתה בשלב זה • איזנקוט הזהיר כי המבצע המשותף עם ארה\"ב עשוי להימשך זמן רב, והעביר מסר לאויבי ישראל: \"אל תחזרו על טעויות העבר ואל תטעו בנו\"",
+   "time": "2027-01-02T00:29:38+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Guardian",
+   "outlet": "Guardian",
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major op",
+   "time": "2027-01-02T00:30:16+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "מנכ\"ל ארקיע לעובדים: \"נערכים להשבתה של מספר ימים לא מבוטל\"",
+   "url": "https://www.israelhayom.co.il/travel/aviation/article/22192428",
+   "summary": "במכתב פנימי שהועבר לעובדי חברת התעופה, חושף המנכ\"ל עוז ברלוביץ' את הערכת המצב בחברה בעקבות סגירת המרחב האווירי • צוותי החירום פועלים לשמירה על צי המטוסים ולמתן מענה לנוסעים",
+   "time": "2027-01-02T00:34:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "summary": "",
+   "time": "2027-01-02T00:34:37+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Blasts reported in Dubai.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+   "summary": "",
+   "time": "2027-01-02T00:36:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iran’s military says it has launched a ‘crushing’ response.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "summary": "",
+   "time": "2027-01-02T00:36:35+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "דיווח סעודי: הפיצוץ באיראן - ניסיון התנקשות נגד בכיר",
@@ -2112,12 +2282,42 @@
    "type": "reporting"
   },
   {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iran has closed its airspace.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
+   "summary": "",
+   "time": "2027-01-02T00:40:59+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "דיווחים באיראן: מערכות הגנה אווירית הופעלו בטהרן",
    "url": "https://www.ynet.co.il/news/article/bkavoihf7l",
    "summary": "",
    "time": "2027-01-02T00:41:05+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "דיווח ב\"ניו יורק טיימס\": מטרת התקיפה במשהד - הבונקר של חמינאי",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192458",
+   "summary": "שלושה מקורות איראניים מסרו ל\"ניו יורק טיימס\" כי הבונקר שבו שהו מוג'תבא חמינאי ואחמד וחידי בעיר משהד הותקף במסגרת המבצע המשותף • לפי הדיווח, בטהרן הותקפו גם בתיהם של ארבעה מבכירי המשטר, בהם סגן הנשיא הראשון ויו\"ר הפרלמנט • בשלב זה לא ידוע מה עלה בגורלם",
+   "time": "2027-01-02T00:46:24+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "time": "2027-01-02T00:55:24+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2152,12 +2352,32 @@
    "type": "reporting"
   },
   {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iran has closed its airspace.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+   "summary": "",
+   "time": "2027-01-02T01:01:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "נט\"ל וער\"ן מתגברות את קווי הסיוע",
    "url": "https://www.ynet.co.il/news/article/bkytlnbgme",
    "summary": "",
    "time": "2027-01-02T01:04:27+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "California hit by flash floods on New Year’s Day",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "time": "2027-01-02T01:07:09+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2172,6 +2392,26 @@
    "type": "reporting"
   },
   {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "10 טון חומר נפץ: זה היעד שהותקף ב\"אם כל הפצצות\" | התיעוד מהמטוס והמשמעות",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+   "summary": "פיקוד המרכז האמריקני אישר כי הפצצה הוטלה על אי איראני ששימש את משמרות המהפכה לאיום על מדינות האזור ועל ספינות הסחר במצר הורמוז • מדובר באחת הפצצות הקונבנציונליות החזקות בעולם, שהופעלה לראשונה נגד דאעש באפגניסטן ב-2017",
+   "time": "2027-01-02T01:08:34+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "summary": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
+   "time": "2027-01-02T01:10:45+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "נסגר המרחב האווירי של ישראל",
@@ -2182,12 +2422,32 @@
    "type": "reporting"
   },
   {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "summary": "",
+   "time": "2027-01-02T01:12:38+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "הנחיות פיקוד העורף: בלי פעילות חינוכית או התקהלויות",
    "url": "https://www.ynet.co.il/news/article/hkd873bmxl",
    "summary": "",
    "time": "2027-01-02T01:15:56+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "בעקבות המתקפה באיראן: בוטלו משחקי המחזור בליגת העל",
+   "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22192517",
+   "summary": "ההתאחדות לכדורגל עדכנה את המועדונים כי המשחקים לא יתקיימו במועדם בשל המצב הביטחוני • גם הדרבי התל אביבי והמפגש בין מכבי חיפה לקריית שמונה נדחו • בנוסף, משחקי הליגות הנמוכות והנוער בוטלו",
+   "time": "2027-01-02T01:16:10+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2232,12 +2492,52 @@
    "type": "reporting"
   },
   {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "גורם מערבי לוואלה: ארה\"ב תקפה את הר המכוש באיראן",
+   "url": "https://www.walla.co.il/news/breaking-news/383969049",
+   "summary": "גורם מערבי מסר לוואלה כי ארצות הברית תקפה את אתר הגרעין החשוד בהר המכוש שבאיראן, במסגרת המערכה המשותפת עם ישראל. בשלב זה לא נמסרו פרטים נוספים על היקף התקיפה או תוצאותיה.",
+   "time": "2027-01-02T01:22:54+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "חזרת משחקי היורוליג לישראל נמצאת בסכנת ביטול",
+   "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22192561",
+   "summary": "בעקבות ההסלמה עם איראן, חזרת המשחקים האירופים לארץ שתוכננה לקרות בשבועות הקרובים צפויה להתבטל",
+   "time": "2027-01-02T01:23:59+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "אזעקות בשפלה ובאזור ירושלים",
    "url": "https://www.ynet.co.il/news/article/hysqs2rgxe",
    "summary": "",
    "time": "2027-01-02T01:24:32+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "summary": "",
+   "time": "2027-01-02T01:25:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Guardian",
+   "outlet": "Guardian",
+   "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+   "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+   "summary": "Donald Trump announced strikes against Iran, marking a return to major operations after a months-long lull in the conflict Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict The US and Israel launched joint strikes against Iran in the early ",
+   "time": "2027-01-02T01:26:08+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2252,12 +2552,62 @@
    "type": "reporting"
   },
   {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "בכיר אמריקני אישר לוואלה: ישראל ניסתה לחסל את מוג'תבא חמינאי",
+   "url": "https://www.walla.co.il/news/breaking-news/383969050",
+   "summary": "בכיר אמריקני אישר לוואלה כי ישראל ניסתה לחסל את המנהיג העליון של איראן, מוג'תבא חמינאי, במסגרת התקיפות נגד בכירי המשטר.",
+   "time": "2027-01-02T01:28:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "time": "2027-01-02T01:29:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "גורמי ביטחון: נערכים ל-24 שעות עצימות במיוחד",
+   "url": "https://www.walla.co.il/news/breaking-news/383969051",
+   "summary": "גורמי ביטחון מסרו כי עד כה שוגרו לעבר ישראל עשרות טילים, והדיווחים על פגיעות הם של שברי יירוט. הרמטכ\"ל הורה על תגבור נרחב של הכוחות בכל הגזרות, הכולל עשרות אלפי חיילים, בדגש על פיקוד הצפון, לצד תגבור חיל האוויר, חיל הים ואמ\"ן. גורם ביטחוני אישר כי עד כה לא נרשם ירי מעזה, לבנון, תימן או סוריה. במקביל",
+   "time": "2027-01-02T01:29:44+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "time": "2027-01-02T01:30:16+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
    "source": "ynet",
    "outlet": "ynet",
    "title": "אזעקות ללא הפסקה בגוש דן ואזורים נוספים",
    "url": "https://www.ynet.co.il/news/article/sk9cunrgxx",
    "summary": "",
    "time": "2027-01-02T01:30:20+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "צה\"ל נערך למלחמה רב-זירתית: עשרות גדודים של פיקוד העורף נפרסו ברחבי הארץ",
+   "url": "https://www.walla.co.il/news/breaking-news/383969052",
+   "summary": "בהתאם להערכת המצב, צה\"ל מתגבר כוחות בפיקודים הצפוניים, המרכזיים והדרומיים, לצד תגבור חיל האוויר, חיל הים ומערכי האש. בגבול לבנון תוגברו כוחות, ואוגדות 91 ו-36 פרוסות בהגנה קדמית בדרום לבנון ובסוריה. בנוסף, עשרות גדודי חילוץ והצלה של פיקוד העורף נפרסו ברחבי הארץ. בצה\"ל מסרו כי הצבא ערוך לתרחישים שוני",
+   "time": "2027-01-02T01:30:35+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2278,6 +2628,26 @@
    "url": "https://www.ynet.co.il/news/article/sybqd2sm7l",
    "summary": "",
    "time": "2027-01-02T01:33:00+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "מחפשים מה לראות בממ\"ד? זה מה שקורה היום בטלוויזיה",
+   "url": "https://www.israelhayom.co.il/culture/tv/article/22185313",
+   "summary": "על רקע מבצע \"ברית אמת\" והשינויים הצפויים בלוחות השידורים, \"דקסטר: התחייה\" מסיימת עונה, \"משפחת סימפסון\" יוצאת לפגרת החורף ו\"בת של מי את?\" אמורה להגיע לפרק האחרון • גם \"הצהובות\" ושאר מה שמתוכנן לעלות היום (שבת) בטלוויזיה בישראל, בכפוף להתפתחויות",
+   "time": "2027-01-02T01:34:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "summary": "",
+   "time": "2027-01-02T01:35:29+00:00",
    "tier": 2,
    "type": "reporting"
   },
@@ -2310,255 +2680,1256 @@
    "time": "2027-01-02T01:40:20+02:00",
    "tier": 2,
    "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iran is under a nearly total internet blackout.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+   "summary": "",
+   "time": "2027-01-02T01:40:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "חשש לפיגועים בטווח המיידי: המל\"ל באזהרה לישראלים בחו\"ל",
+   "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22192646",
+   "summary": "בעקבות מבצע \"ברית אמת\", במטה לביטחון לאומי מזהירים מפני ניסיונות לפגוע בישראלים וביהודים ברחבי העולם כבר בטווח הזמן המיידי • בארבע מדינות מומלץ להימנע משהייה שאינה חיונית • ומה נדרשים לעשות הישראלים שטיסתם חזרה לארץ מתוכננת לימים הקרובים",
+   "time": "2027-01-02T01:42:59+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+   "summary": "",
+   "time": "2027-01-02T01:47:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "summary": "",
+   "time": "2027-01-02T01:48:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Democrats threaten to withhold funding over war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "summary": "",
+   "time": "2027-01-02T01:49:13+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Jordan says it is facing a missile attack.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "summary": "",
+   "time": "2027-01-02T01:49:29+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "summary": "",
+   "time": "2027-01-02T01:50:07+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Saudi Arabia urges de-escalation.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "summary": "",
+   "time": "2027-01-02T01:50:24+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+   "summary": "",
+   "time": "2027-01-02T01:50:43+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+   "summary": "",
+   "time": "2027-01-02T01:51:09+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "summary": "",
+   "time": "2027-01-02T01:52:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+   "summary": "",
+   "time": "2027-01-02T01:53:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "טראמפ: המערכה רחוקה מאוד מסיום ותימשך ככל שיידרש",
+   "url": "https://www.walla.co.il/news/breaking-news/383969053",
+   "summary": "נשיא ארצות הברית דונלד טראמפ אמר בריאיון לפוקס ניוז כי המערכה הצבאית נגד איראן רחוקה מאוד מסיום, וכי היא תימשך זמן רב ככל שיידרש. \"המערכה רחוקה מאוד מסיום. היא תימשך זמן רב, ככל שיידרש\", אמר. לכל הפרטים לחצו כאן",
+   "time": "2027-01-02T01:53:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "\"טראמפ יצא משליטה\": האם הדמוקרטים יצליחו לסכל את המלחמה באיראן?",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192625",
+   "summary": "בכירי מפלגת השמאל בוושינגטון כבר נערכו למהלך שנועד להביא לסיום המעורבות האמריקנית במערכה • בבית הלבן הגיבו בזעם: \"מעדיפים לתמוך בטרוריסטים אסלאמיסטים צמאי דם על פני ארצות הברית של אמריקה\"",
+   "time": "2027-01-02T01:53:35+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Police and bomb disposal teams scour sites in Israel.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+   "summary": "",
+   "time": "2027-01-02T01:53:42+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הפנים המוכרות מהמלחמה חוזרות: דניאל הגרי מונה הלילה לדובר הלאומי",
+   "url": "https://www.israelhayom.co.il/news/politics/article/22192700",
+   "summary": "השרים אישרו במשאל טלפוני את מינויו של הגרי לדובר הלאומי ולראש מערך ההסברה, ואת קובי הבר למנכ\"ל משרד רה\"מ • השניים נכנסים לתפקיד מיד • איזנקוט: \"המשטר האיראני האיץ את מאמציו להתחמש ביכולות להשמדה המונית, זה מצב שאסור לנו לקבל\"",
+   "time": "2027-01-02T01:53:52+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+   "summary": "",
+   "time": "2027-01-02T01:54:07+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Khanna calls for impeachment articles against Trump.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+   "summary": "",
+   "time": "2027-01-02T01:54:29+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+   "summary": "",
+   "time": "2027-01-02T01:55:04+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "מבצע \"ברית אמת\" נגד איראן: המל\"ל מזהיר מפני פגיעה בישראלים בחו\"ל",
+   "url": "https://www.israelhayom.co.il/news/defense/article/22192704",
+   "summary": "במטה לביטחון לאומי מזהירים מפני עלייה מיידית באיום על יעדים ישראליים ויהודיים ברחבי העולם • הציבור נקרא להימנע מנסיעות ל-4 מדינות, מטיסות מעבר (קונקשנים) באיחוד האמירויות ומפרסום מיקום בזמן אמת ברשתות החברתיות • אחד החששות: מתקפות כטב\"מים במדינות סביב איראן • אלו ההנחיות המעודכנות",
+   "time": "2027-01-02T01:56:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "רמב\"ם החל בהפעלת בית החולים התת-קרקעי הממוגן",
+   "url": "https://www.walla.co.il/news/breaking-news/383969055",
+   "summary": "המרכז הרפואי רמב\"ם החל בהעברת מחלקות לבית החולים התת-קרקעי הממוגן, במסגרת ההיערכות למצב החירום. בשלב הראשון יועברו המחלקות לקומה מינוס 3, בהתאם לתוכנית ירידה שתורגלה מראש. במקביל, צוותי בית החולים מתקינים מערכות חירום בתחומי המחשוב, התקשורת, הסניטציה והמיזוג, בסיוע פיקוד העורף.",
+   "time": "2027-01-02T02:02:18+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+   "time": "2027-01-02T02:06:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+   "time": "2027-01-02T02:08:44+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "טראמפ מאיים: \"זה רחוק מסיום, סביר מאוד שנתקוף בהר המכוש\"",
+   "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+   "summary": "הנשיא האמריקני טען כי עוצמת המתקפה הייתה כפולה מזו של מבצע \"זעם אפי\", והבהיר כי התקיפות יימשכו ככל שיידרש • מפציצי ה-B-2 ערוכים להמראה במידת הצורך • טראמפ העריך כי אתר הר המכוש יותקף לפני תום המערכה",
+   "time": "2027-01-02T02:10:10+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "66 אלף תיירים בישראל: משרד התיירות נערך להוצאתם מהארץ",
+   "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
+   "summary": "בעקבות סגירת המרחב האווירי, משרד התיירות נערך להפעלת מערך הסעות לתיירים למעברי הגבול היבשתיים • במקביל, מלונות ברחבי הארץ ערוכים לקליטת תושבים שיידרשו להתפנות מבתיהם • אלו מעברי הגבול שפתוחים ליציאה מישראל",
+   "time": "2027-01-02T02:21:38+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "תקיפות בעיראק - המונים נמלטים מדרום לבנון: העולם הערבי חושש מהסלמת המלחמה באיראן",
+   "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192750",
+   "summary": "ראש ממשלת לבנון נוואף סלאם פרסם הלילה מסר לארגון הטרור חיזבאללה וקרא לו שלא להיגרר לפעולה נגד ישראל • בעיראק הותקפו כמה מטרות של המיליציות הפרו איראניות ברחבי המדינה",
+   "time": "2027-01-02T02:21:43+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Guardian",
+   "outlet": "Guardian",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-fo",
+   "time": "2027-01-02T02:24:40+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "טראמפ: הסיכוי שחמינאי חוסל עומד על 50-50, אולי 70-30",
+   "url": "https://www.walla.co.il/news/breaking-news/383969058",
+   "summary": "נשיא ארצות הברית דונלד טראמפ אמר בשיחה עם הניו יורק טיימס כי ארצות הברית תקפה מתחם שבו, לפי ההערכות, התקיימה פגישה בהשתתפות המנהיג העליון של איראן מוג'תבא חמינאי ומפקד משמרות המהפכה. לדבריו, הסיכוי ששניהם חוסלו עומד על \"50-50, אולי 70-30\". טראמפ הוסיף כי ייתכן שהתשובה תתברר בתוך 24 עד 48 שעות, ואמר:",
+   "time": "2027-01-02T02:40:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "ליברמן: \"נגמר זמן הדיבורים - הגיע זמן המעשים\"",
+   "url": "https://www.walla.co.il/news/breaking-news/383969059",
+   "summary": "שר הביטחון וממלא מקום ראש הממשלה אביגדור ליברמן אמר בהצהרה עם פתיחת מבצע \"ברית אמת\" כי צה\"ל וצבא ארצות הברית פועלים יחד להסרת האיום הקיומי מעל ישראל. לדבריו, מערכת הביטחון נערכה למערכה במשך חודשים ויש לה את היכולות ואורך הנשימה להשלמת המשימה. ליברמן הזהיר כי הימים הקרובים יהיו מאתגרים וקרא לציבור לה",
+   "time": "2027-01-02T02:40:23+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "ישראייר נערכת לטיסות חילוץ ומאפשרת ביטול טיסות ללא קנס",
+   "url": "https://www.israelhayom.co.il/travel/aviation/article/22192833",
+   "summary": "בעקבות סגירת המרחב האווירי של ישראל, חברת התעופה מפרסמת מדיניות ביטולים מקלה לטיסות עד 10 בינואר והטבות מיוחדות לחיילים • טיסות החילוץ יהיו פתוחות גם ללקוחות חברות תעופה אחרות • כל הפרטים",
+   "time": "2027-01-02T02:43:09+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "time": "2027-01-02T02:43:38+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Trump Declassifies Sensitive Intelligence on Iran",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+   "summary": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+   "time": "2027-01-02T02:44:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "time": "2027-01-02T02:47:19+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Congressional leaders were briefed before the attacks.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+   "summary": "",
+   "time": "2027-01-02T02:49:40+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "משרדי החינוך והרווחה פתחו חמ\"לי חירום והפעילו מוקדי סיוע",
+   "url": "https://www.walla.co.il/news/breaking-news/383969061",
+   "summary": "משרד החינוך ביטל את הטיולים ופעילויות החוץ והורה לפנימיות ולכפרי הנוער להיערך לכניסה למרחבים מוגנים. מוקד הסיוע הרגשי של המשרד יפעל 24/7 במספר 6312*. במקביל, משרד הרווחה תגבר את מוקד 118, הפועל סביב השעון, וכן את המענה לאנשים עם מוגבלות שמיעה בהודעת טקסט או בוואטסאפ במספר 050-2270118.",
+   "time": "2027-01-02T03:01:24+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "summary": "",
+   "time": "2027-01-02T03:11:08+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "summary": "",
+   "time": "2027-01-02T03:12:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "נצלו את השמש: אחרי שבת אביבית - הגשם והקור עומדים לחזור",
+   "url": "https://www.israelhayom.co.il/weather/article/22192136",
+   "summary": "בתחילת השבוע יהיו הטמפרטורות גבוהות מהרגיל לעונה, אך בצפון צפויות רוחות מזרחיות חזקות וייתכן אובך • ביום רביעי, לפי המודלים, יחל לרדת גשם בצפון ולאורך החוף, שיתפשט בהמשך לשאר חלקי הארץ • ביום חמישי צפוי שלג בחרמון",
+   "time": "2027-01-02T03:17:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Blasts are reported across Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+   "summary": "",
+   "time": "2027-01-02T03:22:28+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "summary": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "time": "2027-01-02T03:37:19+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Guardian",
+   "outlet": "Guardian",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "summary": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of ",
+   "time": "2027-01-02T03:52:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+   "time": "2027-01-02T03:52:07+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "מערכת הבריאות במתכונת חירום: מה בוטל, מה ממשיך לפעול ולאן פונים?",
+   "url": "https://www.israelhayom.co.il/health/article/22192900",
+   "summary": "בתי החולים מעבירים מטופלים למתחמים ממוגנים, מפסיקים טיפולים שאינם דחופים ומשחררים מטופלים שאינם זקוקים להמשך אשפוז • משרד הבריאות קורא לציבור לפנות לקופות החולים במקרים שאינם דחופים, אך מדגיש: במקרה חירום רפואי אין לדחות את הפנייה לטיפול",
+   "time": "2027-01-02T03:53:22+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "איראן: מתקן הגרעין בפורדו הותקף",
+   "url": "https://www.walla.co.il/news/breaking-news/383969066",
+   "summary": "הארגון לאנרגיה אטומית של איראן הודיע כי מתקן הגרעין בפורדו הותקף בתקיפות הישראליות-אמריקניות. לדבריו, לא נשקפת סכנה של זיהום רדיואקטיבי באזור.",
+   "time": "2027-01-02T04:01:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "בכיר אמריקני: איראן פיתחה יכולות נשק כימי וביולוגי",
+   "url": "https://www.walla.co.il/news/breaking-news/383969067",
+   "summary": "בכיר אמריקני מסר כי מטרות המערכה הן השמדת היכולות הגרעיניות והבלתי קונבנציונליות של איראן ופירוק התעשייה הביטחונית שלה. לדבריו, המבצע יימשך עד שטראמפ יקבע כי מטרותיו הושגו, ולטענתו לאיראן לא נותרו מטוסים, כלי שיט או מערכות הגנה אווירית.",
+   "time": "2027-01-02T04:01:42+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "חיל האוויר תוקף אתרי שיגור באיראן",
+   "url": "https://www.walla.co.il/news/breaking-news/383969068",
+   "summary": "חיל האוויר ממשיך לתקוף אתרי שיגור באיראן ופועל להשגת עליונות אווירית בדרך לטהראן. הטייסים פועלים באזורים רוויי טילי קרקע-אוויר במטרה להסיר איומים ולהשמיד משגרים לפני שיספיקו לשגר לעבר ישראל.",
+   "time": "2027-01-02T04:02:22+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+   "time": "2027-01-02T04:03:12+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הבכיר הראשון שחוסל: \"השהיד החי\" שהתנגד לכל פשרה | זו המטרה האפשרית",
+   "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
+   "summary": "סעיד ג'לילי איבד את רגלו במלחמת איראן-עיראק, ניהל את המו\"מ על הגרעין והפך לגדול המתנגדים להסכם • הוא הפסיד לפזשכיאן בבחירות, אבל נשאר נציגו של המנהיג העליון בלב קבלת ההחלטות • לפנות בוקר נהרג, ייתכן ועם אשתו ובנו • גורלו של חמינאי עדיין לא ידוע",
+   "time": "2027-01-02T04:03:23+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "יו\"ר הפרלמנט האיראני: \"ננקום את דמם של אחינו\"",
+   "url": "https://www.walla.co.il/news/breaking-news/383969069",
+   "summary": "יו\"ר הפרלמנט האיראני מוחמד באקר קאליבאף איים לפגוע באויבי איראן ובבעלי בריתם באזור ומעבר לו. לדבריו, איראן תפעל ללא הגבלה ותנקום את מותם של אנשיה. עוד כתב כי העם האיראני מאוחד ויגן על מולדתו עד נשימתו האחרונה.",
+   "time": "2027-01-02T04:18:57+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "summary": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+   "time": "2027-01-02T04:35:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "גורמי ביטחון: החל גל שלישי של תקיפות ב״מדיניות אדומה״",
+   "url": "https://www.walla.co.il/news/breaking-news/383969071",
+   "summary": "גורמי ביטחון מסרו כי החל גל שלישי של תקיפות במרחבים רוויי טילי קרקע-אוויר, שבהם נדרשים טייסי חיל האוויר לפעול כדי להשמיד מערכי שיגור. לדבריהם, מדובר בשלב רגיש ומסוכן במיוחד, בפעם השלישית לאחר מבצעי ״עם כלביא״ ו״שאגת הארי״.",
+   "time": "2027-01-02T04:36:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "הלימודים מושבתים, הבגרויות בסכנה: מה צפוי לתלמידים בימים הקרובים?",
+   "url": "https://www.israelhayom.co.il/news/education/article/22193012",
+   "summary": "ביום ראשון לא יתקיימו לימודים ברחבי הארץ, וגם החוגים והטיולים מבוטלים • טרם הוכרעה שאלת המעבר ללמידה מרחוק, ובהמשך ייתכן שהתלמידים ישובו ללמוד בקפסולות • ביום שני אמורה להתקיים הבגרות בעברית, ובשבוע שלאחר מכן הבגרות במתמטיקה",
+   "time": "2027-01-02T04:37:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "צה\"ל מגייס גדודי חילוץ; היערכות למבצע החזרת ישראלים מחו\"ל",
+   "url": "https://www.walla.co.il/news/breaking-news/383969073",
+   "summary": "לדברי גורמי צבא, החל גיוס גדודי חילוץ ברחבי הארץ. במקביל נמשך פינוי נתב\"ג, לאחר שאלפי נוסעים נותרו בשדה בעקבות ביטול הטיסות, ולצורך כך הועמדו עשרות אוטובוסים, מוניות וכלי רכב. מפקדת אלון ומשרד התחבורה נערכים למבצע \"חזרה בטוחה\" להשבת עשרות אלפי ישראלים השוהים בחו\"ל, אך ההחלטה הסופית טרם התקבלה בממשלה",
+   "time": "2027-01-02T04:58:02+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "משמרות המהפכה אוסרים על עגינת מכליות נפט במפרץ הפרסי ומאיימים בתקיפות",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404806",
+   "summary": "",
+   "time": "2027-01-02T05:01:24+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "צה\"ל פתח בגל תקיפות נגד מערך הטילים ומערכות ההגנה באיראן",
+   "url": "https://www.walla.co.il/news/breaking-news/383969074",
+   "summary": "דובר צה\"ל הודיע כי הצבא החל בגל תקיפות נגד מערך הטילים הבליסטיים ומערכות ההגנה של המשטר האיראני.",
+   "time": "2027-01-02T05:01:54+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "צה\"ל פתח בגל תקיפות נגד מערך הטילים הבליסטיים של איראן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404807",
+   "summary": "",
+   "time": "2027-01-02T05:02:34+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "summary": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "time": "2027-01-02T05:03:33+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "summary": "",
+   "time": "2027-01-02T05:08:25+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "מזכיר המועצה העליונה לביטחון לאומי באיראן: \"ננחית מכה קשה - לא יהיה דומה לשום דבר\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404809",
+   "summary": "",
+   "time": "2027-01-02T05:15:26+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "דיווח: כמעט כל רשתות האינטרנט האחרונות באיראן מנותקות על ידי המשטר",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404812",
+   "summary": "",
+   "time": "2027-01-02T05:23:04+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "נטע ברזילי בחוץ: ישראל סופגת מכה במצעד האירוויזיון",
+   "url": "https://www.israelhayom.co.il/forreal/global/article/22193071",
+   "summary": "אחרי ארבע שנים רצופות בחמישייה הראשונה של האירוויזיון, נציגי ישראל רושמים ירידות חדות במצעד החובבים השנתי. יובל רפאל צנחה ב-235 מקומות, נועם בתן רחוק מהצמרת ודווקא עפרה חזה מצליחה להפתיע",
+   "time": "2027-01-02T05:23:45+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "איראן מדווחת: 13 בני אדם נהרגו ויותר מ-20 נפצעו בתקיפות בפארס",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404814",
+   "summary": "",
+   "time": "2027-01-02T05:27:30+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "איראן: 13 הרוגים ויותר מ-20 פצועים בתקיפות בפארס",
+   "url": "https://www.walla.co.il/news/breaking-news/383969077",
+   "summary": "סגן מושל מחוז פארס שבאיראן מסר היום (שבת) לסוכנות הידיעות אירנ\"א כי 13 בני אדם נהרגו ויותר מ-20 נפצעו בתקיפות ישראל וארצות הברית במחוז.",
+   "time": "2027-01-02T05:27:45+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "זוהו שיגורים מאיראן - אזעקות צפויות במרכז הארץ ובשומרון",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404815",
+   "summary": "",
+   "time": "2027-01-02T05:28:53+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "השיגורים מאיראן - אזעקות צפויות גם בצפון הארץ",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404816",
+   "summary": "",
+   "time": "2027-01-02T05:31:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "שיגורים מאיראן לעבר המרכז, השפלה, הצפון ומפרץ חיפה",
+   "url": "https://www.walla.co.il/news/breaking-news/383969078",
+   "summary": "צה\"ל זיהה לפני זמן קצר שיגורי טילים מאיראן לעבר המרכז, השפלה, הצפון, מפרץ חיפה, לכיש וירושלים. מערכות ההגנה פועלות ליירוטם, ופיקוד העורף הנחה את הציבור להיכנס למרחבים המוגנים עם קבלת ההתרעה ולשהות בהם עד להנחיה מפורשת.",
+   "time": "2027-01-02T05:31:47+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "משמרות המהפכה טוענות: תקפנו מכ\"מים ומתקנים באיחוד האמירויות",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404817",
+   "summary": "",
+   "time": "2027-01-02T05:32:19+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אזעקות במרכז הארץ ובשפלה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404818",
+   "summary": "",
+   "time": "2027-01-02T05:32:41+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "מטח נוסף מאיראן, אזעקות צפויות גם בצפון, ים המלח, העוטף וירושלים",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404819",
+   "summary": "",
+   "time": "2027-01-02T05:35:54+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אזעקות באזור חיפה, ירושלים והמרכז",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404820",
+   "summary": "",
+   "time": "2027-01-02T05:37:01+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+   "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+   "time": "2027-01-02T05:37:43+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "התרעה מקדימה - זוהו שיגורים לאזור הנגב",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404821",
+   "summary": "",
+   "time": "2027-01-02T05:39:06+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אזעקות נשמעו באזור באר שבע והשומרון",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404822",
+   "summary": "",
+   "time": "2027-01-02T05:42:26+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "אזעקות בשומרון ובגוש דן",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404823",
+   "summary": "",
+   "time": "2027-01-02T05:43:01+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+   "time": "2027-01-02T05:47:36+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "איפה שרו האחיות קלינשטיין יחד לפני \"הכוכב הבא\"?",
+   "url": "https://www.israelhayom.co.il/forreal/localy/article/22193101",
+   "summary": "נועם סיפרה שהיא ומשי חיכו להזדמנות מיוחדת כדי להופיע יחד על במה. חזרנו יותר משלוש שנים לאחור ומצאנו ביצוע משותף שלהן לקהל קצת יותר צעיר. הרבה יותר צעיר",
+   "time": "2027-01-02T05:51:14+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "דובר הבית הלבן: איראן תכננה להתנקש בטראמפ ובבכירי הממשל",
+   "url": "https://www.walla.co.il/news/breaking-news/383969080",
+   "summary": "דובר הבית הלבן, מייק וולץ, ששימש עד לפני יומיים שגריר ארצות הברית באו״ם, מסר הלילה כי לפי המודיעין האמריקני, משמרות המהפכה הרחיבו את מזימות ההתנקשות בנשיא טראמפ, בבני משפחתו, בסגן הנשיא, בשרי הממשל, בבכירי הצבא ובחברי הקונגרס. לדברי וולץ, המזימות נגד טראמפ כללו גם כוונה להשתמש בנשק כימי קטלני. ״לעול",
+   "time": "2027-01-02T05:53:20+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ישראל היום",
+   "outlet": "ישראל היום",
+   "title": "איום אווירי בקפריסין: תושבי לימסול נקראו לתפוס מחסה",
+   "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
+   "summary": "הודעת חירום שנשלחה לטלפונים הניידים של תושבי העיר הורתה להם להישאר בבתיהם ולהתרחק מחלונות • ההתרעה הוסרה כעבור 17 דקות, אך הרשויות לא מסרו מה היה מקור האיום • סמוך לעיר שוכן בסיס חיל האוויר הבריטי אקרוטירי, שכבר הותקף במערכה הקודמת מול איראן",
+   "time": "2027-01-02T05:57:00+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "בהמשך לאזעקות - במד\"א ציינו כי אין דיווחים חריגים",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404824",
+   "summary": "",
+   "time": "2027-01-02T05:57:13+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "איראן: ישראל וארה\"ב תקפו מכרה נחושת ומפעל טיטניום",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404825",
+   "summary": "",
+   "time": "2027-01-02T05:57:32+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+   "time": "2027-01-02T05:59:33+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Al Jazeera",
+   "outlet": "Al Jazeera",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+   "time": "2027-01-02T06:01:19+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "דונלד טראמפ מסביר את היציאה למבצע נגד איראן: \"רצונם העז הוא להרוג את כולנו\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404826",
+   "summary": "",
+   "time": "2027-01-02T06:02:26+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "Guardian",
+   "outlet": "Guardian",
+   "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+   "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after laun",
+   "time": "2027-01-02T06:02:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "איתיחד איירוויז: בעקבות המצב, חלק מהשירותים בוטלו",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404827",
+   "summary": "",
+   "time": "2027-01-02T06:04:17+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "בעקבות פתיחת מבצע \"ברית אמת\": ליברמן יכנס את פורום העורף להערכת מצב",
+   "url": "https://www.walla.co.il/news/breaking-news/383969082",
+   "summary": "שר הביטחון וממלא מקום ראש הממשלה אביגדור ליברמן יכנס בקרוב (שבת) את פורום העורף להערכת מצב ולהיערכות להתפתחויות בלחימה במסגרת מבצע \"ברית אמת\". בדיון ישתתפו בכירי מערכת הביטחון, שרים ומנכ\"לי משרדי הממשלה ויו\"ר מרכז השלטון המקומי.",
+   "time": "2027-01-02T06:05:39+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
+   "url": "https://www.walla.co.il/news/breaking-news/383969083",
+   "summary": "סעודיה יירטה שני טילים בליסטיים איראניים ששוגרו לעבר העיר אל-ח'רג', כך דיווחה הבוקר (שבת) סוכנות הידיעות הממלכתית במדינה.",
+   "time": "2027-01-02T06:09:05+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "NYT",
+   "outlet": "NYT",
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "time": "2027-01-02T06:14:05+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "הרמטכ\"ל קיים הערכת מצב משותפת עם מפקד סנטקום - על תוכניות ליממה הקרובה",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404829",
+   "summary": "",
+   "time": "2027-01-02T06:14:31+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "לאחר לילה של תקיפות עצימות: הרמטכ\"ל ומפקד סנטקום קיימו הערכת מצב",
+   "url": "https://www.walla.co.il/news/breaking-news/383969084",
+   "summary": "הרמטכ\"ל, רב-אלוף אייל זמיר, קיים הבוקר (שבת) הערכת מצב משותפת עם מפקד סנטקום, שבמהלכה סקרו השניים את מהלך הפתיחה של המערכה וסיכמו את המשך הפעילות המשותפת של שני הצבאות נגד המשטר האיראני ביממה הקרובה. בהערכת המצב עלה כי מתחילת המערכה שוגרו עשרות טילים לעבר ישראל, וכי מערכות ההגנה האווירית הצליחו לייר",
+   "time": "2027-01-02T06:18:11+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "סבא\"א: פנינו לאיראן לקבלת מידע על בטיחות מתקני הגרעין שהותקפו",
+   "url": "https://www.walla.co.il/news/breaking-news/383969085",
+   "summary": "הסוכנות הבינלאומית לאנרגיה אטומית (סבא\"א) הודיעה הבוקר (שבת) כי פנתה לרשויות באיראן לקבלת מידע על בטיחותם ואבטחתם של מתקני הגרעין, אך טרם קיבלה תשובה. בסוכנות ציינו כי הם עוקבים מקרוב אחר המצב והתייחסו להודעת הארגון האיראני לאנרגיה אטומית על תקיפת מתקן הגרעין בפורדו, שלפיה אין סכנה לזיהום רדיואקטיבי",
+   "time": "2027-01-02T06:22:46+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "וואלה",
+   "outlet": "וואלה",
+   "title": "מד\"א: 108 נפצעו קל בדרכם למרחב המוגן מתחילת המערכה",
+   "url": "https://www.walla.co.il/news/breaking-news/383969086",
+   "summary": "במד\"א עדכנו הבוקר (שבת) כי מתחילת המערכה נפצעו 108 בני אדם באורח קל בדרכם למרחב המוגן, מהם 67 פונו לבתי החולים. לא דווח על נפגעים כתוצאה מנפילות או משברי יירוט. במד\"א קוראים לציבור להגיע ולתרום דם החל מהשעה 10:00 במוקדים המפורטים באתר הארגון.",
+   "time": "2027-01-02T06:31:18+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "מעריב",
+   "outlet": "מעריב",
+   "title": "השר לביטחון פנים קיים הערכת מצב עם המשטרה, שב\"ס וכב\"ה: \"מבינים את גודל השעה\"",
+   "url": "https://www.maariv.co.il/breaking-news/article-1404831",
+   "summary": "",
+   "time": "2027-01-02T06:33:13+00:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "צה\"ל: התחלנו בגל תקיפות נגד מערך הטילים הבליסטיים ומערכות ההגנה באיראן",
+   "url": "https://www.ynet.co.il/news/article/bkilfw8m7g",
+   "summary": "",
+   "time": "2027-01-02T07:02:32+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דובאי: הרוג משברי יירוט שפגעו בבניין",
+   "url": "https://www.ynet.co.il/news/article/s1rysgufmx",
+   "summary": "",
+   "time": "2027-01-02T07:02:38+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "איראן מאיימת על כל נמלי הנפט במפרץ: \"מי שיאפשר עגינה - יהיה מטרה לגיטימית\"",
+   "url": "https://www.ynet.co.il/news/article/rk5qsblm7e",
+   "summary": "",
+   "time": "2027-01-02T07:05:53+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "בכיר איראני: \"ננחית על האויב מכה שההיסטוריה לא ראתה כמותה\"",
+   "url": "https://www.ynet.co.il/news/article/r1nbrbufmx",
+   "summary": "",
+   "time": "2027-01-02T07:10:34+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דיווח: הגישה לאינטרנט באיראן נותקה כמעט לחלוטין",
+   "url": "https://www.ynet.co.il/news/article/hkcuzbimxl",
+   "summary": "",
+   "time": "2027-01-02T07:10:38+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "תושבים בקפריסין קיבלו התרעה על \"איום ביטחוני\"",
+   "url": "https://www.ynet.co.il/news/article/sy6wvblfmg",
+   "summary": "",
+   "time": "2027-01-02T07:13:56+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דיווח באיראן: 3 הרוגים בתקיפה אמריקנית-ישראלית בעיר ראג'",
+   "url": "https://www.ynet.co.il/news/article/hyz0pw8gxg",
+   "summary": "",
+   "time": "2027-01-02T07:16:52+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "התרעה באיחוד האמירויות",
+   "url": "https://www.ynet.co.il/news/article/sy0d00118zmg",
+   "summary": "",
+   "time": "2027-01-02T07:20:09+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "זוהו שיגורים מאיראן למרכז הארץ",
+   "url": "https://www.ynet.co.il/news/article/sy00m8buzxl",
+   "summary": "",
+   "time": "2027-01-02T07:28:41+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "אזעקות במרכז, זוהו שיגורים גם לצפון",
+   "url": "https://www.ynet.co.il/news/article/ry6zhwlmme",
+   "summary": "",
+   "time": "2027-01-02T07:34:10+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "זוהו שיגורים לרחבי הארץ",
+   "url": "https://www.ynet.co.il/news/article/rk1p2wigqx",
+   "summary": "",
+   "time": "2027-01-02T07:35:39+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "אזעקות בצפון, ירושלים ובנגב",
+   "url": "https://www.ynet.co.il/news/article/ryyhh11ufxx",
+   "summary": "",
+   "time": "2027-01-02T07:37:07+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "זוהו שיגורים לאזור ים המלח והערבה",
+   "url": "https://www.ynet.co.il/news/article/sjxvawugxl",
+   "summary": "",
+   "time": "2027-01-02T07:39:40+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "אזעקות באזורים נרחבים בארץ",
+   "url": "https://www.ynet.co.il/news/article/skxwkwufme",
+   "summary": "",
+   "time": "2027-01-02T07:43:43+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "הממשלה תתכנס ב-11:30",
+   "url": "https://www.ynet.co.il/news/article/skrrawlmmg",
+   "summary": "",
+   "time": "2027-01-02T07:46:09+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "אזעקות בצפון",
+   "url": "https://www.ynet.co.il/news/article/bjxvyfugmg",
+   "summary": "",
+   "time": "2027-01-02T07:47:31+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "פיקוד העורף: הסתיים האירוע בעוטף עזה ובלכיש",
+   "url": "https://www.ynet.co.il/news/article/sybk1muz7e",
+   "summary": "",
+   "time": "2027-01-02T07:48:59+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "פיקוד העורף: הסתיים האירוע באזור ירושלים",
+   "url": "https://www.ynet.co.il/news/article/ry2dlm8gxg",
+   "summary": "",
+   "time": "2027-01-02T07:52:12+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "פיקוד העורף עדכן כי הסתיים האירוע ברחבי הארץ",
+   "url": "https://www.ynet.co.il/news/article/by7irzimqg",
+   "summary": "",
+   "time": "2027-01-02T07:54:37+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "מד\"א: לא דווח על נפגעים, למעט אנשים שנחבלו בדרך למרחב מוגן",
+   "url": "https://www.ynet.co.il/news/article/h1llbglgxx",
+   "summary": "",
+   "time": "2027-01-02T07:56:46+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "משרד החינוך עדכן שעבר למתכונת חירום: בוטלו כל הטיולים ופעילויות החוץ",
+   "url": "https://www.ynet.co.il/news/article/sjo9gmlgxx",
+   "summary": "",
+   "time": "2027-01-02T07:58:40+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "המוסד פונה בפרסית לאזרחי איראן: \"זה הזמן להיות איתנו בקשר\"",
+   "url": "https://www.ynet.co.il/news/article/hklrfflfqx",
+   "summary": "",
+   "time": "2027-01-02T08:03:04+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "ליברמן יכנס את פורום העורף להיערכות להתפתחות הלחימה",
+   "url": "https://www.ynet.co.il/news/article/byssqmummx",
+   "summary": "",
+   "time": "2027-01-02T08:06:14+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "מד\"א: צוותים יצאו לסרוק דיווחים על שברי יירוט ברחבי הארץ, ללא נפגעים",
+   "url": "https://www.ynet.co.il/news/article/hjbzvgugmx",
+   "summary": "",
+   "time": "2027-01-02T08:09:43+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "הרמטכ\"ל בהערכת מצב עם מפקד סנטקום: נורו עשרות טילים לעורף, מרביתם יורטו",
+   "url": "https://www.ynet.co.il/news/article/hym2nguzml",
+   "summary": "",
+   "time": "2027-01-02T08:14:14+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "הבית הלבן: איראן מרחיבה את תוכניות ההתנקשות בבכירים אמריקנים",
+   "url": "https://www.ynet.co.il/news/article/hy4ulflgmx",
+   "summary": "",
+   "time": "2027-01-02T08:18:56+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "יאיר גולן קיים הערכת מצב עם המשטרה, השב\"ס וכב\"ה: \"ערוכים היטב\"",
+   "url": "https://www.ynet.co.il/news/article/hjblpfimxx",
+   "summary": "",
+   "time": "2027-01-02T08:23:06+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דיווחים באיראן: שני הרוגים בשיראז, 9 ערים הותקפו במחוז איספהאן",
+   "url": "https://www.ynet.co.il/news/article/bkhcpflz7l",
+   "summary": "",
+   "time": "2027-01-02T08:26:30+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "דיווחים על תקיפה בעומאן: \"אתרים נפגעו מנפילות ורסיסים\"",
+   "url": "https://www.ynet.co.il/news/article/h1jsoglgme",
+   "summary": "",
+   "time": "2027-01-02T08:28:09+02:00",
+   "tier": 2,
+   "type": "reporting"
+  },
+  {
+   "source": "ynet",
+   "outlet": "ynet",
+   "title": "סבא\"א: ביקשנו מאיראן מידע על בטיחות גרעינית, טרם קיבלנו תשובה",
+   "url": "https://www.ynet.co.il/news/article/bjewkgumqx",
+   "summary": "",
+   "time": "2027-01-02T08:29:00+02:00",
+   "tier": 2,
+   "type": "reporting"
   }
  ],
- "updated": "2027-01-01T23:47:00.069485+00:00",
+ "updated": "2027-01-02T06:35:04.440965+00:00",
  "clusters": [
   {
-   "id": "17f572e82b",
-   "title": "גורמים ישראליים לאקסיוס: ישראל וארה\"ב פתחו בתקיפות משותפות באיראן",
-   "sourceCount": 3,
+   "id": "8096a9d88a",
+   "title": "צה\"ל נערך למלחמה רב-זירתית: עשרות גדודים של פיקוד העורף נפרסו ברחבי הארץ",
+   "sourceCount": 4,
    "outlets": [
     "ynet",
     "וואלה",
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 9,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T22:51:29+00:00",
-   "lastSeen": "2027-01-02T01:40:20+02:00",
-   "articles": [
-    {
-     "source": "מעריב",
-     "title": "גורמים ישראליים לאקסיוס: ישראל וארה\"ב פתחו בתקיפות משותפות באיראן",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404748",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T22:51:29+00:00"
-    },
-    {
-     "source": "מעריב",
-     "title": "דיווח בארה\"ב: הצבא האמריקאי פתח בגל תקיפות נרחב באיראן",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404749",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T22:51:42+00:00"
-    },
-    {
-     "source": "מעריב",
-     "title": "אחרי גל התקיפות באיראן: אזעקות ברחבי הארץ",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404751",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T22:58:30+00:00"
-    },
-    {
-     "source": "וואלה",
-     "title": "אזעקות ברחבי הארץ להגברת המוכנות ברקע התקיפות באיראן",
-     "url": "https://www.walla.co.il/news/breaking-news/383969037",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:02:10+00:00"
-    },
-    {
-     "source": "מעריב",
-     "title": "באיראן מדווחים: החלו שיגורי טילים בתגובה לתקיפות",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404755",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:12:45+00:00"
-    },
-    {
-     "source": "ynet",
-     "title": "דיווח אמריקני: ישראל וארה\"ב תקפו יחד שורת מטרות באיראן",
-     "url": "https://www.ynet.co.il/news/article/sjkxrjhmql",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T00:55:58+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "דיווחים על תקיפות בערים נוספות באיראן",
-     "url": "https://www.ynet.co.il/news/article/sygzknbfxe",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T00:56:34+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "התרעות מקדימות ברחבי הארץ: צה\"ל זיהה שיגור טילים מאיראן",
-     "url": "https://www.ynet.co.il/news/article/hyfue2rzxg",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:19:29+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "שוב התרעות מקדימות ברחבי הארץ",
-     "url": "https://www.ynet.co.il/news/article/hyuby2szme",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:40:20+02:00"
-    }
-   ]
-  },
-  {
-   "id": "76ab12b5b0",
-   "title": "מבצע \"ברית אמת\": מתקפה אמריקנית וישראלית באיראן - ישראל ניסתה לחסל את חמינאי",
-   "sourceCount": 3,
-   "outlets": [
-    "ynet",
     "ישראל היום",
     "מעריב"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 7,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T21:12:14+00:00",
-   "lastSeen": "2027-01-02T01:36:07+02:00",
-   "articles": [
-    {
-     "source": "ישראל היום",
-     "title": "מבצע \"ברית אמת\": מתקפה אמריקנית וישראלית באיראן - ישראל ניסתה לחסל את חמינאי",
-     "url": "https://www.israelhayom.co.il/news/defense/article/22190764",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T21:12:14+00:00"
-    },
-    {
-     "source": "מעריב",
-     "title": "אזעקות הופעלו גם בגוש דן ותל אביב",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404762",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:27:31+00:00"
-    },
-    {
-     "source": "מעריב",
-     "title": "מבצע \"ברית אמת\": תחנות הרכבת הקלה בגוש דן נפתחו כמרחב מוגן",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404764",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:39:12+00:00"
-    },
-    {
-     "source": "ynet",
-     "title": "שם המבצע באיראן: ברית אמת",
-     "url": "https://www.ynet.co.il/news/article/rke2wnsmmx",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:07:57+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "אזעקות גם בגוש דן",
-     "url": "https://www.ynet.co.il/news/article/rydlunbgqe",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:27:28+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "אזעקות ללא הפסקה בגוש דן ואזורים נוספים",
-     "url": "https://www.ynet.co.il/news/article/sk9cunrgxx",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:30:20+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "אזעקות נוספות בגוש דן והמרכז",
-     "url": "https://www.ynet.co.il/news/article/hyvuo2rm7g",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:36:07+02:00"
-    }
-   ]
-  },
-  {
-   "id": "1a82df211b",
-   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-   "sourceCount": 3,
-   "outlets": [
-    "BBC",
-    "Guardian",
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 6,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T20:11:27+00:00",
-   "lastSeen": "2027-01-01T23:45:18+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T20:11:27+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T22:48:52+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:28:45+00:00"
-    },
-    {
-     "source": "NYT",
-     "title": "Trump officials wrote to Iran in December seeking direct talks.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:33:11+00:00"
-    },
-    {
-     "source": "BBC",
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:42:46+00:00"
-    },
-    {
-     "source": "Guardian",
-     "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
-     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:45:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8096a9d88a",
-   "title": "צה\"ל תוקף בדרום לבנון: הושמד מבנה ששימש את חיזבאללה",
-   "sourceCount": 3,
-   "outlets": [
-    "ynet",
-    "וואלה",
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 5,
+   "reportingCount": 75,
    "opinionOnly": false,
    "firstSeen": "2027-01-01T20:42:37+00:00",
-   "lastSeen": "2027-01-01T23:45:11+02:00",
+   "lastSeen": "2027-01-02T08:26:30+02:00",
    "articles": [
     {
      "source": "וואלה",
@@ -2567,6 +3938,14 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T20:42:37+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "מבצע \"ברית אמת\": מתקפה אמריקנית וישראלית באיראן - ישראל ניסתה לחסל את חמינאי",
+     "url": "https://www.israelhayom.co.il/news/defense/article/22190764",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T21:12:14+00:00"
     },
     {
      "source": "וואלה",
@@ -2585,40 +3964,6 @@
      "time": "2027-01-01T21:55:16+00:00"
     },
     {
-     "source": "ynet",
-     "title": "דיווח בלבנון על תקיפות בדרום המדינה",
-     "url": "https://www.ynet.co.il/news/article/bjv92qrgqg",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:39:20+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "צה\"ל: הושמד מבנה ששימש את חיזבאללה בדרום לבנון",
-     "url": "https://www.ynet.co.il/news/article/sys1a5rf7e",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:45:11+02:00"
-    }
-   ]
-  },
-  {
-   "id": "f4aa9851ed",
-   "title": "דיווחים באיראן: פיצוצים נשמעו בעיר משהד",
-   "sourceCount": 3,
-   "outlets": [
-    "ynet",
-    "וואלה",
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 4,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T22:17:40+00:00",
-   "lastSeen": "2027-01-02T00:23:43+02:00",
-   "articles": [
-    {
      "source": "וואלה",
      "title": "דיווחים באיראן על פיצוצים בעיר משהד",
      "url": "https://www.walla.co.il/news/breaking-news/383969036",
@@ -2636,6 +3981,22 @@
     },
     {
      "source": "מעריב",
+     "title": "גורמים ישראליים לאקסיוס: ישראל וארה\"ב פתחו בתקיפות משותפות באיראן",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404748",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T22:51:29+00:00"
+    },
+    {
+     "source": "מעריב",
+     "title": "דיווח בארה\"ב: הצבא האמריקאי פתח בגל תקיפות נרחב באיראן",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404749",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T22:51:42+00:00"
+    },
+    {
+     "source": "מעריב",
      "title": "דיווחים באיראן: פיצוצים נשמעו בטהרן ובזנג'אן",
      "url": "https://www.maariv.co.il/breaking-news/article-1404750",
      "tier": 2,
@@ -2643,12 +4004,161 @@
      "time": "2027-01-01T22:51:54+00:00"
     },
     {
-     "source": "ynet",
-     "title": "דיווח: פיצוצים נשמעו באיראן",
-     "url": "https://www.ynet.co.il/news/article/rjc8qibfmx",
+     "source": "מעריב",
+     "title": "אחרי גל התקיפות באיראן: אזעקות ברחבי הארץ",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404751",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T00:23:43+02:00"
+     "time": "2027-01-01T22:58:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a97fed93f8",
+   "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+   "sourceCount": 4,
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "Guardian",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 26,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T17:42:13+00:00",
+   "lastSeen": "2027-01-02T06:01:19+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Cuba relying on China to develop drones, US intel assessment claims",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T17:42:13+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T20:11:27+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Did Iran supply Cuba with drones? What we know about US claims",
+     "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+     "tier": 2,
+     "type": "opinion",
+     "time": "2027-01-01T22:32:50+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T22:48:52+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Top Trump officials have been divided over resuming strikes.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:06:16+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:28:45+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "The Israeli military announced a joint U.S. operation against Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:32:23+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:32:35+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Trump officials wrote to Iran in December seeking direct talks.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:33:11+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:42:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "979baf7230",
+   "title": "מד\"א מעדכן: לא התקבלו עד כה קריאות מלבד מקרים של אנשים שנחבלו בדרך למרחב מוגן",
+   "sourceCount": 3,
+   "outlets": [
+    "ynet",
+    "וואלה",
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 4,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:41:34+00:00",
+   "lastSeen": "2027-01-02T07:56:46+02:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "מד\"א מעדכן: לא התקבלו עד כה קריאות מלבד מקרים של אנשים שנחבלו בדרך למרחב מוגן",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404765",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:41:34+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "מד\"א: דיווחים על אנשים שנחבלו בדרך למרחב המוגן",
+     "url": "https://www.ynet.co.il/news/article/sybqd2sm7l",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:33:00+02:00"
+    },
+    {
+     "source": "וואלה",
+     "title": "מד\"א: 108 נפצעו קל בדרכם למרחב המוגן מתחילת המערכה",
+     "url": "https://www.walla.co.il/news/breaking-news/383969086",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:31:18+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "מד\"א: לא דווח על נפגעים, למעט אנשים שנחבלו בדרך למרחב מוגן",
+     "url": "https://www.ynet.co.il/news/article/h1llbglgxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:56:46+02:00"
     }
    ]
   },
@@ -2691,6 +4201,79 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T23:38:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0e73b41771",
+   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "sourceCount": 2,
+   "outlets": [
+    "Al Jazeera",
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 7,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:14:56+00:00",
+   "lastSeen": "2027-01-02T03:22:28+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:14:56+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Blasts were heard in cities around Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:18:46+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Explosions heard in Tehran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:30:11+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Explosions reported in Tel Aviv and Jerusalem",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:24:43+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:34:37+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Blasts reported in Dubai.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:36:08+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Blasts are reported across Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:22:28+00:00"
     }
    ]
   },
@@ -2752,92 +4335,84 @@
    ]
   },
   {
-   "id": "9a602f75e6",
-   "title": "זוהו שיגורים לצפון, אזעקות באזור ירושלים",
+   "id": "c2e754465f",
+   "title": "איזנקוט וטראמפ שוחחו בנוגע לאיראן - בריטניה פינתה את צוות השגרירות",
    "sourceCount": 2,
    "outlets": [
-    "ynet",
-    "מעריב"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 4,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:18:55+00:00",
-   "lastSeen": "2027-01-02T01:35:33+02:00",
-   "articles": [
-    {
-     "source": "מעריב",
-     "title": "זוהו שיגורים לעבר ישראל",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404758",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:18:55+00:00"
-    },
-    {
-     "source": "ynet",
-     "title": "אזעקות בשפלה ובאזור ירושלים",
-     "url": "https://www.ynet.co.il/news/article/hysqs2rgxe",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:24:32+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "זוהו שיגורים לצפון, אזעקות באזור ירושלים",
-     "url": "https://www.ynet.co.il/news/article/rjqbwnbm7x",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:31:31+02:00"
-    },
-    {
-     "source": "ynet",
-     "title": "אזעקות בצפון",
-     "url": "https://www.ynet.co.il/news/article/rjvvonszqx",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T01:35:33+02:00"
-    }
-   ]
-  },
-  {
-   "id": "0e73b41771",
-   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-   "sourceCount": 2,
-   "outlets": [
-    "Al Jazeera",
-    "NYT"
+    "וואלה",
+    "ישראל היום"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 3,
    "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:14:56+00:00",
-   "lastSeen": "2027-01-01T23:30:11+00:00",
+   "firstSeen": "2027-01-01T17:35:47+00:00",
+   "lastSeen": "2027-01-02T01:53:35+00:00",
    "articles": [
     {
-     "source": "Al Jazeera",
-     "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "source": "וואלה",
+     "title": "רוחות מלחמה: טראמפ ואיזנקוט שוחחו בנושא איראן",
+     "url": "https://www.walla.co.il/news/breaking-news/383969029",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:14:56+00:00"
+     "time": "2027-01-01T17:35:47+00:00"
     },
     {
-     "source": "NYT",
-     "title": "Blasts were heard in cities around Iran.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+     "source": "ישראל היום",
+     "title": "איזנקוט וטראמפ שוחחו בנוגע לאיראן - בריטניה פינתה את צוות השגרירות",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:18:46+00:00"
+     "time": "2027-01-01T17:50:21+00:00"
     },
     {
-     "source": "NYT",
-     "title": "Explosions heard in Tehran.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+     "source": "ישראל היום",
+     "title": "\"טראמפ יצא משליטה\": האם הדמוקרטים יצליחו לסכל את המלחמה באיראן?",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192625",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:30:11+00:00"
+     "time": "2027-01-02T01:53:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a5479a19e3",
+   "title": "דיווח ב\"ניו יורק פוסט\": טראמפ צפוי לתת אור ירוק לתקיפה באיראן",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 3,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T22:55:21+02:00",
+   "lastSeen": "2027-01-02T01:22:35+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "דיווח ב\"ניו יורק פוסט\": טראמפ צפוי לתת אור ירוק לתקיפה באיראן",
+     "url": "https://www.ynet.co.il/news/article/hknnrkhgxl",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T22:55:21+02:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "דיווח ב\"ניו יורק טיימס\": מטרת התקיפה במשהד - הבונקר של חמינאי",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192458",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:46:24+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "דיווחים: יעד התקיפה במשהד - מוג'תבא חמינאי",
+     "url": "https://www.ynet.co.il/news/article/ry00xh3sfxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:22:35+02:00"
     }
    ]
   },
@@ -2941,39 +4516,6 @@
    ]
   },
   {
-   "id": "c2e754465f",
-   "title": "איזנקוט וטראמפ שוחחו בנוגע לאיראן - בריטניה פינתה את צוות השגרירות",
-   "sourceCount": 2,
-   "outlets": [
-    "וואלה",
-    "ישראל היום"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 2,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T17:35:47+00:00",
-   "lastSeen": "2027-01-01T17:50:21+00:00",
-   "articles": [
-    {
-     "source": "וואלה",
-     "title": "רוחות מלחמה: טראמפ ואיזנקוט שוחחו בנושא איראן",
-     "url": "https://www.walla.co.il/news/breaking-news/383969029",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T17:35:47+00:00"
-    },
-    {
-     "source": "ישראל היום",
-     "title": "איזנקוט וטראמפ שוחחו בנוגע לאיראן - בריטניה פינתה את צוות השגרירות",
-     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T17:50:21+00:00"
-    }
-   ]
-  },
-  {
    "id": "b5adfb5eb3",
    "title": "ארבעה פצועים בתאונה בין כמה כלי רכב סמוך לחורה, בהם אחד במצב קשה",
    "sourceCount": 2,
@@ -3040,41 +4582,74 @@
    ]
   },
   {
-   "id": "e85620b377",
-   "title": "פיקוד העורף מחמיר את ההנחיות בכל הארץ: המשק עובר לפעילות חיונית בלבד",
+   "id": "db9da05002",
+   "title": "מערכת הבריאות במתכונת חירום: מה בוטל, מה ממשיך לפעול ולאן פונים?",
    "sourceCount": 2,
    "outlets": [
     "ynet",
-    "מעריב"
+    "ישראל היום"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:13:03+00:00",
-   "lastSeen": "2027-01-02T01:15:56+02:00",
+   "firstSeen": "2027-01-02T01:17:51+02:00",
+   "lastSeen": "2027-01-02T03:53:22+00:00",
    "articles": [
     {
-     "source": "מעריב",
-     "title": "פיקוד העורף מחמיר את ההנחיות בכל הארץ: המשק עובר לפעילות חיונית בלבד",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404756",
+     "source": "ynet",
+     "title": "מערכת הבריאות עוברת לפעילות במתכונת חירום",
+     "url": "https://www.ynet.co.il/news/article/rkcg4hrmxx",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:13:03+00:00"
+     "time": "2027-01-02T01:17:51+02:00"
     },
     {
-     "source": "ynet",
-     "title": "הנחיות פיקוד העורף: בלי פעילות חינוכית או התקהלויות",
-     "url": "https://www.ynet.co.il/news/article/hkd873bmxl",
+     "source": "ישראל היום",
+     "title": "מערכת הבריאות במתכונת חירום: מה בוטל, מה ממשיך לפעול ולאן פונים?",
+     "url": "https://www.israelhayom.co.il/health/article/22192900",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T01:15:56+02:00"
+     "time": "2027-01-02T03:53:22+00:00"
     }
    ]
   },
   {
-   "id": "979baf7230",
-   "title": "מד\"א מעדכן: לא התקבלו עד כה קריאות מלבד מקרים של אנשים שנחבלו בדרך למרחב מוגן",
+   "id": "00dd1af14d",
+   "title": "טראמפ מאיים: \"זה רחוק מסיום, סביר מאוד שנתקוף בהר המכוש\"",
+   "sourceCount": 2,
+   "outlets": [
+    "וואלה",
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:53:31+00:00",
+   "lastSeen": "2027-01-02T02:10:10+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "טראמפ: המערכה רחוקה מאוד מסיום ותימשך ככל שיידרש",
+     "url": "https://www.walla.co.il/news/breaking-news/383969053",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:53:31+00:00"
+    },
+    {
+     "source": "ישראל היום",
+     "title": "טראמפ מאיים: \"זה רחוק מסיום, סביר מאוד שנתקוף בהר המכוש\"",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:10:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d6325abce",
+   "title": "דיווח: כמעט כל רשתות האינטרנט האחרונות באיראן מנותקות על ידי המשטר",
    "sourceCount": 2,
    "outlets": [
     "ynet",
@@ -3084,24 +4659,163 @@
    "hasOfficial": false,
    "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:41:34+00:00",
-   "lastSeen": "2027-01-02T01:33:00+02:00",
+   "firstSeen": "2027-01-02T05:23:04+00:00",
+   "lastSeen": "2027-01-02T07:10:38+02:00",
    "articles": [
     {
      "source": "מעריב",
-     "title": "מד\"א מעדכן: לא התקבלו עד כה קריאות מלבד מקרים של אנשים שנחבלו בדרך למרחב מוגן",
-     "url": "https://www.maariv.co.il/breaking-news/article-1404765",
+     "title": "דיווח: כמעט כל רשתות האינטרנט האחרונות באיראן מנותקות על ידי המשטר",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404812",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:41:34+00:00"
+     "time": "2027-01-02T05:23:04+00:00"
     },
     {
      "source": "ynet",
-     "title": "מד\"א: דיווחים על אנשים שנחבלו בדרך למרחב המוגן",
-     "url": "https://www.ynet.co.il/news/article/sybqd2sm7l",
+     "title": "דיווח: הגישה לאינטרנט באיראן נותקה כמעט לחלוטין",
+     "url": "https://www.ynet.co.il/news/article/hkcuzbimxl",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T01:33:00+02:00"
+     "time": "2027-01-02T07:10:38+02:00"
+    }
+   ]
+  },
+  {
+   "id": "c4b7a3d233",
+   "title": "משמרות המהפכה טוענות: תקפנו מכ\"מים ומתקנים באיחוד האמירויות",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:32:19+00:00",
+   "lastSeen": "2027-01-02T07:20:09+02:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "משמרות המהפכה טוענות: תקפנו מכ\"מים ומתקנים באיחוד האמירויות",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404817",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:32:19+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "התרעה באיחוד האמירויות",
+     "url": "https://www.ynet.co.il/news/article/sy0d00118zmg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:20:09+02:00"
+    }
+   ]
+  },
+  {
+   "id": "d989478ec8",
+   "title": "דובר הבית הלבן: איראן תכננה להתנקש בטראמפ ובבכירי הממשל",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:53:20+00:00",
+   "lastSeen": "2027-01-02T08:18:56+02:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "דובר הבית הלבן: איראן תכננה להתנקש בטראמפ ובבכירי הממשל",
+     "url": "https://www.walla.co.il/news/breaking-news/383969080",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:53:20+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "הבית הלבן: איראן מרחיבה את תוכניות ההתנקשות בבכירים אמריקנים",
+     "url": "https://www.ynet.co.il/news/article/hy4ulflgmx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T08:18:56+02:00"
+    }
+   ]
+  },
+  {
+   "id": "2fc5a9cde3",
+   "title": "סבא\"א: פנינו לאיראן לקבלת מידע על בטיחות מתקני הגרעין שהותקפו",
+   "sourceCount": 2,
+   "outlets": [
+    "ynet",
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 2,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T06:22:46+00:00",
+   "lastSeen": "2027-01-02T08:29:00+02:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "סבא\"א: פנינו לאיראן לקבלת מידע על בטיחות מתקני הגרעין שהותקפו",
+     "url": "https://www.walla.co.il/news/breaking-news/383969085",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:22:46+00:00"
+    },
+    {
+     "source": "ynet",
+     "title": "סבא\"א: ביקשנו מאיראן מידע על בטיחות גרעינית, טרם קיבלנו תשובה",
+     "url": "https://www.ynet.co.il/news/article/bjewkgumqx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T08:29:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "713a43538b",
+   "title": "California hit by flash floods on New Year’s Day",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 3,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T17:11:11+00:00",
+   "lastSeen": "2027-01-02T01:07:09+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "New Year floods and landslides hit Indonesia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T17:11:11+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "New year storm hits California",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T21:46:06+00:00"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "California hit by flash floods on New Year’s Day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:07:09+00:00"
     }
    ]
   },
@@ -3170,74 +4884,98 @@
    ]
   },
   {
-   "id": "dc73e52c83",
-   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+   "id": "d7a9e2abeb",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
    "sourceCount": 1,
    "outlets": [
     "NYT"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 1,
+   "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-12-31T18:14:49+00:00",
-   "lastSeen": "2026-12-31T18:14:49+00:00",
+   "firstSeen": "2027-01-01T23:56:29+00:00",
+   "lastSeen": "2027-01-02T05:08:25+00:00",
    "articles": [
     {
      "source": "NYT",
-     "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+     "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-31T18:14:49+00:00"
+     "time": "2027-01-01T23:56:29+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:08:25+00:00"
     }
    ]
   },
   {
-   "id": "fbdac60c64",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "id": "41eb0e4d92",
+   "title": "Iran has closed its airspace.",
    "sourceCount": 1,
    "outlets": [
     "NYT"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 1,
+   "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-12-31T20:51:03+00:00",
-   "lastSeen": "2026-12-31T20:51:03+00:00",
+   "firstSeen": "2027-01-02T00:40:59+00:00",
+   "lastSeen": "2027-01-02T01:01:31+00:00",
    "articles": [
     {
      "source": "NYT",
-     "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+     "title": "Iran has closed its airspace.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-31T20:51:03+00:00"
+     "time": "2027-01-02T00:40:59+00:00"
+    },
+    {
+     "source": "NYT",
+     "title": "Iran has closed its airspace.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:01:31+00:00"
     }
    ]
   },
   {
-   "id": "03a5f6effd",
-   "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "id": "7ebcc50266",
+   "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
    "sourceCount": 1,
    "outlets": [
-    "NYT"
+    "Guardian"
    ],
    "bestTier": 2,
    "hasOfficial": false,
-   "reportingCount": 1,
+   "reportingCount": 2,
    "opinionOnly": false,
-   "firstSeen": "2026-12-31T21:06:10+00:00",
-   "lastSeen": "2026-12-31T21:06:10+00:00",
+   "firstSeen": "2027-01-02T02:24:40+00:00",
+   "lastSeen": "2027-01-02T06:02:31+00:00",
    "articles": [
     {
-     "source": "NYT",
-     "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+     "source": "Guardian",
+     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
      "tier": 2,
      "type": "reporting",
-     "time": "2026-12-31T21:06:10+00:00"
+     "time": "2027-01-02T02:24:40+00:00"
+    },
+    {
+     "source": "Guardian",
+     "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+     "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:02:31+00:00"
     }
    ]
   },
@@ -5834,30 +7572,6 @@
    ]
   },
   {
-   "id": "713a43538b",
-   "title": "New Year floods and landslides hit Indonesia",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T17:11:11+00:00",
-   "lastSeen": "2027-01-01T17:11:11+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "New Year floods and landslides hit Indonesia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T17:11:11+00:00"
-    }
-   ]
-  },
-  {
    "id": "52bd168066",
    "title": "וואטסאפ בדרך לפתור את הבעיה הכי מעצבנת",
    "sourceCount": 1,
@@ -5998,38 +7712,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T17:41:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a97fed93f8",
-   "title": "Cuba relying on China to develop drones, US intel assessment claims",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T17:42:13+00:00",
-   "lastSeen": "2027-01-01T22:32:50+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "Cuba relying on China to develop drones, US intel assessment claims",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T17:42:13+00:00"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Did Iran supply Cuba with drones? What we know about US claims",
-     "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-     "tier": 2,
-     "type": "opinion",
-     "time": "2027-01-01T22:32:50+00:00"
     }
    ]
   },
@@ -6490,30 +8172,6 @@
    ]
   },
   {
-   "id": "30998ff896",
-   "title": "New year storm hits California",
-   "sourceCount": 1,
-   "outlets": [
-    "Al Jazeera"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T21:46:06+00:00",
-   "lastSeen": "2027-01-01T21:46:06+00:00",
-   "articles": [
-    {
-     "source": "Al Jazeera",
-     "title": "New year storm hits California",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T21:46:06+00:00"
-    }
-   ]
-  },
-  {
    "id": "812e4b1703",
    "title": "Several injured after truck explodes in New York",
    "sourceCount": 1,
@@ -6586,30 +8244,6 @@
    ]
   },
   {
-   "id": "a5479a19e3",
-   "title": "דיווח ב\"ניו יורק פוסט\": טראמפ צפוי לתת אור ירוק לתקיפה באיראן",
-   "sourceCount": 1,
-   "outlets": [
-    "ynet"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T22:55:21+02:00",
-   "lastSeen": "2027-01-01T22:55:21+02:00",
-   "articles": [
-    {
-     "source": "ynet",
-     "title": "דיווח ב\"ניו יורק פוסט\": טראמפ צפוי לתת אור ירוק לתקיפה באיראן",
-     "url": "https://www.ynet.co.il/news/article/hknnrkhgxl",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T22:55:21+02:00"
-    }
-   ]
-  },
-  {
    "id": "15b6d2d946",
    "title": "דובר צה\"ל: \"על הציבור לגלות ערנות\"",
    "sourceCount": 1,
@@ -6654,30 +8288,6 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T23:04:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "532cdec029",
-   "title": "Top Trump officials have been divided over resuming strikes.",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:06:16+00:00",
-   "lastSeen": "2027-01-01T23:06:16+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Top Trump officials have been divided over resuming strikes.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:06:16+00:00"
     }
    ]
   },
@@ -6730,50 +8340,26 @@
    ]
   },
   {
-   "id": "8c4b8a433e",
-   "title": "The Israeli military announced a joint U.S. operation against Iran.",
+   "id": "da899d9f3a",
+   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
    "sourceCount": 1,
    "outlets": [
-    "NYT"
+    "Al Jazeera"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 1,
    "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:32:23+00:00",
-   "lastSeen": "2027-01-01T23:32:23+00:00",
+   "firstSeen": "2027-01-01T23:32:57+00:00",
+   "lastSeen": "2027-01-01T23:32:57+00:00",
    "articles": [
     {
-     "source": "NYT",
-     "title": "The Israeli military announced a joint U.S. operation against Iran.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+     "source": "Al Jazeera",
+     "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+     "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-01T23:32:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a9131cff13",
-   "title": "Early strikes appear to have targeted Iran’s supreme leader.",
-   "sourceCount": 1,
-   "outlets": [
-    "NYT"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-01T23:32:35+00:00",
-   "lastSeen": "2027-01-01T23:32:35+00:00",
-   "articles": [
-    {
-     "source": "NYT",
-     "title": "Early strikes appear to have targeted Iran’s supreme leader.",
-     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-01T23:32:35+00:00"
+     "time": "2027-01-01T23:32:57+00:00"
     }
    ]
   },
@@ -6826,6 +8412,30 @@
    ]
   },
   {
+   "id": "f2224ab3d1",
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:37:25+00:00",
+   "lastSeen": "2027-01-01T23:37:25+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:37:25+00:00"
+    }
+   ]
+  },
+  {
    "id": "f146bb5ee6",
    "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
    "sourceCount": 1,
@@ -6874,6 +8484,30 @@
    ]
   },
   {
+   "id": "acf629c10d",
+   "title": "טראמפ: \"אם איראן תתקוף תשתיות אנרגיה - כלכלתה תושמד\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:46:57+00:00",
+   "lastSeen": "2027-01-01T23:46:57+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "טראמפ: \"אם איראן תתקוף תשתיות אנרגיה - כלכלתה תושמד\"",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192264",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:46:57+00:00"
+    }
+   ]
+  },
+  {
    "id": "5767bcd2e2",
    "title": "בלומברג: אחרי פינוי שגרירות בריטניה בטהרן, ברנהאם כינס בכירים בממשלתו",
    "sourceCount": 1,
@@ -6894,6 +8528,54 @@
      "tier": 2,
      "type": "reporting",
      "time": "2027-01-01T23:52:07+02:00"
+    }
+   ]
+  },
+  {
+   "id": "7e5931b21c",
+   "title": "Video shows the aftermath of blasts in Mashhad.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:52:30+00:00",
+   "lastSeen": "2027-01-01T23:52:30+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Video shows the aftermath of blasts in Mashhad.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:52:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91db09e1b5",
+   "title": "השמיים נסגרו: המטוסים מפונים מישראל, הטיסות מבוטלות",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-01T23:53:53+00:00",
+   "lastSeen": "2027-01-01T23:53:53+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "השמיים נסגרו: המטוסים מפונים מישראל, הטיסות מבוטלות",
+     "url": "https://www.israelhayom.co.il/travel/aviation/article/22192307",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-01T23:53:53+00:00"
     }
    ]
   },
@@ -6922,6 +8604,126 @@
    ]
   },
   {
+   "id": "7177e5ea43",
+   "title": "הרבה מעבר לגרעין: המטרות שמאחורי המתקפה באיראן",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T00:10:06+00:00",
+   "lastSeen": "2027-01-02T00:10:06+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הרבה מעבר לגרעין: המטרות שמאחורי המתקפה באיראן",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22192339",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:10:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3752d4959b",
+   "title": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T00:17:37+00:00",
+   "lastSeen": "2027-01-02T00:17:37+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:17:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7ece194a4c",
+   "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T00:29:38+00:00",
+   "lastSeen": "2027-01-02T00:29:38+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
+     "url": "https://www.israelhayom.co.il/news/geopolitics/article/22192396",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:29:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6e787ca2ff",
+   "title": "מנכ\"ל ארקיע לעובדים: \"נערכים להשבתה של מספר ימים לא מבוטל\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T00:34:06+00:00",
+   "lastSeen": "2027-01-02T00:34:06+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "מנכ\"ל ארקיע לעובדים: \"נערכים להשבתה של מספר ימים לא מבוטל\"",
+     "url": "https://www.israelhayom.co.il/travel/aviation/article/22192428",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:34:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e7b90a308",
+   "title": "Iran’s military says it has launched a ‘crushing’ response.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T00:36:35+00:00",
+   "lastSeen": "2027-01-02T00:36:35+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Iran’s military says it has launched a ‘crushing’ response.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T00:36:35+00:00"
+    }
+   ]
+  },
+  {
    "id": "85dd27c6b0",
    "title": "דיווח סעודי: הפיצוץ באיראן - ניסיון התנקשות נגד בכיר",
    "sourceCount": 1,
@@ -6946,50 +8748,26 @@
    ]
   },
   {
-   "id": "f8bd5f67d9",
-   "title": "דיווחים באיראן: מערכות הגנה אווירית הופעלו בטהרן",
+   "id": "056aea1532",
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
    "sourceCount": 1,
    "outlets": [
-    "ynet"
+    "Al Jazeera"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 1,
    "opinionOnly": false,
-   "firstSeen": "2027-01-02T00:41:05+02:00",
-   "lastSeen": "2027-01-02T00:41:05+02:00",
+   "firstSeen": "2027-01-02T00:55:24+00:00",
+   "lastSeen": "2027-01-02T00:55:24+00:00",
    "articles": [
     {
-     "source": "ynet",
-     "title": "דיווחים באיראן: מערכות הגנה אווירית הופעלו בטהרן",
-     "url": "https://www.ynet.co.il/news/article/bkavoihf7l",
+     "source": "Al Jazeera",
+     "title": "Uganda’s Mount Elgon families fight to keep their land",
+     "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T00:41:05+02:00"
-    }
-   ]
-  },
-  {
-   "id": "4ec4f9e439",
-   "title": "פיקוד העורף מעדכן על הגברת כוננות, אין צורך להיכנס למקלטים",
-   "sourceCount": 1,
-   "outlets": [
-    "ynet"
-   ],
-   "bestTier": 2,
-   "hasOfficial": false,
-   "reportingCount": 1,
-   "opinionOnly": false,
-   "firstSeen": "2027-01-02T00:59:33+02:00",
-   "lastSeen": "2027-01-02T00:59:33+02:00",
-   "articles": [
-    {
-     "source": "ynet",
-     "title": "פיקוד העורף מעדכן על הגברת כוננות, אין צורך להיכנס למקלטים",
-     "url": "https://www.ynet.co.il/news/article/h1ni1nhmml",
-     "tier": 2,
-     "type": "reporting",
-     "time": "2027-01-02T00:59:33+02:00"
+     "time": "2027-01-02T00:55:24+00:00"
     }
    ]
   },
@@ -7018,6 +8796,102 @@
    ]
   },
   {
+   "id": "67f70ff2c0",
+   "title": "10 טון חומר נפץ: זה היעד שהותקף ב\"אם כל הפצצות\" | התיעוד מהמטוס והמשמעות",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:08:34+00:00",
+   "lastSeen": "2027-01-02T01:08:34+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "10 טון חומר נפץ: זה היעד שהותקף ב\"אם כל הפצצות\" | התיעוד מהמטוס והמשמעות",
+     "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:08:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c1d1d09fd4",
+   "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:10:45+00:00",
+   "lastSeen": "2027-01-02T01:10:45+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:10:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "34042186b1",
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:12:38+00:00",
+   "lastSeen": "2027-01-02T01:12:38+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Iran’s security council tries to reassure its citizens.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:12:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fe3acc7c3",
+   "title": "בעקבות המתקפה באיראן: בוטלו משחקי המחזור בליגת העל",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:16:10+00:00",
+   "lastSeen": "2027-01-02T01:16:10+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "בעקבות המתקפה באיראן: בוטלו משחקי המחזור בליגת העל",
+     "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22192517",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:16:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "62e8072b92",
    "title": "המפכ\"ל הנחה לפתוח את מרכז השליטה הארצי של משטרת ישראל",
    "sourceCount": 1,
@@ -7042,32 +8916,1352 @@
    ]
   },
   {
-   "id": "db9da05002",
-   "title": "מערכת הבריאות עוברת לפעילות במתכונת חירום",
+   "id": "b7faed7add",
+   "title": "גורם מערבי לוואלה: ארה\"ב תקפה את הר המכוש באיראן",
    "sourceCount": 1,
    "outlets": [
-    "ynet"
+    "וואלה"
    ],
    "bestTier": 2,
    "hasOfficial": false,
    "reportingCount": 1,
    "opinionOnly": false,
-   "firstSeen": "2027-01-02T01:17:51+02:00",
-   "lastSeen": "2027-01-02T01:17:51+02:00",
+   "firstSeen": "2027-01-02T01:22:54+00:00",
+   "lastSeen": "2027-01-02T01:22:54+00:00",
    "articles": [
     {
-     "source": "ynet",
-     "title": "מערכת הבריאות עוברת לפעילות במתכונת חירום",
-     "url": "https://www.ynet.co.il/news/article/rkcg4hrmxx",
+     "source": "וואלה",
+     "title": "גורם מערבי לוואלה: ארה\"ב תקפה את הר המכוש באיראן",
+     "url": "https://www.walla.co.il/news/breaking-news/383969049",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T01:17:51+02:00"
+     "time": "2027-01-02T01:22:54+00:00"
     }
    ]
   },
   {
-   "id": "7b13a101f0",
-   "title": "דיווחים: יעד התקיפה במשהד - מוג'תבא חמינאי",
+   "id": "aa47df8a8f",
+   "title": "חזרת משחקי היורוליג לישראל נמצאת בסכנת ביטול",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:23:59+00:00",
+   "lastSeen": "2027-01-02T01:23:59+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "חזרת משחקי היורוליג לישראל נמצאת בסכנת ביטול",
+     "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22192561",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:23:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "835283207f",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:25:57+00:00",
+   "lastSeen": "2027-01-02T01:25:57+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:25:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "624b7e9efb",
+   "title": "גורמי ביטחון: נערכים ל-24 שעות עצימות במיוחד",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:29:44+00:00",
+   "lastSeen": "2027-01-02T01:29:44+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "גורמי ביטחון: נערכים ל-24 שעות עצימות במיוחד",
+     "url": "https://www.walla.co.il/news/breaking-news/383969051",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:29:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "99b30b326d",
+   "title": "מחפשים מה לראות בממ\"ד? זה מה שקורה היום בטלוויזיה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:34:00+00:00",
+   "lastSeen": "2027-01-02T01:34:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "מחפשים מה לראות בממ\"ד? זה מה שקורה היום בטלוויזיה",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/22185313",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:34:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da63cda78f",
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:35:29+00:00",
+   "lastSeen": "2027-01-02T01:35:29+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:35:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "54bc93627b",
+   "title": "Iran is under a nearly total internet blackout.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:40:31+00:00",
+   "lastSeen": "2027-01-02T01:40:31+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Iran is under a nearly total internet blackout.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:40:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf2efd78af",
+   "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:47:32+00:00",
+   "lastSeen": "2027-01-02T01:47:32+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:47:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca62717f68",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:48:57+00:00",
+   "lastSeen": "2027-01-02T01:48:57+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:48:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "404bb060a9",
+   "title": "Democrats threaten to withhold funding over war.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:49:13+00:00",
+   "lastSeen": "2027-01-02T01:49:13+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Democrats threaten to withhold funding over war.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:49:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "27515bbcde",
+   "title": "Jordan says it is facing a missile attack.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:49:29+00:00",
+   "lastSeen": "2027-01-02T01:49:29+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Jordan says it is facing a missile attack.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:49:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "504fe88bcd",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:50:07+00:00",
+   "lastSeen": "2027-01-02T01:50:07+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Renewed strikes follow a rushed entry into war.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:50:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64e3b9348d",
+   "title": "Saudi Arabia urges de-escalation.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:50:24+00:00",
+   "lastSeen": "2027-01-02T01:50:24+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Saudi Arabia urges de-escalation.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:50:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6cb9d1e96c",
+   "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:50:43+00:00",
+   "lastSeen": "2027-01-02T01:50:43+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:50:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7599f43ff5",
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:51:09+00:00",
+   "lastSeen": "2027-01-02T01:51:09+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:51:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b89baa1e45",
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:52:20+00:00",
+   "lastSeen": "2027-01-02T01:52:20+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Kuwait says it is intercepting missile attacks from Iran.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:52:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f137fc99bd",
+   "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:53:08+00:00",
+   "lastSeen": "2027-01-02T01:53:08+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:53:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1e2574b84c",
+   "title": "Police and bomb disposal teams scour sites in Israel.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:53:42+00:00",
+   "lastSeen": "2027-01-02T01:53:42+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Police and bomb disposal teams scour sites in Israel.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:53:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "43b28ca38e",
+   "title": "הפנים המוכרות מהמלחמה חוזרות: דניאל הגרי מונה הלילה לדובר הלאומי",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:53:52+00:00",
+   "lastSeen": "2027-01-02T01:53:52+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הפנים המוכרות מהמלחמה חוזרות: דניאל הגרי מונה הלילה לדובר הלאומי",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22192700",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:53:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d3ddb449f4",
+   "title": "Khanna calls for impeachment articles against Trump.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:54:29+00:00",
+   "lastSeen": "2027-01-02T01:54:29+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Khanna calls for impeachment articles against Trump.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:54:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7ab4ae13d6",
+   "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T01:55:04+00:00",
+   "lastSeen": "2027-01-02T01:55:04+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T01:55:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e1c98381d",
+   "title": "רמב\"ם החל בהפעלת בית החולים התת-קרקעי הממוגן",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:02:18+00:00",
+   "lastSeen": "2027-01-02T02:02:18+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "רמב\"ם החל בהפעלת בית החולים התת-קרקעי הממוגן",
+     "url": "https://www.walla.co.il/news/breaking-news/383969055",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:02:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b624b4f410",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:06:00+00:00",
+   "lastSeen": "2027-01-02T02:06:00+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:06:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5684cb2011",
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:08:44+00:00",
+   "lastSeen": "2027-01-02T02:08:44+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:08:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "87d1efde5e",
+   "title": "66 אלף תיירים בישראל: משרד התיירות נערך להוצאתם מהארץ",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:21:38+00:00",
+   "lastSeen": "2027-01-02T02:21:38+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "66 אלף תיירים בישראל: משרד התיירות נערך להוצאתם מהארץ",
+     "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:21:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c88f97791",
+   "title": "טראמפ: הסיכוי שחמינאי חוסל עומד על 50-50, אולי 70-30",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:40:00+00:00",
+   "lastSeen": "2027-01-02T02:40:00+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "טראמפ: הסיכוי שחמינאי חוסל עומד על 50-50, אולי 70-30",
+     "url": "https://www.walla.co.il/news/breaking-news/383969058",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbfffbda0c",
+   "title": "ליברמן: \"נגמר זמן הדיבורים - הגיע זמן המעשים\"",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:40:23+00:00",
+   "lastSeen": "2027-01-02T02:40:23+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "ליברמן: \"נגמר זמן הדיבורים - הגיע זמן המעשים\"",
+     "url": "https://www.walla.co.il/news/breaking-news/383969059",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:40:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46777e1a12",
+   "title": "ישראייר נערכת לטיסות חילוץ ומאפשרת ביטול טיסות ללא קנס",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:43:09+00:00",
+   "lastSeen": "2027-01-02T02:43:09+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "ישראייר נערכת לטיסות חילוץ ומאפשרת ביטול טיסות ללא קנס",
+     "url": "https://www.israelhayom.co.il/travel/aviation/article/22192833",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:43:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d05fb648a1",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:43:38+00:00",
+   "lastSeen": "2027-01-02T02:43:38+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:43:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1847300ff4",
+   "title": "Trump Declassifies Sensitive Intelligence on Iran",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:44:00+00:00",
+   "lastSeen": "2027-01-02T02:44:00+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Trump Declassifies Sensitive Intelligence on Iran",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:44:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ddc9c12f34",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T02:47:19+00:00",
+   "lastSeen": "2027-01-02T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T02:47:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "111d8c13c2",
+   "title": "משרדי החינוך והרווחה פתחו חמ\"לי חירום והפעילו מוקדי סיוע",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T03:01:24+00:00",
+   "lastSeen": "2027-01-02T03:01:24+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "משרדי החינוך והרווחה פתחו חמ\"לי חירום והפעילו מוקדי סיוע",
+     "url": "https://www.walla.co.il/news/breaking-news/383969061",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:01:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f7b1dc86f",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T03:11:08+00:00",
+   "lastSeen": "2027-01-02T03:11:08+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Trump says he will hold a news conference Saturday morning.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:11:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "34e82d58ee",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T03:12:31+00:00",
+   "lastSeen": "2027-01-02T03:12:31+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:12:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "24d3b77d6b",
+   "title": "נצלו את השמש: אחרי שבת אביבית - הגשם והקור עומדים לחזור",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T03:17:00+00:00",
+   "lastSeen": "2027-01-02T03:17:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "נצלו את השמש: אחרי שבת אביבית - הגשם והקור עומדים לחזור",
+     "url": "https://www.israelhayom.co.il/weather/article/22192136",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "effa42d44d",
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T03:37:19+00:00",
+   "lastSeen": "2027-01-02T03:37:19+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T03:37:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6bce2cc279",
+   "title": "איראן: מתקן הגרעין בפורדו הותקף",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:01:20+00:00",
+   "lastSeen": "2027-01-02T04:01:20+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "איראן: מתקן הגרעין בפורדו הותקף",
+     "url": "https://www.walla.co.il/news/breaking-news/383969066",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:01:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a286127912",
+   "title": "בכיר אמריקני: איראן פיתחה יכולות נשק כימי וביולוגי",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:01:42+00:00",
+   "lastSeen": "2027-01-02T04:01:42+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "בכיר אמריקני: איראן פיתחה יכולות נשק כימי וביולוגי",
+     "url": "https://www.walla.co.il/news/breaking-news/383969067",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:01:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "93a3184825",
+   "title": "חיל האוויר תוקף אתרי שיגור באיראן",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:02:22+00:00",
+   "lastSeen": "2027-01-02T04:02:22+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "חיל האוויר תוקף אתרי שיגור באיראן",
+     "url": "https://www.walla.co.il/news/breaking-news/383969068",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:02:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad51c0ea32",
+   "title": "הבכיר הראשון שחוסל: \"השהיד החי\" שהתנגד לכל פשרה | זו המטרה האפשרית",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:03:23+00:00",
+   "lastSeen": "2027-01-02T04:03:23+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הבכיר הראשון שחוסל: \"השהיד החי\" שהתנגד לכל פשרה | זו המטרה האפשרית",
+     "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:03:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d3279c1312",
+   "title": "יו\"ר הפרלמנט האיראני: \"ננקום את דמם של אחינו\"",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:18:57+00:00",
+   "lastSeen": "2027-01-02T04:18:57+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "יו\"ר הפרלמנט האיראני: \"ננקום את דמם של אחינו\"",
+     "url": "https://www.walla.co.il/news/breaking-news/383969069",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:18:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "906fab5cce",
+   "title": "גורמי ביטחון: החל גל שלישי של תקיפות ב״מדיניות אדומה״",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:36:32+00:00",
+   "lastSeen": "2027-01-02T04:36:32+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "גורמי ביטחון: החל גל שלישי של תקיפות ב״מדיניות אדומה״",
+     "url": "https://www.walla.co.il/news/breaking-news/383969071",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:36:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dc1fa3211f",
+   "title": "הלימודים מושבתים, הבגרויות בסכנה: מה צפוי לתלמידים בימים הקרובים?",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T04:37:00+00:00",
+   "lastSeen": "2027-01-02T04:37:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "הלימודים מושבתים, הבגרויות בסכנה: מה צפוי לתלמידים בימים הקרובים?",
+     "url": "https://www.israelhayom.co.il/news/education/article/22193012",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T04:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "80bb65dad9",
+   "title": "משמרות המהפכה אוסרים על עגינת מכליות נפט במפרץ הפרסי ומאיימים בתקיפות",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:01:24+00:00",
+   "lastSeen": "2027-01-02T05:01:24+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "משמרות המהפכה אוסרים על עגינת מכליות נפט במפרץ הפרסי ומאיימים בתקיפות",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404806",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:01:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76e8135092",
+   "title": "מזכיר המועצה העליונה לביטחון לאומי באיראן: \"ננחית מכה קשה - לא יהיה דומה לשום דבר\"",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:15:26+00:00",
+   "lastSeen": "2027-01-02T05:15:26+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "מזכיר המועצה העליונה לביטחון לאומי באיראן: \"ננחית מכה קשה - לא יהיה דומה לשום דבר\"",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404809",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:15:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31e1f6afb3",
+   "title": "נטע ברזילי בחוץ: ישראל סופגת מכה במצעד האירוויזיון",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:23:45+00:00",
+   "lastSeen": "2027-01-02T05:23:45+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "נטע ברזילי בחוץ: ישראל סופגת מכה במצעד האירוויזיון",
+     "url": "https://www.israelhayom.co.il/forreal/global/article/22193071",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:23:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05cdfc4381",
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:37:43+00:00",
+   "lastSeen": "2027-01-02T05:37:43+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:37:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3cd9ce38f2",
+   "title": "אזעקות נשמעו באזור באר שבע והשומרון",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:42:26+00:00",
+   "lastSeen": "2027-01-02T05:42:26+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "אזעקות נשמעו באזור באר שבע והשומרון",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404822",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:42:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c41eb783e8",
+   "title": "Why did Trump attack Iran now?",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:47:36+00:00",
+   "lastSeen": "2027-01-02T05:47:36+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Why did Trump attack Iran now?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:47:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8732986b5d",
+   "title": "איפה שרו האחיות קלינשטיין יחד לפני \"הכוכב הבא\"?",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:51:14+00:00",
+   "lastSeen": "2027-01-02T05:51:14+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "איפה שרו האחיות קלינשטיין יחד לפני \"הכוכב הבא\"?",
+     "url": "https://www.israelhayom.co.il/forreal/localy/article/22193101",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:51:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03b49eaac4",
+   "title": "איום אווירי בקפריסין: תושבי לימסול נקראו לתפוס מחסה",
+   "sourceCount": 1,
+   "outlets": [
+    "ישראל היום"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:57:00+00:00",
+   "lastSeen": "2027-01-02T05:57:00+00:00",
+   "articles": [
+    {
+     "source": "ישראל היום",
+     "title": "איום אווירי בקפריסין: תושבי לימסול נקראו לתפוס מחסה",
+     "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:57:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9a4a050cc6",
+   "title": "בהמשך לאזעקות - במד\"א ציינו כי אין דיווחים חריגים",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:57:13+00:00",
+   "lastSeen": "2027-01-02T05:57:13+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "בהמשך לאזעקות - במד\"א ציינו כי אין דיווחים חריגים",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404824",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:57:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c33e595267",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "sourceCount": 1,
+   "outlets": [
+    "Al Jazeera"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T05:59:33+00:00",
+   "lastSeen": "2027-01-02T05:59:33+00:00",
+   "articles": [
+    {
+     "source": "Al Jazeera",
+     "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T05:59:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "581b904afb",
+   "title": "איתיחד איירוויז: בעקבות המצב, חלק מהשירותים בוטלו",
+   "sourceCount": 1,
+   "outlets": [
+    "מעריב"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T06:04:17+00:00",
+   "lastSeen": "2027-01-02T06:04:17+00:00",
+   "articles": [
+    {
+     "source": "מעריב",
+     "title": "איתיחד איירוויז: בעקבות המצב, חלק מהשירותים בוטלו",
+     "url": "https://www.maariv.co.il/breaking-news/article-1404827",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:04:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1f0fbaedd0",
+   "title": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
+   "sourceCount": 1,
+   "outlets": [
+    "וואלה"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T06:09:05+00:00",
+   "lastSeen": "2027-01-02T06:09:05+00:00",
+   "articles": [
+    {
+     "source": "וואלה",
+     "title": "סעודיה: יירטנו שני טילים בליסטיים ששוגרו מאיראן",
+     "url": "https://www.walla.co.il/news/breaking-news/383969083",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:09:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8211df9de4",
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "sourceCount": 1,
+   "outlets": [
+    "NYT"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T06:14:05+00:00",
+   "lastSeen": "2027-01-02T06:14:05+00:00",
+   "articles": [
+    {
+     "source": "NYT",
+     "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T06:14:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12fa8fc8d1",
+   "title": "דובאי: הרוג משברי יירוט שפגעו בבניין",
    "sourceCount": 1,
    "outlets": [
     "ynet"
@@ -7076,16 +10270,184 @@
    "hasOfficial": false,
    "reportingCount": 1,
    "opinionOnly": false,
-   "firstSeen": "2027-01-02T01:22:35+02:00",
-   "lastSeen": "2027-01-02T01:22:35+02:00",
+   "firstSeen": "2027-01-02T07:02:38+02:00",
+   "lastSeen": "2027-01-02T07:02:38+02:00",
    "articles": [
     {
      "source": "ynet",
-     "title": "דיווחים: יעד התקיפה במשהד - מוג'תבא חמינאי",
-     "url": "https://www.ynet.co.il/news/article/ry00xh3sfxx",
+     "title": "דובאי: הרוג משברי יירוט שפגעו בבניין",
+     "url": "https://www.ynet.co.il/news/article/s1rysgufmx",
      "tier": 2,
      "type": "reporting",
-     "time": "2027-01-02T01:22:35+02:00"
+     "time": "2027-01-02T07:02:38+02:00"
+    }
+   ]
+  },
+  {
+   "id": "719a6a2010",
+   "title": "איראן מאיימת על כל נמלי הנפט במפרץ: \"מי שיאפשר עגינה - יהיה מטרה לגיטימית\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T07:05:53+02:00",
+   "lastSeen": "2027-01-02T07:05:53+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "איראן מאיימת על כל נמלי הנפט במפרץ: \"מי שיאפשר עגינה - יהיה מטרה לגיטימית\"",
+     "url": "https://www.ynet.co.il/news/article/rk5qsblm7e",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:05:53+02:00"
+    }
+   ]
+  },
+  {
+   "id": "0efdaf4e97",
+   "title": "בכיר איראני: \"ננחית על האויב מכה שההיסטוריה לא ראתה כמותה\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T07:10:34+02:00",
+   "lastSeen": "2027-01-02T07:10:34+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "בכיר איראני: \"ננחית על האויב מכה שההיסטוריה לא ראתה כמותה\"",
+     "url": "https://www.ynet.co.il/news/article/r1nbrbufmx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:10:34+02:00"
+    }
+   ]
+  },
+  {
+   "id": "b32a5ae65a",
+   "title": "תושבים בקפריסין קיבלו התרעה על \"איום ביטחוני\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T07:13:56+02:00",
+   "lastSeen": "2027-01-02T07:13:56+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "תושבים בקפריסין קיבלו התרעה על \"איום ביטחוני\"",
+     "url": "https://www.ynet.co.il/news/article/sy6wvblfmg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:13:56+02:00"
+    }
+   ]
+  },
+  {
+   "id": "9548c2339a",
+   "title": "הממשלה תתכנס ב-11:30",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T07:46:09+02:00",
+   "lastSeen": "2027-01-02T07:46:09+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "הממשלה תתכנס ב-11:30",
+     "url": "https://www.ynet.co.il/news/article/skrrawlmmg",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:46:09+02:00"
+    }
+   ]
+  },
+  {
+   "id": "a1db1d68e8",
+   "title": "משרד החינוך עדכן שעבר למתכונת חירום: בוטלו כל הטיולים ופעילויות החוץ",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T07:58:40+02:00",
+   "lastSeen": "2027-01-02T07:58:40+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "משרד החינוך עדכן שעבר למתכונת חירום: בוטלו כל הטיולים ופעילויות החוץ",
+     "url": "https://www.ynet.co.il/news/article/sjo9gmlgxx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T07:58:40+02:00"
+    }
+   ]
+  },
+  {
+   "id": "8aaf51c08b",
+   "title": "המוסד פונה בפרסית לאזרחי איראן: \"זה הזמן להיות איתנו בקשר\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T08:03:04+02:00",
+   "lastSeen": "2027-01-02T08:03:04+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "המוסד פונה בפרסית לאזרחי איראן: \"זה הזמן להיות איתנו בקשר\"",
+     "url": "https://www.ynet.co.il/news/article/hklrfflfqx",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T08:03:04+02:00"
+    }
+   ]
+  },
+  {
+   "id": "b20f27b4cd",
+   "title": "דיווחים על תקיפה בעומאן: \"אתרים נפגעו מנפילות ורסיסים\"",
+   "sourceCount": 1,
+   "outlets": [
+    "ynet"
+   ],
+   "bestTier": 2,
+   "hasOfficial": false,
+   "reportingCount": 1,
+   "opinionOnly": false,
+   "firstSeen": "2027-01-02T08:28:09+02:00",
+   "lastSeen": "2027-01-02T08:28:09+02:00",
+   "articles": [
+    {
+     "source": "ynet",
+     "title": "דיווחים על תקיפה בעומאן: \"אתרים נפגעו מנפילות ורסיסים\"",
+     "url": "https://www.ynet.co.il/news/article/h1jsoglgme",
+     "tier": 2,
+     "type": "reporting",
+     "time": "2027-01-02T08:28:09+02:00"
     }
    ]
   },
@@ -7115,8 +10477,8 @@
   }
  ],
  "stats": {
-  "articles": 231,
-  "clusters": 183,
-  "multiSource": 17
+  "articles": 391,
+  "clusters": 254,
+  "multiSource": 19
  }
 }
