@@ -1,0 +1,661 @@
+{
+  "schema": 2,
+  "date": "2027-01-02",
+  "type": "daily",
+  "headline": "ארה״ב וישראל פתחו במערכה נגד איראן; איראן שיגרה טילים לישראל ולמדינות המפרץ, וישראל עברה למתכונת חירום.",
+  "events": [
+    {
+      "id": "us-israel-iran-war-brit-emet",
+      "title": "ארה״ב וישראל פתחו במבצע ״ברית אמת״ נגד איראן; לפי יו״ר המטות המשולבים הותקפו יותר מ-1,000 מטרות",
+      "summary": "לפי וואלה, ynet, ישראל היום, BBC ו-Guardian, ארה״ב וישראל תקפו באיראן בגלי תקיפה. לפי ישראל היום השתתפו בתקיפה יותר מ-200 מטוסי חיל האוויר. וואלה מצטט את יו״ר המטות המשולבים האמריקני, לפיו הותקפו יותר מ-1,000 מטרות בגלים הראשונים, ולפי ה-NYT בין היעדים מתחמי גרעין ושגרירויות. לפי סבא״א הותקף גם מתחם הגרעין באיספהאן, והסוכנות פנתה לאיראן לקבלת מידע על בטיחות המתקנים וטרם קיבלה תשובה. לפי ה-NYT ומעריב, איראן נמצאת בניתוק כמעט מלא מהאינטרנט.",
+      "why": "מדובר בחידוש הלחימה ישירות מול איראן, שמשפיע על ביטחון העורף, על התעופה ועל הכלכלה בישראל ובאזור.",
+      "change": "המחלוקת על אפשרות תקיפה הוכרעה: ארה״ב וישראל פתחו בתקיפות בפועל באיראן.",
+      "next": "גורמים ישראליים מעריכים לפי ynet שהלחימה תימשך לפחות שבוע; טראמפ אמר כי היא תימשך ״ככל שיידרש״.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "ארה\"ב",
+        "צה\"ל",
+        "גרעין איראני"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969174",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sklvls8fmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22193589",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969134",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 6,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "iran-missile-fire-israel-jan2",
+      "title": "איראן שיגרה מטחי טילים לעבר ישראל; לפי מד״א שני פצועים מרסיסי יירוט ו-140 נפצעו בדרך למרחב מוגן",
+      "summary": "לפי ynet, וואלה ומעריב, שוגרו מאיראן מטחים לאזורי המרכז, הצפון, ירושלים והנגב והופעלו אזעקות ברחבי הארץ. לפי סיכום מד״א שפורסם בוואלה, שני אנשים נפצעו מרסיסי יירוט ו-140 נפצעו בדרכם למרחב המוגן. ynet מדווח כי במטח האחרון לא התקבלו קריאות על נפגעים, ובדיווח נוסף של ynet נמסר כי בהערכת מצב של הרמטכ״ל עם מפקד סנטקום נאמר שעשרות טילים נורו לעורף ומרביתם יורטו.",
+      "why": "האיום הישיר על האוכלוסייה קובע את הנחיות פיקוד העורף ואת המשך פעילות המשק.",
+      "change": "",
+      "next": "איראן הצהירה על תגובה נוספת; המשך אזעקות צפוי.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "פיקוד העורף",
+        "מד\"א"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/b1lwmcuzml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969180",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404984",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "iran-gulf-states-retaliation",
+      "title": "איראן תקפה יעדים במדינות המפרץ ובעיראק; לפי סעודיה, 12 נהרגו משברי יירוט בריאד",
+      "summary": "לפי Guardian, Al Jazeera ו-NYT, בעקבות התקיפות תקפה איראן יעדים במספר מדינות, ובהן שגרירויות אמריקאיות בסעודיה, בקטר ובעיראק. לפי וואלה, סעודיה מסרה כי 12 בני אדם נהרגו ו-13 נפצעו מנפילת שברי יירוט בריאד. לפי ynet נהרג אדם בדובאי משברי יירוט, ולפי Al Jazeera גינתה קטר תקיפת רחפן על בית ספר בדוחא. מעריב מדווח כי משמרות המהפכה אסרו על עגינת מכליות נפט במפרץ ואיימו בתקיפות.",
+      "why": "פגיעה במדינות המפרץ ובנתיבי הנפט מרחיבה את המלחמה מעבר לישראל ועלולה להשפיע על הכלכלה העולמית.",
+      "change": "",
+      "next": "תגובות מדינות המפרץ ונתיבי הספנות.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "world",
+        "economy"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "מפרץ",
+        "סעודיה",
+        "הורמוז"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969141",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/s1rysgufmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404806",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 5,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "trump-iran-war-aims-jan2",
+      "title": "טראמפ: המערכה תימשך עד ״ניצחון מלא״; רוביו: ארה״ב חידשה את התקיפות לאחר שאיראן דחתה את המסלול הדיפלומטי",
+      "summary": "לפי Al Jazeera, טראמפ אמר במסיבת עיתונאים במאר-א-לאגו כי התקיפות באיראן יימשכו עד ״ניצחון מלא״. לפי Al Jazeera, שר החוץ רוביו אמר כי התקיפות חודשו לאחר שאיראן דחתה את המסלול הדיפלומטי, ולפי ynet שר המלחמה הגסת׳ פירט ארבעה יעדים למבצע. ynet מדווח כי טראמפ אמר שהוא בקשר הדוק עם איזנקוט. לפי ה-NYT, בפגישה במאר-א-לאגו סוכם על התקיפות, כך לטענת גורם ישראלי.",
+      "why": "הצהרות אלה מגדירות את יעדי המלחמה ואת משך הפעולה האמריקנית.",
+      "change": "טראמפ הצהיר על שאיפה ל״ניצחון מלא״ ולא על הסכם.",
+      "next": "המשך התקיפות; טראמפ אמר כי סביר מאוד שהמערכה תתרחב.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world",
+        "politics"
+      ],
+      "kind": "statement",
+      "entities": [
+        "טראמפ",
+        "ארה\"ב",
+        "איראן",
+        "איזנקוט"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sk1gs9lg7e",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/syj4ycifxg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/trump-eisenkot-iran-strikes-mar-a-lago.html",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "israel-home-front-emergency-jan2",
+      "title": "ישראל עברה למתכונת חירום: מערכת הבריאות, החינוך והרכבת פועלות בצמצום, וצה״ל גייס כ-55,500 מילואימניקים",
+      "summary": "לפי וואלה, צה״ל גייס כ-55,500 אנשי מילואים ותגבר כוחות בכלל הגזרות. לפי ynet, משרד החינוך עבר למתכונת חירום ובוטלו טיולים ופעילויות חוץ, ורכבת ישראל צמצמה את הקווים ופרסמה רשימת תחנות פתוחות. לפי ישראל היום, מערכת הבריאות עברה למתכונת חירום וחלק מהטיפולים בוטלו. לפי וואלה, הממשלה אישרה סיוע של עד 50 מיליון ש״ח לתושבים שבתיהם נפגעו במלחמה.",
+      "why": "ההגבלות משפיעות על שגרת החיים, על בתי הספר, על הבריאות ועל התחבורה בכל הארץ.",
+      "change": "",
+      "next": "עדכוני פיקוד העורף והחלטת משרד החינוך על המשך הלימודים.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "society",
+        "economy"
+      ],
+      "kind": "decision",
+      "entities": [
+        "פיקוד העורף",
+        "מילואים",
+        "משרד החינוך",
+        "מערכת הבריאות"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969182",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sjo9gmlgxx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bynlrcuzml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/health/article/22192900",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969139",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "israel-airspace-closed-israelis-abroad",
+      "title": "המרחב האווירי נסגר; אל על סגרה הזמנות חדשות עד 23 בינואר ומתוכננות טיסות חילוץ לכ-100 אלף ישראלים בחו״ל",
+      "summary": "לפי ynet ומעריב, המרחב האווירי של ישראל נסגר. לפי ynet, אל על סגרה להזמנות חדשות את כל טיסותיה עד 23 בינואר, ולפי ישראל היום ארקיע ביטלה טיסות ונערכת לחילוץ. לפי וואלה וישראל היום, כ-100 אלף ישראלים מבקשים לשוב ארצה ומפקדת ״אלון״ נערכת למבצע ״חזרה בטוחה״. ynet מדווח כי אירופה ממליצה להימנע מטיסות בשמי ישראל ו-11 מדינות נוספות עד 4 בינואר, ולפי Guardian בוטלו עשרות טיסות באזור.",
+      "why": "עשרות אלפי ישראלים תקועים בחו״ל, והתעופה האזורית משותקת.",
+      "change": "",
+      "next": "הפעלת טיסות החילוץ.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "society",
+        "economy",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "תעופה",
+        "אל על",
+        "ישראלים בחו\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hkfhzium7g",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hjr2g5imqe",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969154",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/travel/aviation/article/22193812",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "israel-leadership-iran-war-response",
+      "title": "נתניהו מגבה את הממשלה ודורש להשלים את ״הפלת המשטר״ באיראן; לפיד: המבצע יכול להתמשך ימים או שבועות",
+      "summary": "לפי ynet, וואלה ומעריב, נתניהו אמר כי הוא נותן גיבוי מלא לממשלה וכי ישראל חייבת להשלים גם את הפעולה שתביא להפלת המשטר באיראן. לפי וואלה, שר החוץ לפיד אמר בתדרוך סגור כי אפשר לתחום את המבצע לכמה ימים או שבועות, ולפי ynet שוחח עם כ-100 שגרירים. הנשיא הרצוג אמר כי ״יש חובה מובהקת לפעול״. ynet מדווח כי שרי הקבינט התכנסו בשיחה טלפונית.",
+      "why": "עמדות ההנהגה הפוליטית קובעות את היעדים ואת משך המערכה.",
+      "change": "",
+      "next": "המשך דיוני הקבינט.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "security"
+      ],
+      "kind": "statement",
+      "entities": [
+        "נתניהו",
+        "איזנקוט",
+        "לפיד",
+        "הרצוג",
+        "איראן"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rkluyclfqe",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969178",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404989",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969181",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rjrch58mme",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "us-congress-iran-strikes-reaction",
+      "title": "דמוקרטים בקונגרס מאיימים לעכב מימון ושניים קוראים לדין את טראמפ; רפובליקנים מתייצבים מאחוריו",
+      "summary": "לפי NYT ו-Al Jazeera, דמוקרטים בקונגרס הצהירו שיפעלו להגבלת שימוש הנשיא בכוח צבאי. לפי Guardian, שני דמוקרטים קראו להעמדת טראמפ בהליך הדחה בגלל התקיפות, ובנפרד דיווח Guardian כי רפובליקנים מתייצבים לצדו.",
+      "why": "התנגדות בקונגרס עשויה להגביל את המשך המהלך האמריקני.",
+      "change": "",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "politics",
+        "world"
+      ],
+      "kind": "dispute",
+      "entities": [
+        "טראמפ",
+        "ארה\"ב",
+        "קונגרס"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/republicans-trump-iran-attacks",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "world-reaction-iran-war-oil",
+      "title": "מנהיגים בעולם קוראים לחזור לדיפלומטיה; האיחוד האירופי יקיים מחר דיון חירום; צפוי זינוק במחירי הנפט",
+      "summary": "לפי NYT ו-Guardian, מנהיגים בעולם הביעו חשש מהתרחבות הסכסוך וקראו לארה״ב, לישראל ולאיראן לחזור לדיפלומטיה. לפי וואלה, האיחוד האירופי יכנס מחר דיון חירום. לפי NYT, מחירי הנפט צפויים לזנק עם חידוש המסחר, ולפי ישראל היום התחזיות הכלכליות בישראל משתנות בשל עליית הנפט והחשש מאינפלציה.",
+      "why": "עליית מחירי הנפט והמתח הדיפלומטי עלולים להשפיע על יוקר המחיה ועל מעמדה הבינלאומי של ישראל.",
+      "change": "",
+      "next": "פתיחת המסחר ודיון האיחוד האירופי.",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "world",
+        "economy",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "נפט",
+        "האיחוד האירופי",
+        "כלכלה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969162",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/business/article/22194875",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    }
+  ],
+  "unverified": [
+    {
+      "id": "mojtaba-khamenei-fate-assessment",
+      "title": "על פי הערכות בישראל: מוג׳תבא חמינאי חוסל; טראמפ: הסיכוי 50-50",
+      "summary": "לפי ynet, וואלה וישראל היום, במערכת הביטחון בישראל גוברת ההערכה כי המנהיג העליון של איראן מוג׳תבא חמינאי חוסל בתקיפת הפתיחה. לדברי טראמפ, כפי שפורסם בוואלה, הסיכוי לכך עומד על 50-50 ואולי 70-30. אין אישור רשמי, ולא פורסמה הודעה מאיראן.",
+      "why": "אם יאושר, מדובר בשינוי מרכזי בהנהגת איראן.",
+      "change": "",
+      "next": "",
+      "status": "UNCONFIRMED",
+      "importance": 5,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "חמינאי"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/ry7mxiumql",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969159",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969058",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22193589",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "white-house-iran-plots-chemical-claims",
+      "title": "לטענת הבית הלבן וראש ה-CIA: איראן תכננה התנקשויות בבכירים אמריקנים ופיתחה יכולות כימיות; Guardian: החומר שפורסם מגובה חלקית",
+      "summary": "לפי ynet, דובר הבית הלבן טען כי איראן הרחיבה תוכניות להתנקש בבכירים אמריקנים, וראש ה-CIA טען כי איראן האיצה בחודשיים האחרונים פיתוח נשק כימי. לפי Guardian, חומר המודיעין ששוחרר מספק תמיכה מועטה להצדקה שהציג טראמפ לתקיפה. הטענות לא אומתו ממקור בלתי תלוי.",
+      "why": "הטענות משמשות להצדקת התקיפה ועשויות להשפיע על תמיכה ציבורית וקונגרסית.",
+      "change": "",
+      "next": "",
+      "status": "CLAIM",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "statement",
+      "entities": [
+        "טראמפ",
+        "איראן",
+        "ארה\"ב"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/hy4ulflgmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/ry9e8q8fxg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "gaza-idf-vs-palestinian-casualty-reports-jan2",
+      "title": "על פי צה״ל: 16 מחבלים חוסלו בעזה ביממה האחרונה; לפי דיווחים פלסטיניים, ביממה הקודמת נהרגו כ-20 פלסטינים",
+      "summary": "לפי וואלה, צה״ל מסר כי 16 מחבלים חוסלו בתקיפות ברצועה ביממה האחרונה. לפי Guardian ו-BBC, שנסמכו על צוותים רפואיים ועדי ראייה, ב-1 בינואר נהרגו לפחות 20 פלסטינים בתקיפות ישראליות. הנתונים אינם זהים בזמן ובהגדרת ההרוגים ולא אומתו באופן בלתי תלוי.",
+      "why": "המספרים מצביעים על המשך הלחימה בעזה במקביל למערכה באיראן.",
+      "change": "",
+      "next": "",
+      "status": "CONFLICTING",
+      "importance": 3,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "עזה",
+        "צה\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969190",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    }
+  ],
+  "filtered_out": 270,
+  "note": ""
+}

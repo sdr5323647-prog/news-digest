@@ -1,0 +1,543 @@
+{
+  "schema": 2,
+  "date": "2027-01-02",
+  "type": "weekly",
+  "headline": "שבוע שנפתח בהתפטרות נגיד בנק ישראל ובמחאות ימין, והסתיים בפתיחת מלחמה נגד איראן.",
+  "events": [
+    {
+      "id": "us-israel-iran-war-brit-emet",
+      "title": "ארה״ב וישראל פתחו במבצע ״ברית אמת״ נגד איראן; לפי יו״ר המטות המשולבים הותקפו יותר מ-1,000 מטרות",
+      "summary": "בתחילת השבוע נפגש ראש המל״ל עם סגן הנשיא ואנס ודווח כי טראמפ שוקל תקיפה באיראן; ב-31 בדצמבר טראמפ כינס דיון בכיר, וב-1 בינואר אמר כי אין תקיפה מיידית. בלילה שבין 1 ל-2 בינואר ארה״ב וישראל פתחו במבצע ״ברית אמת״. לפי יו״ר המטות המשולבים הותקפו יותר מ-1,000 מטרות, ולפי סבא״א הותקפו מתחמי גרעין. איראן שיגרה טילים לישראל ותקפה יעדים במדינות המפרץ.",
+      "why": "מדובר בחידוש הלחימה ישירות מול איראן, שמשפיע על ביטחון העורף, על התעופה ועל הכלכלה בישראל ובאזור.",
+      "change": "השבוע עבר ממו״מ והיסוסים לחידוש הלחימה הישירה באיראן.",
+      "next": "גורמים ישראליים מעריכים לפי ynet שהלחימה תימשך לפחות שבוע; טראמפ אמר כי היא תימשך ״ככל שיידרש״.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "ארה\"ב",
+        "צה\"ל",
+        "גרעין איראני"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969174",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sklvls8fmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/defense/article/22193589",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "NYT",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969134",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 6,
+      "firstSeen": "2026-12-30",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "boi-governor-resigns",
+      "title": "התפטרות נגיד בנק ישראל: ירידות בבורסה, והשקל נחלש",
+      "summary": "לפי ynet, מעריב וישראל היום, המסחר בבורסה בתל אביב נפתח בירידות בכל המדדים אחרי הודעת הנגיד אמיר ירון על התפטרותו, והשקל נחלש מול הדולר. ישראל היום פרסם גם סקירה של המועמדים האפשריים להחליפו.",
+      "why": "תגובת השווקים ומינוי היורש ישפיעו על הריבית ועל האמון במשק.",
+      "change": "נגיד בנק ישראל הודיע על התפטרותו; השווקים הגיבו בירידות ובחולשת השקל.",
+      "next": "הצגת מועמד לנגיד.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "economy",
+        "politics"
+      ],
+      "kind": "data",
+      "entities": [
+        "בנק ישראל",
+        "אמיר ירון"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/skbta91fqe",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1403156",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/business/article/22155824",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/business/article/22151979",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-27",
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "ayalon-right-wing-protest-dec27",
+      "title": "הממשלה מקדמת שילוב השב\"כ בהתמודדות עם אלימות בהפגנות; 149 שוטרים נפצעו",
+      "summary": "לפי ישראל היום, הממשלה מקדמת צעדים נגד ההתפרעויות בהפגנות, בהם הקמת צוות מיוחד, וגורם בממשלה העריך כי השב\"כ ייכנס בקרוב למעורבות. לפי ynet, המשטרה מסרה לכנסת כי 149 שוטרים נפצעו בהפגנות. לפי מעריב וישראל היום, חלק מהחשודים שוחררו למעצר בית.",
+      "why": "אלימות בהפגנות ושימוש בשב\"כ בהקשר אזרחי הם נושא מרכזי בשיח הציבורי.",
+      "change": "מחאת הימין באיילון הידרדרה להתפרעויות; הממשלה מקדמת שילוב השב״כ בהתמודדות עם אלימות בהפגנות.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "society",
+        "security"
+      ],
+      "kind": "decision",
+      "entities": [
+        "הפגנות",
+        "המשטרה",
+        "שב\"כ"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22154409",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/h1dl6qjzxx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1403038",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/politics/article/22157098",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-27",
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "hezbollah-chief-of-staff-strike",
+      "title": "צה\"ל תקף ליד בירות את ראש המטה של חיזבאללה; הארגון מאשר שבכיר צבאי נהרג",
+      "summary": "צה\"ל הודיע כי תקף בדרום בירות את ראש המטה של חיזבאללה, בילאל אבו עיסא, כדי \"להסיר איום מיידי\". לפי הגרדיאן, חיזבאללה עצמו אישר שמפקד צבאי בכיר שלו נהרג. זו לפי הדיווחים התקיפה הראשונה על בכיר בארגון תחת ההנהגה החדשה בישראל, והיא נחשבת להפרה חמורה של הפסקת האש מיוני.",
+      "why": "תקיפה בבירה על בכיר בארגון עלולה להסלים את החזית בצפון ולהחמיר את המשבר הפנימי בלבנון.",
+      "change": "צה״ל תקף ליד בירות את ראש המטה של חיזבאללה, והארגון אישר שבכיר צבאי נהרג.",
+      "next": "תגובת חיזבאללה ומצב הפסקת האש.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "security",
+        "israel_world"
+      ],
+      "kind": "event",
+      "entities": [
+        "חיזבאללה",
+        "לבנון",
+        "צה\"ל"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-27",
+      "lastUpdated": "2026-12-27"
+    },
+    {
+      "id": "us-warship-cuba",
+      "title": "ארה\"ב קראה לאזרחיה בקובה לשקול לעזוב",
+      "summary": "שגרירות ארה\"ב בהוואנה קראה לאמריקנים השוהים בקובה לשקול לעזוב אותה, כך דווח במעריב וב-ynet.",
+      "why": "אזהרה חריגה על רקע המתיחות בין וושינגטון להוואנה.",
+      "change": "ארה״ב תקפה בנמל הוואנה; בהמשך השבוע נבחן אם הנשק שהושמד הגיע מאיראן.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 3,
+      "categories": [
+        "world",
+        "security"
+      ],
+      "kind": "statement",
+      "entities": [
+        "קובה",
+        "ארה\"ב"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/rjn11ciqfqg",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404168",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-26",
+      "lastUpdated": "2026-12-31"
+    },
+    {
+      "id": "unifil-withdrawal-approved",
+      "title": "מנדט יוניפי\"ל בלבנון מסתיים הלילה; הכוח יפורק עד סוף 2027",
+      "summary": "על פי ישראל היום ומעריב, המנדט של כוח האו\"ם בדרום לבנון מסתיים הלילה. מזכ\"ל האו\"ם מסר שיוניפי\"ל מסיימת את תפקידה ותפורק עד סוף 2027.",
+      "why": "סיום נוכחות כוח האו\"ם בדרום לבנון משנה את המסגרת הביטחונית לאורך הגבול הצפוני.",
+      "change": "מנדט יוניפי״ל בלבנון הסתיים; הכוח יפורק עד סוף 2027.",
+      "next": "פירוק הכוח לאורך 2027.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "israel_world",
+        "world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "לבנון",
+        "יוניפי\"ל",
+        "האו\"ם"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22179553",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404145",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 2,
+      "firstSeen": "2026-12-19",
+      "lastUpdated": "2026-12-31"
+    },
+    {
+      "id": "elovitch-bezeq-yes-partial-acquittal",
+      "title": "משפט בזק: שאול אלוביץ' זוכה בשניים משלושת האישומים נגדו",
+      "summary": "לפי ynet, וואלה, מעריב וישראל היום, שאול אלוביץ' זוכה בשניים מתוך שלושת האישומים נגדו בפרשת בזק-יס. לפי ישראל היום, הוא יישאר להתגונן בפרשת ההדלפה.",
+      "why": "פסיקה בפרשה ציבורית מרכזית, בעלת השלכות על ההליכים בפרשיות הקשורות.",
+      "change": "שאול אלוביץ׳ זוכה בשניים משלושת האישומים נגדו במשפט בזק.",
+      "next": "המשך ההליך באישום שנותר.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "law",
+        "politics"
+      ],
+      "kind": "legal",
+      "entities": [
+        "אלוביץ'",
+        "פרשת בזק"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/skxe112ygml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383968164",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1403196",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/law/article/22156862",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2026-12-28",
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "lapid-recall-ambassador-uae",
+      "title": "בהוראת שר החוץ לפיד: שגריר ישראל באמירויות יוסי שלי יוחזר ארצה",
+      "summary": "לפי ynet וישראל היום, שר החוץ יאיר לפיד הורה להחזיר ארצה את שגריר ישראל באמירויות, יוסי שלי. וואלה מדווח שכהונתו תיבחן.",
+      "why": "שינוי בצמרת הדיפלומטית מול מדינת מפרץ מרכזית.",
+      "change": "שר החוץ הורה להחזיר ארצה את שגריר ישראל באמירויות.",
+      "next": "",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "decision",
+      "entities": [
+        "לפיד",
+        "האמירויות"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sjkvadmzme",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22176126",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383968651",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2026-12-30",
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "trump-syria-normalization-request",
+      "title": "טראמפ: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה; אישרתי את החיסול בלבנון",
+      "summary": "בראיון ל\"פוקס ניוז\" אמר טראמפ, לפי ynet, וואלה, מעריב וישראל היום, כי ביקש מראש הממשלה איזנקוט לקדם נרמול יחסים עם סוריה. לפי מעריב, הוא אמר גם כי אישר את החיסול בלבנון. לפי ישראל היום, כינה את איזנקוט \"כמו תאום של נתניהו\".",
+      "why": "לחץ אמריקני גלוי לנרמל עם סוריה משפיע על המדיניות הישראלית בגבול הצפוני.",
+      "change": "טראמפ אמר כי ביקש מאיזנקוט לנרמל את היחסים עם סוריה ואישר את החיסול בלבנון.",
+      "next": "תגובה ישראלית ומגעים ישראליים-סוריים.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "politics",
+        "israel_world"
+      ],
+      "kind": "statement",
+      "entities": [
+        "טראמפ",
+        "איזנקוט",
+        "סוריה"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sk8byl1gmx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383968093",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1403067",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22154222",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2026-12-28",
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "israel-home-front-emergency-jan2",
+      "title": "ישראל עברה למתכונת חירום: מערכת הבריאות, החינוך והרכבת פועלות בצמצום, וצה״ל גייס כ-55,500 מילואימניקים",
+      "summary": "לפי וואלה, צה״ל גייס כ-55,500 אנשי מילואים ותגבר כוחות בכלל הגזרות. לפי ynet, משרד החינוך עבר למתכונת חירום ובוטלו טיולים ופעילויות חוץ, ורכבת ישראל צמצמה את הקווים ופרסמה רשימת תחנות פתוחות. לפי ישראל היום, מערכת הבריאות עברה למתכונת חירום וחלק מהטיפולים בוטלו. לפי וואלה, הממשלה אישרה סיוע של עד 50 מיליון ש״ח לתושבים שבתיהם נפגעו במלחמה.",
+      "why": "ההגבלות משפיעות על שגרת החיים, על בתי הספר, על הבריאות ועל התחבורה בכל הארץ.",
+      "change": "",
+      "next": "עדכוני פיקוד העורף והחלטת משרד החינוך על המשך הלימודים.",
+      "status": "VERIFIED",
+      "importance": 4,
+      "categories": [
+        "security",
+        "society",
+        "economy"
+      ],
+      "kind": "decision",
+      "entities": [
+        "פיקוד העורף",
+        "מילואים",
+        "משרד החינוך",
+        "מערכת הבריאות"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969182",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/sjo9gmlgxx",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bynlrcuzml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "ישראל היום",
+          "url": "https://www.israelhayom.co.il/health/article/22192900",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969139",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 3,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "iran-missile-fire-israel-jan2",
+      "title": "איראן שיגרה מטחי טילים לעבר ישראל; לפי מד״א שני פצועים מרסיסי יירוט ו-140 נפצעו בדרך למרחב מוגן",
+      "summary": "לפי ynet, וואלה ומעריב, שוגרו מאיראן מטחים לאזורי המרכז, הצפון, ירושלים והנגב והופעלו אזעקות ברחבי הארץ. לפי סיכום מד״א שפורסם בוואלה, שני אנשים נפצעו מרסיסי יירוט ו-140 נפצעו בדרכם למרחב המוגן. ynet מדווח כי במטח האחרון לא התקבלו קריאות על נפגעים, ובדיווח נוסף של ynet נמסר כי בהערכת מצב של הרמטכ״ל עם מפקד סנטקום נאמר שעשרות טילים נורו לעורף ומרביתם יורטו.",
+      "why": "האיום הישיר על האוכלוסייה קובע את הנחיות פיקוד העורף ואת המשך פעילות המשק.",
+      "change": "",
+      "next": "איראן הצהירה על תגובה נוספת; המשך אזעקות צפוי.",
+      "status": "VERIFIED",
+      "importance": 5,
+      "categories": [
+        "security"
+      ],
+      "kind": "event",
+      "entities": [
+        "איראן",
+        "פיקוד העורף",
+        "מד\"א"
+      ],
+      "noise": [],
+      "sources": [
+        {
+          "name": "ynet",
+          "url": "https://www.ynet.co.il/news/article/b1lwmcuzml",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "וואלה",
+          "url": "https://www.walla.co.il/news/breaking-news/383969180",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "מעריב",
+          "url": "https://www.maariv.co.il/breaking-news/article-1404984",
+          "tier": 2,
+          "type": "reporting"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes",
+          "tier": 2,
+          "type": "reporting"
+        }
+      ],
+      "sourceCount": 4,
+      "firstSeen": "2027-01-02",
+      "lastUpdated": "2027-01-02"
+    }
+  ],
+  "unverified": [],
+  "filtered_out": 0,
+  "note": ""
+}
